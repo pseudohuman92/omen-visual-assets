@@ -1,0 +1,238 @@
+<!-- GENERATED FILE: Edit Website/data/learn_guides.json or Website/templates/learn_guide.html and run python3 Website/build_site.py -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a18">
+  <meta name="description" content="Transition from Hearthstone to Omen: From Mana crystals and minions to Study and interactive combat. Compare Study, Essence, persistent Knowledge, initiative, and combat rules.">
+  <link rel="canonical" href="https://pseudohuman92.github.io/omen-card-game/learn-hearthstone.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Learn Omen from Hearthstone — Omen">
+  <meta property="og:description" content="Transition from Hearthstone to Omen: From Mana crystals and minions to Study and interactive combat. Compare Study, Essence, persistent Knowledge, initiative, and combat rules.">
+  <meta property="og:url" content="https://pseudohuman92.github.io/omen-card-game/learn-hearthstone.html">
+  <meta property="og:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
+  <meta property="og:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Learn Omen from Hearthstone — Omen">
+  <meta name="twitter:description" content="Transition from Hearthstone to Omen: From Mana crystals and minions to Study and interactive combat. Compare Study, Essence, persistent Knowledge, initiative, and combat rules.">
+  <meta name="twitter:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
+  <meta name="twitter:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
+  <title>Learn Omen from Hearthstone — Omen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="learn.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Omen home">
+      <img src="assets/client/ui/omen_components/logo/omen_nav_logo.png" alt="Omen">
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="lore.html">World &amp; Lore</a>
+      <a href="quiz.html">Find your faction</a>
+      <a href="factions.html">Factions</a>
+      <a href="learn.html" aria-current="page">Learn to play</a>
+      <a href="cards.html">Card archive</a>
+    </nav>
+    <a class="nav-cta" href="index.html#download">Download Omen</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="learn-hero section-wrap">
+      <div class="section-kicker">FIELD MANUAL / CROSSOVER GUIDE</div>
+      <h1>From Hearthstone <em>to Omen.</em></h1>
+      <p>From Mana crystals and minions to Study and interactive combat.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#similarities">Start here ↓</a>
+        <a class="button button-quiet" href="learn.html">Full rules ↗</a>
+      </div>
+    </section>
+    <div class="learn-layout section-wrap">
+      <aside>
+        <nav aria-label="Guide contents" class="learn-nav">
+          <a href="learn-games.html#experienced">All crossover guides</a>
+          <a href="#similarities">01 / Similarities</a>
+          <a href="#differences">02 / Differences</a>
+          <a href="#first">03 / First turns</a>
+          <a href="#next">04 / Next steps</a>
+        </nav>
+      </aside>
+      <div class="learn-content">
+        <section id="similarities">
+          <div class="section-kicker">01 / FAMILIAR GROUND</div>
+          <h2>What carries over</h2>
+          <div class="learn-grid">
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Digital-first mechanics</span><span class="comparison-summary">Card creation, copying, transformations and lasting stat changes are familiar territory. Omen also lets the engine handle complex interactions.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>Both engines can track changes that would be cumbersome on paper. Omen uses these possibilities for ongoing interactions.</p>
+                  <p class="comparison-example"><b>Example:</b> A permanent +1/+1 bonus remains on a unit across turns, without a player tracking it manually.</p>
+                </div>
+              </details>
+            </article>
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Board development</span><span class="comparison-summary">Units resemble minions: attack, health, persistent damage and synergistic abilities reward efficient trades.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>Efficient trades and board presence matter, but Wards and blocking change combat calculations.</p>
+                  <p class="comparison-example"><b>Example:</b> A damaged unit can survive a trade and later receive healing instead of automatically recovering.</p>
+                </div>
+              </details>
+            </article>
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Triggered effects</span><span class="comparison-summary">Battlecries and Deathrattles provide familiar examples of event-driven effects, although Omen uses its own timing and trigger rules.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>An event can cause an ability to execute automatically; Omen has its own event ordering.</p>
+                  <p class="comparison-example"><b>Example:</b> A unit with an allied-death trigger can gain a benefit when another allied unit dies.</p>
+                </div>
+              </details>
+            </article>
+          </div>
+        </section>
+        <section id="differences">
+          <div class="section-kicker">02 / NEW RULES</div>
+          <h2>What changes</h2>
+          <div class="learn-grid">
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Mana versus Study</span><span class="comparison-summary">Hearthstone normally gains a Mana crystal automatically each turn. Omen normally lets you Study an eligible card in hand once per turn, gaining current and maximum Essence plus chosen Knowledge. Knowledge is a persistent requirement, not a payment.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>Resource growth is a choice rather than automatic. Normal Study also develops a faction threshold.</p>
+                  <p class="comparison-example"><b>Example:</b> Study a Blue card this turn to gain one Essence capacity and one Blue Knowledge, instead of receiving a crystal automatically.</p>
+                </div>
+              </details>
+            </article>
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Responses and initiative</span><span class="comparison-summary">Unlike ordinary Hearthstone turns, Omen lets both players take eligible fast actions when they have initiative. Plays and activated abilities can use a last-in, first-out stack. Triggered abilities do not necessarily create separate stack entries.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>You can actively respond during eligible opposing action windows rather than relying only on automatic effects.</p>
+                  <p class="comparison-example"><b>Example:</b> An opponent plays a card; you use an eligible Fast cancellation Action before it resolves.</p>
+                </div>
+              </details>
+            </article>
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Attacking and blocking</span><span class="comparison-summary">Both games allow attacks against opposing characters, but Omen has distinct attack and block phases. Defenders can assign eligible blockers; Wards absorb damage and refresh at the start of its controller’s turn.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>Declared attackers can be intercepted by eligible blockers. Wards are distinct from ordinary health.</p>
+                  <p class="comparison-example"><b>Example:</b> An attack aimed at your health can be blocked by a ready eligible unit; its Ward absorbs damage first.</p>
+                </div>
+              </details>
+            </article>
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Decks and victory</span><span class="comparison-summary">Omen starts players at 30 health and five cards. Faction Knowledge gates cards rather than a hero class. Reduce opposing health to zero to win.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>Knowledge requirements govern access during the match rather than a hero class determining the resource identity.</p>
+                  <p class="comparison-example"><b>Example:</b> A card requiring Red and Purple Knowledge needs both thresholds, even if you have enough Essence.</p>
+                </div>
+              </details>
+            </article>
+            <article class="comparison-card">
+              <details class="comparison-detail">
+                <summary><span class="comparison-title">Abilities and replacement effects</span><span class="comparison-summary">Familiar automatic triggers are only part of Omen: activated abilities and effects that change how an event happens create additional sequencing choices. Secrets are not a direct equivalent.</span><span class="comparison-action">Explanation &amp; example</span></summary>
+                <div class="comparison-expanded">
+                  <p>Activated abilities require a deliberate action; replacement effects alter an event rather than simply reacting afterward.</p>
+                  <p class="comparison-example"><b>Example:</b> A hypothetical replacement effect that changes a damage event would modify that event, unlike an ability that triggers after damage.</p>
+                </div>
+              </details>
+            </article>
+          </div>
+          <div class="learn-example">
+            <h3>Change your habits</h3>
+            <p>Do not assume your resources grow automatically or that your opponent must wait for their turn. Plan Study choices around future Knowledge thresholds, reserve Essence for fast responses, and account for blockers before committing attacks.</p>
+          </div>
+        </section>
+        <section id="first">
+          <h2>Your first turns</h2>
+          <p>Start with 30 health, five cards and zero Essence and Knowledge. Normally Study once per turn: gain one current and maximum Essence and one offered Knowledge. Tomes are study-only cards with special effects.</p>
+          <p>For example, a card requiring 3 Essence and 2 Blue Knowledge consumes 3 Essence but leaves the Knowledge intact. Ordinary Essence refreshes at the start of your turn. Use slow actions in eligible main-phase windows and fast actions when initiative permits.</p>
+          <p>Attack with ready eligible units, respond to opposing plays and remember that permanent Ward replenishes at the start of its controller’s turn but ordinary health does not.</p>
+          <a href="rules.html#timing">Read the timing rules ↗</a>
+        </section>
+        <section id="next">
+          <h2>Put it into practice</h2>
+          <p>Every card is free from day one. Explore the full card pool, discover faction synergies and practise unlimited AI drafts in the game client.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="cards.html">Explore cards ↗</a>
+            <a class="button button-quiet" href="quiz.html">Find your faction ↗</a>
+          </div>
+          <p class="source-note">This guide compares core mechanics, not exact rules equivalences or format-specific exceptions. <a href="learn.html">Omen rules reference</a>.</p>
+        </section>
+        <section>
+          <h2>Other crossover guides</h2>
+          <div class="learn-grid guide-links">
+            <article>
+              <h3><a href="learn-magic.html">Magic: The Gathering ↗</a></h3>
+              <p>From lands and mana to Study and Essence.</p>
+            </article>
+            <article>
+              <h3><a href="learn-riftbound.html">Riftbound ↗</a></h3>
+              <p>From battlefield control to direct combat.</p>
+            </article>
+            <article>
+              <h3><a href="learn-yugioh.html">Yu-Gi-Oh! ↗</a></h3>
+              <p>From chains and combo lines to initiative and Study.</p>
+            </article>
+            <article>
+              <h3><a href="learn-pokemon.html">Pokémon TCG ↗</a></h3>
+              <p>From Energy attachments to a shared resource pool.</p>
+            </article>
+            <article>
+              <h3><a href="learn-flesh-and-blood.html">Flesh and Blood ↗</a></h3>
+              <p>From pitch decisions to Study and persistent units.</p>
+            </article>
+            <article>
+              <h3><a href="learn-one-piece.html">One Piece Card Game ↗</a></h3>
+              <p>From DON!! to Essence and Knowledge.</p>
+            </article>
+            <article>
+              <h3><a href="learn-lorcana.html">Disney Lorcana ↗</a></h3>
+              <p>From inking and questing to Study and combat.</p>
+            </article>
+            <article>
+              <h3><a href="learn-eternal.html">Eternal Card Game ↗</a></h3>
+              <p>From Power and Influence to Essence and Knowledge.</p>
+            </article>
+            <article>
+              <h3><a href="learn-runeterra.html">Legends of Runeterra ↗</a></h3>
+              <p>From attack tokens and Spell Mana to initiative, Study and Essence.</p>
+            </article>
+            <article>
+              <h3><a href="learn-star-wars.html">Star Wars: Unlimited ↗</a></h3>
+              <p>From resourcing and alternating actions to Study, Knowledge and responses.</p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="footer-brand">Omen</a>
+    <p>Made to be played. Not purchased.</p>
+    <div class="footer-links">
+      <a href="lore.html">World &amp; Lore</a>
+      <a href="factions.html">Factions</a>
+      <a href="learn.html">Learn to play</a>
+      <a href="cards.html">Card archive</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="https://github.com/pseudohuman92/omen-card-game" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+    <small>© <span id="year"></span> Omen</small>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

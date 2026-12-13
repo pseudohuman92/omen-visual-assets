@@ -1,0 +1,251 @@
+{
+  "pages": [
+    {
+      "filename": "index.html",
+      "title": "Omen — Made to be played. Not purchased.",
+      "description": "Omen — Made to be played, not purchased. A Dark Low Fantasy competitive card game with 272 free cards across Set 1 & Set 2, The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed, Ranked Ladder, Seasonal Battle Pass, and unlimited AI drafts.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/",
+      "og_title": "Omen — Made to be played. Not purchased.",
+      "og_description": "Dark Low Fantasy competitive digital card game. 272 cards free day one, The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed, Ranked Ladder, Best-of-3 sideboarding, Cosmetics-Only Boosters & Battle Pass.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Omen — Made to be played. Not purchased.",
+      "twitter_description": "Dark Low Fantasy competitive digital card game. Every card free from day one, zero resource cards, The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed & Best-of-3 sideboarding.",
+      "extra_styles": [],
+      "nav_active": null,
+      "is_home": true,
+      "has_card_modal": true,
+      "scripts": [
+        {
+          "inline": "if(location.hash===\"#cards\" || new URLSearchParams(location.search).has(\"faction\") || new URLSearchParams(location.search).has(\"q\") || new URLSearchParams(location.search).has(\"deck\")) location.replace(\"cards.html\"+location.search+location.hash);"
+        },
+        {
+          "src": "site.js"
+        },
+        {
+          "src": "app.js"
+        },
+        {
+          "src": "puzzle.js"
+        }
+      ]
+    },
+    {
+      "filename": "cards.html",
+      "title": "Card Gallery & Deckbuilder — Omen",
+      "description": "Explore all 272 Omen cards across Set 1 and Set 2, search rules and flavor text, filter by Borderlands, subtype, Ward, and stats, share ?deck= permalink URLs, and export PNG decklist images.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/cards.html",
+      "og_title": "Card Gallery & Web Deckbuilder — Omen",
+      "og_description": "Browse all 272 Omen cards free from day one. Filter by set, dual-faction Borderlands, subtype, stats, and keywords, share ?deck= URLs, and export PNG decklist images.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Card Gallery & Web Deckbuilder — Omen",
+      "twitter_description": "Browse all 272 Omen cards free from day one, build Constructed decks with 15-card sideboards, share ?deck= URLs, and export PNG decklists.",
+      "extra_styles": [],
+      "nav_active": "cards.html",
+      "is_home": false,
+      "has_card_modal": true,
+      "scripts": [
+        {
+          "src": "site.js"
+        },
+        {
+          "src": "app.js"
+        }
+      ]
+    },
+    {
+      "filename": "factions.html",
+      "title": "Factions — Omen",
+      "description": "Explore Omen's five factions including The Pale Court's 5 lineages and Hollow Covenant's 3 Threshold Patrons, Set 2's 10 dual-faction Borderlands & Choice Tomes, 7 client themes, Cosmetic Sanctuary, and starter emotes.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/factions.html",
+      "og_title": "Factions & Set 2 Borderlands — Omen",
+      "og_description": "Five incompatible factions including Sunset-Gold Pale Court, ten Set 2 dual-faction Borderlands with Choice Tomes, seven client themes, Cosmetic Sanctuary, and emotes.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Factions & Set 2 Borderlands — Omen",
+      "twitter_description": "Explore Omen's five factions, The Pale Court's 5 lineages, Set 2 Borderlands, curated themes, and starter emotes.",
+      "extra_styles": [],
+      "nav_active": "factions.html",
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        },
+        {
+          "src": "app.js"
+        }
+      ]
+    },
+    {
+      "filename": "lore.html",
+      "title": "World & Lore — Omen",
+      "description": "Explore Omen's Dark Low Fantasy world: The Unsealing, the Meridian Discrepancy, Set 2 Borderlands Escalation, 5 Pale Court lineages, 3 Covenant Threshold Patrons, 7 in-world vignettes, and all fifteen character dossiers.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/lore.html",
+      "og_title": "World & Lore — Omen",
+      "og_description": "The Unsealing, Meridian Discrepancy, Set 2 Borderlands Escalation, 7 in-world vignettes, five faction bibles, and all fifteen canonical character dossiers cross-linked to the card archive.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "World & Lore — Omen",
+      "twitter_description": "Explore Omen's Dark Low Fantasy canon, Set 2 Borderlands Escalation, 7 vignettes, and fifteen character dossiers linked directly to the cards.",
+      "extra_styles": [
+        "lore.css"
+      ],
+      "nav_active": "lore.html",
+      "is_home": false,
+      "has_card_modal": true,
+      "scripts": [
+        {
+          "src": "site.js"
+        },
+        {
+          "src": "app.js"
+        }
+      ]
+    },
+    {
+      "filename": "learn.html",
+      "title": "Learn to Play — Omen",
+      "description": "Learn to play Omen: interactive 7-lesson tutorial, 14 in-client Tactical Puzzles, 11 TCG crossover guides, and the complete authoritative rules reference.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/learn.html",
+      "og_title": "Learn to Play — Omen",
+      "og_description": "Choose your Omen learning path: 7-lesson interactive tutorial, 11 crossover guides, 14 in-client Tactical Puzzles, or complete rules reference.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Learn to Play — Omen",
+      "twitter_description": "Learn Omen through interactive lessons, 14 Tactical Puzzles, TCG crossover guides, and the full rules reference.",
+      "extra_styles": [
+        "learn.css"
+      ],
+      "nav_active": "learn.html",
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        }
+      ]
+    },
+    {
+      "filename": "learn-games.html",
+      "title": "Crossover Guides — Omen",
+      "description": "Already play a card game? Compare Omen's Study, Essence, persistent Knowledge, and combat rules with 11 popular TCGs.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/learn-games.html",
+      "og_title": "Crossover Guides — Omen",
+      "og_description": "Compare Omen's Study, Essence, persistent Knowledge, and Ward combat with 11 popular card games.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Crossover Guides — Omen",
+      "twitter_description": "11 crossover guides translating Magic, Hearthstone, LoR, Yu-Gi-Oh!, Pokémon, and more into Omen.",
+      "extra_styles": [
+        "learn.css"
+      ],
+      "nav_active": "learn.html",
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        }
+      ]
+    },
+    {
+      "filename": "tutorial.html",
+      "title": "Your First Match — Omen",
+      "description": "Walk through your first match of Omen in seven interactive lessons covering Study, turn order, Fast responses, and Ward combat — then tackle 14 in-client Tactical Puzzles.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/tutorial.html",
+      "og_title": "Your First Match — Omen Tutorial",
+      "og_description": "Seven interactive lessons using real Omen client screenshots covering Study, turn order, stack responses, and Ward combat.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Your First Match — Omen Tutorial",
+      "twitter_description": "Learn Omen step by step in seven interactive lessons with live Study and Ward widgets.",
+      "extra_styles": [
+        "learn.css"
+      ],
+      "nav_active": "learn.html",
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        },
+        {
+          "src": "lessons.js",
+          "defer": true
+        }
+      ]
+    },
+    {
+      "filename": "rules.html",
+      "title": "Rules Reference — Omen",
+      "description": "Complete Omen rules reference: Study, Essence and persistent Knowledge, 6-Pack Sealed, Best-of-3 sideboarding, Tactical Puzzles, §13.14 Ward absorption, Impulse play, Alternate Victory, and Shrapnel/Displace/Lien/Seal/Rouse/Conclave keywords.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/rules.html",
+      "og_title": "Rules Reference — Omen",
+      "og_description": "Authoritative Omen rules: Study, persistent Knowledge, 6-Pack Sealed, Best-of-3 15-card sideboarding, Ward absorption vs survives damage, Impulse play, Alternate Victory, and complete keyword glossary.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Rules Reference — Omen",
+      "twitter_description": "Complete Omen rules reference including 6-Pack Sealed, Best-of-3 sideboarding, §13.14 Ward rulings, unified Seal, Impulse play, and all interaction keywords.",
+      "extra_styles": [
+        "learn.css"
+      ],
+      "nav_active": "learn.html",
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        }
+      ]
+    },
+    {
+      "filename": "quiz.html",
+      "title": "Find Your Faction — Omen",
+      "description": "Take the 7-question Omen faction affinity quiz to discover whether Parallax, Primordial Strain, Hollow Covenant, Ash Front, or The Pale Court matches your instincts.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/quiz.html",
+      "og_title": "Find Your Faction Quiz — Omen",
+      "og_description": "Take the seven-question Omen faction affinity quiz to find which of the five philosophies matches your instincts.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Find Your Faction Quiz — Omen",
+      "twitter_description": "Seven questions to reveal your Omen faction affinity across Parallax, Strain, Covenant, Ash Front, and The Pale Court.",
+      "extra_styles": [
+        "quiz.css"
+      ],
+      "nav_active": "quiz.html",
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        },
+        {
+          "src": "quiz.js"
+        }
+      ]
+    },
+    {
+      "filename": "changelog.html",
+      "title": "Changelog & Patch Notes — Omen",
+      "description": "Omen Changelog and Patch Notes: Wave 10–13 updates including 14 Tactical Puzzles, Sunset-Gold Pale Court, Cosmetic Sanctuary & Set Boosters, Seasonal Battle Pass, Friends & Direct Challenge, Quests, Replays, 6-Pack Sealed, and 10-Track Soundtrack.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/changelog.html",
+      "og_title": "Changelog & Patch Notes — Omen",
+      "og_description": "Track Omen's release milestones across Waves 9–13: Tactical Puzzles, Pale Court, Cosmetic Boosters, Seasonal Battle Pass, Friends/Direct Challenge, Quests, Replays, 6-Pack Sealed & Soundtrack.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Changelog & Patch Notes — Omen",
+      "twitter_description": "Track Omen's development milestones across Waves 9–13: Tactical Puzzles, Pale Court, Cosmetic Sanctuary, Battle Pass, Friends, 6-Pack Sealed & 10-Track Soundtrack.",
+      "extra_styles": [],
+      "nav_active": null,
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T00:00:00Z",
+  "title": "Design System: Omen website",
+  "extensions": {
+    "breakpoints": [
+      {
+        "name": "max-480",
+        "value": "480px"
+      },
+      {
+        "name": "max-600",
+        "value": "600px"
+      },
+      {
+        "name": "max-620",
+        "value": "620px"
+      },
+      {
+        "name": "max-720",
+        "value": "720px"
+      },
+      {
+        "name": "max-850",
+        "value": "850px"
+      },
+      {
+        "name": "max-1050",
+        "value": "1050px"
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": "0.2s",
+        "purpose": "Button hover and navigation colour transitions"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary button pattern from the website",
+      "html": "<button class=\"ds-primary\">Learn to play</button>",
+      "css": ".ds-primary{background:#f8b83a;color:#0b0a18;border:1px solid #ffd166;min-height:48px;padding:0 21px;font:700 14px Barlow,Arial,sans-serif}.ds-primary:hover{background:#ffd166}.ds-primary:focus-visible{outline:2px solid #22eeff;outline-offset:4px}"
+    },
+    {
+      "name": "Quiet link",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Quiet link pattern from the website",
+      "html": "<a class=\"ds-quiet\" href=\"#preview\">Browse the cards</a>",
+      "css": ".ds-quiet{color:#eae4d9;font:700 14px Barlow,Arial,sans-serif;display:inline-flex;align-items:center;min-height:44px}.ds-quiet:hover{color:white}.ds-quiet:focus-visible{outline:2px solid #22eeff;outline-offset:4px}"
+    },
+    {
+      "name": "Archive search",
+      "kind": "input",
+      "refersTo": "archive-control",
+      "description": "Archive search pattern from the website",
+      "html": "<input class=\"ds-search\" aria-label=\"Search cards\" placeholder=\"Search cards…\">",
+      "css": ".ds-search{background:#1e1b38;color:#fbf6ec;border:1px solid #433e6b;min-height:44px;padding:10px;font:14px Barlow,Arial,sans-serif}.ds-search:focus-visible{outline:2px solid #22eeff;outline-offset:4px}"
+    },
+    {
+      "name": "Faction filter",
+      "kind": "chip",
+      "description": "Faction filter pattern from the website",
+      "html": "<label class=\"ds-chip\"><input type=\"checkbox\" checked> Parallax</label>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;min-height:44px;border:1px solid #433e6b;color:#eae4d9;background:#1e1b38}.ds-chip:has(input:checked){background:#2a2748;border-color:#f8b83a}.ds-chip:focus-within{outline:2px solid #22eeff;outline-offset:4px}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Navigation pattern from the website",
+      "html": "<nav class=\"ds-nav\"><a href=\"#preview\" aria-current=\"page\">Learn to play</a><a href=\"#preview\">Card archive</a></nav>",
+      "css": ".ds-nav{display:flex;gap:24px;background:#0b0a18;padding:16px}.ds-nav a{font:14px Barlow,Arial,sans-serif;color:#a6a3bd}.ds-nav a[aria-current]{color:#fbf6ec;text-underline-offset:7px}.ds-nav a:hover{color:white}.ds-nav a:focus-visible{outline:2px solid #22eeff;outline-offset:4px}"
+    },
+    {
+      "name": "Card preview",
+      "kind": "card",
+      "description": "Card preview pattern from the website",
+      "html": "<article class=\"ds-card\"><h3>Card name</h3><p>Unit · Essence · Knowledge</p><p>Rules text</p></article>",
+      "css": ".ds-card{background:#151329;color:#eae4d9;border:1px solid #433e6b;padding:16px;font:14px Barlow,Arial,sans-serif}.ds-card h3{font:700 24px Barlow Condensed,Arial,sans-serif;margin:0}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Occult Industrial Field Manual",
+    "overview": "A contemporary occult-industrial field manual: grounded, cinematic and restrained. The world is atmospheric; the game is understandable; the interface is effortless. Use original client imagery and the shared visual language in Guides/OMEN_Visual_Aesthetic_Guidelines.md. Preserve moral ambiguity and modern realism rather than generic medieval fantasy.\n\nThe homepage persuades, the archive operates, and learning pages teach. Visual density follows the task, not a single repeated layout. Preserve the existing identity while improving clarity.",
+    "keyCharacteristics": [
+      "Authentic game imagery",
+      "Condensed editorial typography",
+      "Midnight-indigo obsidian surfaces and warm parchment text",
+      "Vibrant Sunset-Gold CTAs and jewel-toned faction accents",
+      "Accessible, predictable interaction"
+    ],
+    "rules": [
+      {
+        "name": "The Colour Discipline Rule",
+        "body": "Keep the foundation desaturated; faction colour identifies content rather than washing entire screens. Target WCAG AA contrast (4.5:1 normal text, 3:1 large text and relevant control boundaries); adjust foregrounds where existing tokens fail.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use Impeccable for website design.",
+      "Do write Omen in prose, not OMEN; preserve original logo artwork.",
+      "Do use original client imagery and verify asset paths in the merged repository.",
+      "Do keep approved design separate from verified runtime and check card examples against Guides/omen_cards.json and rules against Guides/OMEN_Rules_Reference.md.",
+      "Do test desktop, tablet and mobile, keyboard navigation, focus, contrast, reduced motion, empty and error states before shipping.",
+      "Do run Website/check-site.py against the assembled site and validate JavaScript and deployment changes.",
+      "Do preserve free access, no dedicated resource cards and unlimited AI draft messaging without overstating implementation."
+    ],
+    "donts": [
+      "Don't introduce fictional artwork or gameplay claims.",
+      "Don't use generic medieval fantasy, neon gradients, decorative glass, excessive panels or scrolling tickers.",
+      "Don't hide essential information behind hover, rely on colour alone, or clip text behind backgrounds.",
+      "Don't append competing CSS overrides when an existing rule can be corrected.",
+      "Don't claim browser, accessibility or deployment verification without actual evidence."
+    ]
+  }
+}

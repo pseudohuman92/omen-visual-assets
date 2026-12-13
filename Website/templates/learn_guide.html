@@ -1,0 +1,69 @@
+<!-- GENERATED FILE: Edit Website/data/learn_guides.json or Website/templates/learn_guide.html and run python3 Website/build_site.py -->
+{{HEAD}}
+<body>
+{{HEADER}}
+
+  <main>
+    <section class="learn-hero section-wrap">
+      <div class="section-kicker">FIELD MANUAL / CROSSOVER GUIDE</div>
+      <h1>From {{GAME_NAME}} <em>to Omen.</em></h1>
+      <p>{{SUBTITLE}}</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#similarities">Start here ↓</a>
+        <a class="button button-quiet" href="learn.html">Full rules ↗</a>
+      </div>
+    </section>
+    <div class="learn-layout section-wrap">
+      <aside>
+        <nav aria-label="Guide contents" class="learn-nav">
+          <a href="learn-games.html#experienced">All crossover guides</a>
+          <a href="#similarities">01 / Similarities</a>
+          <a href="#differences">02 / Differences</a>
+          <a href="#first">03 / First turns</a>
+          <a href="#next">04 / Next steps</a>
+        </nav>
+      </aside>
+      <div class="learn-content">
+        <section id="similarities">
+          <div class="section-kicker">01 / FAMILIAR GROUND</div>
+          <h2>What carries over</h2>
+          <div class="learn-grid">
+{{SIMILARITIES_CARDS}}
+          </div>
+        </section>
+        <section id="differences">
+          <div class="section-kicker">02 / NEW RULES</div>
+          <h2>What changes</h2>
+          <div class="learn-grid">
+{{DIFFERENCES_CARDS}}
+          </div>
+          <div class="learn-example">
+            <h3>{{HABITS_TITLE}}</h3>
+            <p>{{HABITS_BODY}}</p>
+          </div>
+        </section>
+        <section id="first">
+          <h2>Your first turns</h2>
+{{FIRST_TURNS_PARAGRAPHS}}
+          <a href="rules.html#timing">Read the timing rules ↗</a>
+        </section>
+        <section id="next">
+          <h2>Put it into practice</h2>
+          <p>{{NEXT_BODY}}</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="cards.html">Explore cards ↗</a>
+            <a class="button button-quiet" href="quiz.html">Find your faction ↗</a>
+          </div>
+          <p class="source-note">{{SOURCE_NOTE_HTML}}</p>
+        </section>
+        <section>
+          <h2>Other crossover guides</h2>
+          <div class="learn-grid guide-links">
+{{OTHER_GUIDES_CARDS}}
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+{{FOOTER}}

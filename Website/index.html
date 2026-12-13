@@ -1,0 +1,527 @@
+<!-- @partial:head -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a18">
+  <meta name="description" content="Omen — Made to be played, not purchased. A Dark Low Fantasy competitive card game with 272 free cards across Set 1 &amp; Set 2, The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed, Ranked Ladder, Seasonal Battle Pass, and unlimited AI drafts.">
+  <link rel="canonical" href="https://pseudohuman92.github.io/omen-card-game/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Omen — Made to be played. Not purchased.">
+  <meta property="og:description" content="Dark Low Fantasy competitive digital card game. 272 cards free day one, The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed, Ranked Ladder, Best-of-3 sideboarding, Cosmetics-Only Boosters &amp; Battle Pass.">
+  <meta property="og:url" content="https://pseudohuman92.github.io/omen-card-game/">
+  <meta property="og:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
+  <meta property="og:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Omen — Made to be played. Not purchased.">
+  <meta name="twitter:description" content="Dark Low Fantasy competitive digital card game. Every card free from day one, zero resource cards, The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed &amp; Best-of-3 sideboarding.">
+  <meta name="twitter:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
+  <meta name="twitter:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
+  <title>Omen — Made to be played. Not purchased.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- /@partial:head -->
+<body>
+<!-- @partial:header -->
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Omen home">
+      <img src="assets/client/ui/omen_components/logo/omen_nav_logo.png" alt="Omen">
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="lore.html">World &amp; Lore</a>
+      <a href="quiz.html">Find your faction</a>
+      <a href="factions.html">Factions</a>
+      <a href="learn.html">Learn to play</a>
+      <a href="cards.html">Card archive</a>
+    </nav>
+    <a class="nav-cta" href="#download">Download Omen</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+<!-- /@partial:header -->
+
+  <main id="top">
+    <section class="hero">
+      <div class="section-wrap hero-inner">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">DARK LOW FANTASY COMPETITIVE CARD GAME</div>
+          <h1>MADE TO BE PLAYED. <em>NOT PURCHASED.</em></h1>
+          <p class="hero-description">A digital-first strategy card game where Fallen Seraphs, sunset-gilded Pale Court lineages, chimeric mutation, and clandestine anomaly labs collide with contemporary industrial reality. Every card across Set 1 and Set 2 is free from day one.</p>
+          <div class="promise-strip" aria-label="Core promises">
+            <span class="promise-pill"><i></i>272 Cards Free Day One</span>
+            <span class="promise-pill"><i></i>Zero Resource Cards</span>
+            <span class="promise-pill"><i></i>14 Tactical Puzzles</span>
+            <span class="promise-pill"><i></i>6-Pack Sealed &amp; Bo3</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a>
+            <a class="button button-quiet" href="#tactical-puzzle-widget">Try 1-Turn Puzzle ↓</a>
+            <a class="button button-quiet" href="#download">Download Client</a>
+            <a class="button button-quiet" href="cards.html">Card Gallery &amp; Deckbuilder</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-fan" aria-label="Signature cards from the five factions">
+            <button type="button" class="fan-card" data-open-card="base.ParallaxEntity" style="--accent:#3adcf2">
+              <img src="assets/card-images/base/Parallax%20Entity.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Parallax Entity card art">
+              <div class="fan-card-caption"><strong>Parallax Entity</strong><span>Parallax</span></div>
+            </button>
+            <button type="button" class="fan-card" data-open-card="base.AlphaPredator" style="--accent:#3cd97c">
+              <img src="assets/card-images/base/Alpha%20Predator.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Alpha Predator card art">
+              <div class="fan-card-caption"><strong>Alpha Predator</strong><span>Strain</span></div>
+            </button>
+            <button type="button" class="fan-card" data-open-card="base.InfernalContract" style="--accent:#bc72ff">
+              <img src="assets/card-images/base/Infernal%20Contract.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Infernal Contract card art">
+              <div class="fan-card-caption"><strong>Infernal Contract</strong><span>Covenant</span></div>
+            </button>
+            <button type="button" class="fan-card" data-open-card="base.ShockRaiders" style="--accent:#ff5a47">
+              <img src="assets/card-images/base/Shock%20Raiders.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Shock Raiders card art">
+              <div class="fan-card-caption"><strong>Shock Raiders</strong><span>Ash Front</span></div>
+            </button>
+            <button type="button" class="fan-card" data-open-card="base.AegisCommander" style="--accent:#f8b83a">
+              <img src="assets/card-images/base/Caelen%2C%20Birch-Weir%20Archon.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Caelen, Birch-Weir Archon card art">
+              <div class="fan-card-caption"><strong>Caelen, Birch-Weir Archon</strong><span>Pale Court</span></div>
+            </button>
+          </div>
+          <figure class="hero-game">
+            <img src="assets/client/tutorial/screenshots/01-board-overview.jpg" alt="Omen game client battlefield">
+            <figcaption>
+              <span>Inside Omen — Authoritative Client Battlefield</span>
+              <a class="text-link" href="tutorial.html">7-Lesson Walkthrough ↗</a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="section-wrap">
+        <section class="puzzle-widget" id="tactical-puzzle-widget" aria-labelledby="puzzle-widget-title" data-puzzle-state="playing" data-puzzle-solved="false">
+          <div class="puzzle-header">
+            <div>
+              <div class="section-kicker">PLAYABLE 1-TURN PREVIEW <span>/ PALE COURT &amp; PARALLAX TACTICAL PUZZLE</span></div>
+              <h2 id="puzzle-widget-title">Break the Dusk Perimeter — <em>Find Lethal in 2 Plays</em></h2>
+            </div>
+            <div class="puzzle-hud" aria-label="Puzzle resources">
+              <div class="puzzle-hud-pill puzzle-hud-essence">
+                <span>ESSENCE</span>
+                <strong id="puzzle-essence">3 / 3</strong>
+              </div>
+              <div class="puzzle-hud-pill puzzle-hud-knowledge" title="Persistent Knowledge is never spent when playing cards">
+                <span>KNOWLEDGE (PERSISTENT)</span>
+                <div class="puzzle-knowledge-pips" aria-label="2 Blue Knowledge and 2 Yellow Knowledge">
+                  <img src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue Knowledge">
+                  <img src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue Knowledge">
+                  <img src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow Knowledge">
+                  <img src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow Knowledge">
+                </div>
+              </div>
+              <div class="puzzle-hud-pill puzzle-hud-enemy">
+                <span>OPPONENT</span>
+                <strong id="puzzle-opp-hp">3 HP</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="puzzle-grid">
+            <div class="puzzle-board">
+              <article class="puzzle-unit puzzle-unit-enemy" id="puzzle-enemy-unit">
+                <button type="button" class="puzzle-art-btn" data-open-card="base.GuardianDrone" aria-label="Inspect Briar-Stag Warden">
+                  <img src="assets/card-images/base/Briar-Stag%20Warden.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Briar-Stag Warden card art">
+                </button>
+                <div class="puzzle-unit-info">
+                  <span class="puzzle-unit-state">READY BLOCKER</span>
+                  <h3>Briar-Stag Warden</h3>
+                  <p>Enemy Pale Court unit. Its 2 Ward absorbs the first 2 damage before Health.</p>
+                  <div class="puzzle-stat-row">
+                    <span><b>ATK</b> <em data-stat="atk">2</em></span>
+                    <span><b>HP</b> <em data-stat="hp">2</em></span>
+                    <span class="is-ward"><b>WARD</b> <em data-stat="ward">2</em></span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="puzzle-unit puzzle-unit-ally" id="puzzle-ally-unit">
+                <button type="button" class="puzzle-art-btn" data-open-card="base.AegisCommander" aria-label="Inspect Caelen, Birch-Weir Archon">
+                  <img src="assets/card-images/base/Caelen%2C%20Birch-Weir%20Archon.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Caelen, Birch-Weir Archon card art">
+                </button>
+                <div class="puzzle-unit-info">
+                  <span class="puzzle-unit-state">READY TO ATTACK</span>
+                  <h3>Caelen, Birch-Weir Archon</h3>
+                  <p>Your ready Pale Court unit. Unblocked combat deals 3 lethal damage.</p>
+                  <div class="puzzle-stat-row">
+                    <span><b>ATK</b> <em data-stat="atk">3</em></span>
+                    <span><b>HP</b> <em data-stat="hp">5</em></span>
+                    <span class="is-ward"><b>WARD</b> <em data-stat="ward">2</em></span>
+                  </div>
+                  <button type="button" id="puzzle-attack-btn" class="button button-quiet puzzle-attack-btn">Attack Opponent (3 ATK)</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="puzzle-hand-pane">
+              <div class="puzzle-hand-heading">YOUR HAND (2 FAST ACTIONS)</div>
+              <div class="puzzle-hand">
+                <article class="puzzle-hand-card is-playable" style="--accent:#22eeff">
+                  <div class="puzzle-hand-top">
+                    <button type="button" class="puzzle-mini-art" data-open-card="set2.DefensiveCalculation" aria-label="Inspect Harmonic Ward-Weave">
+                      <img src="assets/card-images/set2/Harmonic%20Ward-Weave.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Harmonic Ward-Weave card art">
+                    </button>
+                    <div>
+                      <div class="puzzle-card-meta"><span>COST 2</span> · <b>FAST ACTION</b></div>
+                      <h4>Harmonic Ward-Weave</h4>
+                      <p>Give Caelen +2 Ward. <b><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue"><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue"><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow"><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow"> Active:</b> Give +3 Ward instead.</p>
+                    </div>
+                  </div>
+                  <button type="button" class="button button-primary puzzle-play-btn" data-puzzle-play="ward-weave">Play (2 Essence)</button>
+                </article>
+
+                <article class="puzzle-hand-card is-playable" style="--accent:#f8b83a">
+                  <div class="puzzle-hand-top">
+                    <button type="button" class="puzzle-mini-art" data-open-card="base.BarrierDischarge" aria-label="Inspect Shattered Ward">
+                      <img src="assets/card-images/base/Shattered%20Ward.png" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Shattered Ward card art">
+                    </button>
+                    <div>
+                      <div class="puzzle-card-meta"><span>COST 1</span> · <b>FAST ACTION</b></div>
+                      <h4>Shattered Ward</h4>
+                      <p>Remove all current Wards from Caelen. Deal that much damage to Briar-Stag Warden.</p>
+                    </div>
+                  </div>
+                  <button type="button" class="button button-primary puzzle-play-btn" data-puzzle-play="shattered-ward">Play (1 Essence)</button>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="puzzle-footer">
+            <p class="puzzle-status" id="puzzle-status" role="status" aria-live="polite">Your Main Phase · 1 turn to win. Briar-Stag Warden’s 2 Ward blocks Caelen cleanly. Sequence your two Fast Actions to shatter the blocker and swing for 3 lethal.</p>
+            <p class="puzzle-hint-box" id="puzzle-hint-box" hidden></p>
+            <div class="puzzle-controls">
+              <button type="button" id="puzzle-hint-btn" class="button button-quiet">Hint (1/2)</button>
+              <button type="button" id="puzzle-reset-btn" class="button button-quiet">Reset Puzzle</button>
+              <a id="puzzle-victory-cta" class="button button-primary" href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer" hidden>Play All 14 Puzzles Free on itch.io ↗</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section-block" id="factions" aria-labelledby="factions-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">FIVE FACTIONS <span>/ INTERACTIVE DOSSIER</span></div>
+            <h2 id="factions-title">Five paths. <em>No clean hands.</em></h2>
+          </div>
+          <p>Select a faction to inspect its philosophy, canonical motto, mechanical identity, and signature cards — including the Sunset-Gold Pale Court.</p>
+        </div>
+
+        <div class="faction-tabs" role="tablist" aria-label="Choose a faction">
+          <button type="button" class="faction-tab" role="tab" aria-selected="true" data-faction-code="BLUE" style="--accent:#3adcf2">
+            <img src="assets/client/card-components/Icons/Factions/Blue.png" alt="">
+            <div><strong>Parallax</strong><span>Observes</span></div>
+          </button>
+          <button type="button" class="faction-tab" role="tab" aria-selected="false" data-faction-code="GREEN" style="--accent:#3cd97c">
+            <img src="assets/client/card-components/Icons/Factions/Green.png" alt="">
+            <div><strong>Strain</strong><span>Adapts</span></div>
+          </button>
+          <button type="button" class="faction-tab" role="tab" aria-selected="false" data-faction-code="PURPLE" style="--accent:#bc72ff">
+            <img src="assets/client/card-components/Icons/Factions/Purple.png" alt="">
+            <div><strong>Covenant</strong><span>Bargains</span></div>
+          </button>
+          <button type="button" class="faction-tab" role="tab" aria-selected="false" data-faction-code="RED" style="--accent:#ff5a47">
+            <img src="assets/client/card-components/Icons/Factions/Red.png" alt="">
+            <div><strong>Ash Front</strong><span>Destroys</span></div>
+          </button>
+          <button type="button" class="faction-tab" role="tab" aria-selected="false" data-faction-code="YELLOW" style="--accent:#f8b83a">
+            <img src="assets/client/card-components/Icons/Factions/Yellow.png" alt="">
+            <div><strong>Pale Court</strong><span>Controls</span></div>
+          </button>
+        </div>
+
+        <div class="faction-stage" id="faction-stage" role="tabpanel" aria-live="polite" style="--accent:#3adcf2">
+          <div class="faction-stage-info">
+            <div class="faction-stage-kicker">BLUE / CORE VERB: OBSERVES</div>
+            <h3>The Parallax Institute</h3>
+            <p class="faction-stage-motto">“Record what cannot agree.”</p>
+            <p class="faction-stage-desc">Clandestine observatories, teaching hospitals, and neural-optics archives measuring real anomalies that refuse ordinary physics.</p>
+            <div class="faction-stage-actions">
+              <a class="button button-primary" href="factions.html#parallax">Read dossier ↗</a>
+              <a class="button button-quiet" href="cards.html?faction=BLUE#cards">Browse Parallax cards</a>
+            </div>
+          </div>
+          <div class="faction-signature-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="competitive-systems" aria-labelledby="competitive-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">WAVES 9–13 <span>/ LIVE COMPETITIVE &amp; PROGRESSION SYSTEMS</span></div>
+            <h2 id="competitive-title">Built for tournament <em>precision.</em></h2>
+          </div>
+          <p>Every competitive, solo, social, and cosmetics-only progression system shipped live across Omen’s server and Godot client — with zero pay-to-win power.</p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="advantage advantage-lead" id="tactical-puzzles">
+            <h3>Tactical Puzzles (14 Scenarios)</h3>
+            <p>Master lethal sequencing, Fast stack responses, Pale Court Turn-Start Transforms, Ward absorption, Rouse/Conclave, and Alternate Victory across 4 Beginner, 5 Intermediate, and 5 Master puzzles with progressive 2-tier hints and instant retry.</p>
+            <a href="learn.html" class="text-link">Explore Training &amp; Rules ↗</a>
+          </article>
+          <article class="advantage advantage-lead" id="set2-sealed">
+            <h3>Set 2 Borderlands &amp; 6-Pack Sealed</h3>
+            <p>Play Expanded (Set 1 + Set 2, 272 cards) or Set 1 Standard, or crack deterministic 6-Pack Sealed pools (60 cards with color &amp; Tome collation, 30–40 card decks, remaining pool as sideboard) in standalone matches or 7W/3L Sealed Runs.</p>
+            <a href="cards.html?set-filter=set2#cards" class="text-link">Browse Set 2 Cards ↗</a>
+          </article>
+          <article class="advantage advantage-lead" id="cosmetic-sanctuary">
+            <h3>Cosmetic Sanctuary &amp; Set Boosters</h3>
+            <p>Strictly cosmetics-only — open duplicate-protected Set 1 &amp; Set 2 Cosmetic Boosters with proportional Omen Shard refunds for Foil, Textless, and 3D Parallax card variants, plus one-click Apply to All Eligible Cards.</p>
+            <a href="factions.html#themes-emotes" class="text-link">Preview Themes &amp; Cosmetics ↗</a>
+          </article>
+          <article class="advantage" id="battle-pass">
+            <h3>Seasonal Battle Pass &amp; Wildcards</h3>
+            <p>Earn Battle Pass XP from matches and quests across 30-tier Free and Premium cosmetic tracks, unlocking Omen Shards, Set Cosmetic Boosters, titles, and 1:1 <strong>Cosmetic Wildcards</strong> redeemable for any unowned card style.</p>
+            <a href="changelog.html#wave-13" class="text-link">Read Wave 13 Notes ↗</a>
+          </article>
+          <article class="advantage" id="social-friends">
+            <h3>Friends, Direct Challenge &amp; Spectate</h3>
+            <p>Manage a live Friends List with online presence, send one-click Bo1/Bo3/Draft Direct Challenges, host Private Lobbies, and watch friends via zero-leak live Spectate — entered through Login/OAuth (Google, Discord, GitHub, itch.io) or instant Play as Guest.</p>
+            <a href="changelog.html#wave-13" class="text-link">See Social &amp; Auth Details ↗</a>
+          </article>
+          <article class="advantage" id="quests-replays">
+            <h3>Quests, Seasons, Profile &amp; Replays</h3>
+            <p>Complete 3 rolling Daily Quests (with daily reroll) and permanent achievements, climb Top-100 monthly Ranked Seasons, sync Cloud Decks across devices, and step through every Bo1 and per-game Bo3 match in the Interactive Replay Viewer.</p>
+            <a href="rules.html#formats" class="text-link">Formats &amp; Seasons ↗</a>
+          </article>
+          <article class="advantage" id="ranked-ladder">
+            <h3>7-Tier Ranked Ladder &amp; Runs</h3>
+            <p>Climb server-authoritative MMR tiers from <strong>Initiate</strong> → <strong>Operative</strong> → <strong>Analyst</strong> → <strong>Warden</strong> → <strong>Arbiter</strong> → <strong>Sovereign</strong> to undivided <strong>Apex</strong>, or enter zero-fee 7-Win / 3-Loss Constructed, Draft, and Sealed Tournament Runs.</p>
+            <a href="rules.html#formats" class="text-link">Ranked &amp; Tournament Runs ↗</a>
+          </article>
+          <article class="advantage" id="bo3-sideboarding">
+            <h3>Best-of-3 &amp; 15-Card Sideboards</h3>
+            <p>Compete in Best-of-3 matches with a 120-second between-game sideboarding window, 3-copy combined caps, loser-plays-first Games 2–3, automatic deck revert, and Novice/Standard/Tactical AI practice.</p>
+            <a href="cards.html#cards" class="text-link">Build a Sideboard Deck ↗</a>
+          </article>
+          <article class="advantage" id="soundtrack-themes">
+            <h3>7 Themes &amp; 10-Track Soundtrack</h3>
+            <p>Switch live between 7 Dark Low Fantasy themes (including Pale Court Sunset Gold and WCAG AAA High-Contrast Accessibility) backed by a 10-track original Dark Low Fantasy soundtrack (8 seamless loops + 2 outcome stingers).</p>
+            <a href="factions.html#themes-emotes" class="text-link">Inspect Themes &amp; Audio ↗</a>
+          </article>
+          <article class="advantage" id="interaction-keywords">
+            <h3>Shrapnel, Displace, Lien &amp; Seal</h3>
+            <p>Every faction wields distinct tactical interaction — Red’s blocker-punishing Shrapnel, Blue’s deck-tucking Displace, Purple’s Lien upkeep tax, and Pale Court’s unified non-numeric Seal, Ward, Rouse, and Conclave.</p>
+            <a href="rules.html#keywords" class="text-link">Read Keyword Glossary ↗</a>
+          </article>
+        </div>
+
+        <div class="emote-showcase" aria-labelledby="emotes-title">
+          <div class="emote-showcase-copy">
+            <div class="section-kicker">IN-MATCH EXPRESSION <span>/ 06 STARTER EMOTES</span></div>
+            <h3 id="emotes-title">Six Faction Sticker Emotes</h3>
+            <p>Communicate across the board with six Dark Low Fantasy starter stickers, backed by server rate-limiting and a persistent Mute Opponent toggle in settings.</p>
+          </div>
+          <div class="emote-grid">
+            <figure class="emote-tile" style="--accent:#f8b83a">
+              <img loading="lazy" src="assets/client/ui/emotes/emote_salute.png" alt="Salute Pale Court starter emote">
+              <figcaption><strong>Salute</strong><span>Pale Court</span></figcaption>
+            </figure>
+            <figure class="emote-tile" style="--accent:#bc72ff">
+              <img loading="lazy" src="assets/client/ui/emotes/emote_well_played.png" alt="Well Played Covenant starter emote">
+              <figcaption><strong>Well Played</strong><span>Covenant</span></figcaption>
+            </figure>
+            <figure class="emote-tile" style="--accent:#3adcf2">
+              <img loading="lazy" src="assets/client/ui/emotes/emote_thinking.png" alt="Thinking Parallax starter emote">
+              <figcaption><strong>Thinking</strong><span>Parallax</span></figcaption>
+            </figure>
+            <figure class="emote-tile" style="--accent:#ff5a47">
+              <img loading="lazy" src="assets/client/ui/emotes/emote_shock.png" alt="Shock Ash Front starter emote">
+              <figcaption><strong>Shock</strong><span>Ash Front</span></figcaption>
+            </figure>
+            <figure class="emote-tile" style="--accent:#3cd97c">
+              <img loading="lazy" src="assets/client/ui/emotes/emote_adapt.png" alt="Adapt Primordial Strain starter emote">
+              <figcaption><strong>Adapt</strong><span>Strain</span></figcaption>
+            </figure>
+            <figure class="emote-tile" style="--accent:#e8a638">
+              <img loading="lazy" src="assets/client/ui/emotes/emote_gg.png" alt="Good Game neutral starter emote">
+              <figcaption><strong>Good Game</strong><span>Neutral</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="why-omen" aria-labelledby="advantages-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">CORE DESIGN PILLARS</div>
+            <h2 id="advantages-title">All the depth. <em>None of the barriers.</em></h2>
+          </div>
+          <p>Designed around your decisions — never your wallet, pack luck, or resource screw.</p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="advantage advantage-lead" id="free-access">
+            <h3>Every card. Free from day one.</h3>
+            <p>No paying for power, no grinding decks, and no gameplay cards locked behind packs. Build any list across Set 1 and Set 2 immediately.</p>
+            <a href="cards.html" class="text-link">Explore the Card Gallery ↗</a>
+          </article>
+          <article class="advantage advantage-lead" id="resource-freedom">
+            <h3>Study replaces resource cards.</h3>
+            <p>No mana flood or mana screw from dedicated land decks. Study eligible cards in hand to build Essence and persistent Knowledge.</p>
+            <a href="rules.html#study" class="text-link">Discover Study ↗</a>
+          </article>
+          <article class="advantage" id="strategic-depth">
+            <h3>Interactive stack &amp; Fast plays.</h3>
+            <p>Fight for initiative, answer activated abilities and threats with Fast plays, and sequence triggered abilities with crisp server-authoritative precision.</p>
+            <a href="rules.html#timing" class="text-link">Read Timing &amp; Stack ↗</a>
+          </article>
+          <article class="advantage" id="digital-first">
+            <h3>Digital-first Transform depth.</h3>
+            <p>26 Transform pairs evolve mid-match, track combat history automatically, and generate evolved forms without tabletop bookkeeping.</p>
+            <a href="cards.html?keyword-filter=Transform" class="text-link">See Transform Cards ↗</a>
+          </article>
+          <article class="advantage" id="practice">
+            <h3>Unlimited AI drafts &amp; Sealed.</h3>
+            <p>Draft 40-card pools or build 6-Pack Sealed decks against Novice, Standard, or Tactical AI with zero entry fees — sharpen lines anytime.</p>
+            <a href="rules.html#practice" class="text-link">Learn About AI &amp; Sealed ↗</a>
+          </article>
+          <article class="advantage" id="customisation">
+            <h3>Cosmetic identity, never power.</h3>
+            <p>Duplicate-protected Cosmetic Boosters, Foil/Textless/3D Parallax styles, Seasonal Battle Pass Wildcards, 7 themes, and 6 emotes customise your table without touching win rates.</p>
+            <a href="factions.html#themes-emotes" class="text-link">Explore Faction Styles ↗</a>
+          </article>
+        </div>
+
+        <div class="mechanic-showcase">
+          <figure>
+            <img loading="lazy" src="assets/client/tutorial/screenshots/04-study.jpg" alt="Study interface in the Omen client">
+            <figcaption>Study cards in hand to grow Essence and persistent Knowledge. <a href="tutorial.html#lesson-4">Try the interactive Study demo</a></figcaption>
+          </figure>
+          <figure>
+            <img loading="lazy" src="assets/client/tutorial/screenshots/06-stack-response.jpg" alt="Stack and response interface in the Omen client">
+            <figcaption>Respond on the stack with Fast cards and contest initiative. <a href="tutorial.html#lesson-6">See how responses resolve</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="world" aria-labelledby="world-title">
+      <div class="section-wrap">
+        <div class="intro-grid">
+          <div>
+            <div class="section-kicker">THE UNSEALING <span>/ SET 2 BORDERLANDS ESCALATION</span></div>
+            <h2 id="world-title">The world has not ended. <em>Something beneath it woke.</em></h2>
+          </div>
+          <div class="intro-text">
+            <p>In the weathered concrete and industrial corridors of the modern world, real supernatural and anomalous forces refuse to stay buried. Fallen Seraphs, Infernal Brokers, and Abyssal Old Gods sign binding ledgers in subterranean vaults. Five Pale Court lineages — Twilight Fae, Dusk-Vampires, Moonlit Gargoyles, Lycans, and Bog-Dryads — hold sunset-gold ward perimeters while chimeric Strain Nests shelter the altered.</p>
+            <p>Explore the <strong>Set 2 Borderlands Escalation</strong>, 7 in-world vignettes, and all 15 character dossiers here or inside the in-client Lore Codex.</p>
+            <a class="text-link" href="lore.html">Enter the World &amp; Lore Hub ↗</a>
+          </div>
+        </div>
+        <div class="intro-stats">
+          <div><strong>05</strong><span>Factions &amp; 10 Set 2 Borderlands</span></div>
+          <div><strong id="stat-cards" data-card-count>272</strong><span>Illustrated Cards Free in Archive</span></div>
+          <div><strong>15 + 07</strong><span>Character Dossiers &amp; In-World Vignettes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block download-section" id="download" aria-labelledby="download-title">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker" id="download-kicker">PLAY OR INSTALL <span>/ WEBGL BROWSER &amp; NATIVE BUILDS</span></div>
+            <h2 id="download-title">Play or Download <em>Omen.</em></h2>
+          </div>
+          <p>Jump in instantly in your browser on itch.io (WebGL, zero install) or install a native desktop client for Windows, macOS, or Linux. Always free.</p>
+        </div>
+
+        <div class="webplay-banner" id="webplay-banner">
+          <div>
+            <div class="section-kicker">INSTANT PLAY <span>/ ZERO DOWNLOAD</span></div>
+            <h3>Play in Browser (WebGL on itch.io)</h3>
+            <p>Launch straight into Omen from any modern desktop browser with one-click <strong>Play as Guest</strong> or federated OAuth login — ideal for jumping immediately into Tactical Puzzles, AI Drafts, 6-Pack Sealed, and online matches. Native builds below offer the sharpest Foil/3D Parallax shaders and full local performance.</p>
+          </div>
+          <a class="button button-primary" href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a>
+        </div>
+
+        <div class="download-options" id="download-options">
+          <div class="download-option">
+            <h3>Windows</h3>
+            <p>Native desktop executable · Full shaders &amp; audio</p>
+            <a class="button button-primary" href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Get Windows Build ↗</a>
+          </div>
+          <div class="download-option">
+            <h3>macOS</h3>
+            <p>Native desktop ZIP archive · Full shaders &amp; audio</p>
+            <a class="button button-primary" href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Get macOS Build ↗</a>
+          </div>
+          <div class="download-option">
+            <h3>Linux</h3>
+            <p>64-bit native binary · Full shaders &amp; audio</p>
+            <a class="button button-primary" href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Get Linux Build ↗</a>
+          </div>
+        </div>
+
+        <p class="download-notes" id="download-notes">
+          <a href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a> ·
+          <a href="changelog.html">Changelog &amp; patch notes ↗</a> ·
+          <a href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">All GitHub releases ↗</a>
+        </p>
+        <p class="source-note" id="download-source-note">Download metadata loads dynamically from releases.json. Review the Changelog for Wave 10–13 feature updates.</p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="section-wrap closing-inner">
+        <div>
+          <div class="section-kicker">IDENTITY PROTOCOL / 005</div>
+          <h2>What will you <em>become?</em></h2>
+          <p>Take the seven-question faction affinity quiz to see which of Omen’s five philosophies matches your instincts.</p>
+        </div>
+        <a class="button button-primary" href="quiz.html">Find your faction ↗</a>
+      </div>
+    </section>
+  </main>
+
+<!-- @partial:footer -->
+  <footer class="footer">
+    <a href="#top" class="footer-brand">Omen</a>
+    <p>Made to be played. Not purchased.</p>
+    <div class="footer-links">
+      <a href="lore.html">World &amp; Lore</a>
+      <a href="factions.html">Factions</a>
+      <a href="learn.html">Learn to play</a>
+      <a href="cards.html">Card archive</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="https://github.com/pseudohuman92/omen-card-game" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+    <small>© <span id="year"></span> Omen</small>
+  </footer>
+
+  <div class="modal" id="card-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-panel">
+      <button class="modal-close" type="button" data-close="true" aria-label="Close">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script>if(location.hash==="#cards" || new URLSearchParams(location.search).has("faction") || new URLSearchParams(location.search).has("q") || new URLSearchParams(location.search).has("deck")) location.replace("cards.html"+location.search+location.hash);</script>
+  <script src="site.js"></script>
+  <script src="app.js"></script>
+  <script src="puzzle.js"></script>
+</body>
+</html>
+<!-- /@partial:footer -->
