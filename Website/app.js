@@ -82,7 +82,7 @@ const FACTIONS = {
     mechanics: 'Ward · Rouse · Conclave · Seal · Retaliate · Transform',
     description:
       'A sunset-gold sanctuary compact uniting five Dark Low Fantasy lineages — Twilight Fae, Dusk-Vampires, Moonlit Gargoyles, Lycan Pack-Wardens, and Bog-Dryads — alongside contracted municipal ward-grids and private containment enclaves.',
-    signatures: ['base.AegisCommander', 'base.DirectorateApexRig', 'base.ReconDrone']
+    signatures: ['base.CaelenBirchWeirArchon', 'base.SovereignOfTheOldBlood', 'base.FenLanternWisp']
   }
 };
 

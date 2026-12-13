@@ -214,14 +214,14 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       await page.locator('#keyword-filter').selectOption('Lien');
       await page.locator('[data-card-id="base.ForeclosureWrit"]').waitFor();
       await page.locator('#keyword-filter').selectOption('Seal');
-      await page.locator('[data-card-id="base.ContainmentLockdown"]').waitFor();
+      await page.locator('[data-card-id="base.OathstoneSeal"]').waitFor();
       await page.locator('#keyword-filter').selectOption('Conclave');
-      await page.locator('[data-card-id="base.AegisCommander"]').waitFor();
+      await page.locator('[data-card-id="base.CaelenBirchWeirArchon"]').waitFor();
       await page.locator('#reset-filters').click();
 
       // 10-Borderland quick filter chip + hybrid mode
       await page.locator('.borderland-chip[data-borderland="GREEN+YELLOW"]').click();
-      await page.locator('[data-card-id="set2.LivingRampart"]').waitFor();
+      await page.locator('[data-card-id="set2.MossGrownGargoyle"]').waitFor();
       assert.equal(await page.locator('#faction-match').inputValue(), 'hybrid');
       await page.locator('#reset-filters').click();
 
@@ -252,7 +252,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       // Web Deckbuilder: add to Main + Sideboard, export # Sideboard code, import & 3-copy limit
       await page.locator('[data-add-main="base.AlphaPredator"]').click();
       await page.locator('#card-search').fill('Edict of Stone');
-      await page.locator('[data-add-sb="base.ExclusionOrder"]').click();
+      await page.locator('[data-add-sb="base.EdictOfStone"]').click();
       await page.locator('#toggle-deckbuilder').click();
       await page.locator('#deckbuilder-drawer.is-open').waitFor();
       await page.locator('#deck-copy-btn').click();
@@ -262,7 +262,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       assert.match(exported, /1;base\.ExclusionOrder/);
 
       // Import client format & test 3-copy combined limit
-      await page.locator('#deck-code-box').fill('# Sunset Protocol\n3;base.AlphaPredator\n2;set2.AshenReclaimer\n# Sideboard\n2;base.ExclusionOrder');
+      await page.locator('#deck-code-box').fill('# Sunset Protocol\n3;base.AlphaPredator\n2;set2.AshenReclaimer\n# Sideboard\n2;base.EdictOfStone');
       await page.locator('#deck-import-btn').click();
       assert.match(await page.locator('#deck-tab-main').textContent(), /Main \(5\)/);
       assert.match(await page.locator('#deck-tab-sideboard').textContent(), /Sideboard \(2\/15\)/);
