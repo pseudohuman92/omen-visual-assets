@@ -281,11 +281,12 @@ def main() -> int:
     # 4. CSS url(...) integrity & color-mix() solid fallback check.
     for css_path in sorted(root.rglob('*.css')):
         css_text = css_path.read_text(encoding='utf-8')
+        url_base = root if css_path.parent.name == 'styles' else css_path.parent
         for raw_url in CSS_URL_RE.findall(css_text):
             u = urlsplit(raw_url)
             if u.scheme or u.netloc or raw_url.startswith('data:'):
                 continue
-            target = (css_path.parent / unquote(u.path)).resolve()
+            target = (url_base / unquote(u.path)).resolve()
             if not target.exists():
                 errors.append(f'{css_path.name}: missing CSS url({raw_url})')
 
@@ -296,7 +297,7 @@ def main() -> int:
                 if len(bg_decls) < 2 or 'color-mix(' in bg_decls[0]:
                     errors.append(f'{css_path.name}: color-mix() rule missing preceding solid background fallback')
 
-    # 5. Forbidden/retired terms across HTML, CSS, JS, templates/partials/JSON, and Website/sync-art.py.
+    # 5. Forbidden/retired terms across HTML, CSS, JS, templates/partials/JSON, styles/scripts partials, and Website/sync-art.py.
     scan_files = [
         *sorted(root.glob('*.html')),
         *sorted(root.glob('*.css')),
@@ -304,6 +305,8 @@ def main() -> int:
         *sorted((website_src / '_partials').glob('*.html')),
         *sorted((website_src / 'templates').glob('*.html')),
         *sorted((website_src / 'data').glob('*.json')),
+        *sorted((website_src / 'styles').glob('*.css')),
+        *sorted((website_src / 'scripts').glob('*.js')),
     ]
     sync_script = website_src / 'sync-art.py'
     if sync_script.is_file():

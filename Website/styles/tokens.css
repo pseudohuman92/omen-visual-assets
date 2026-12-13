@@ -1,0 +1,124 @@
+/* OMEN — Dark Low Fantasy Web Design System
+   Palette discipline: 70–75% midnight-indigo obsidian foundation, 15–20% warm parchment/slate, 10% vibrant jewel & Sunset-Gold accents.
+   Typography: Barlow Condensed (display), Barlow (UI/body), Cormorant Garamond (lore/motto serif accent), ui-monospace (metadata). */
+
+:root {
+  --bg: #0b0a18;
+  --surface: #151329;
+  --raised: #1e1b38;
+  --inset: #0f0d1f;
+  --line: #2a2748;
+  --line-strong: #433e6b;
+  --paper: #eae4d9;
+  --paper-bright: #fbf6ec;
+  --muted: #a6a3bd;
+  --focus: #22eeff;
+
+  --gold: #f8b83a;
+  --gold-deep: #e8a638;
+  --ember: #d44d3a;
+  --ember-hover: #f8b83a;
+  --cta-ink: #0b0a18;
+
+  --blue: #3adcf2;
+  --green: #3cd97c;
+  --purple: #bc72ff;
+  --purple-wax: #a63d66;
+  --red: #ff5a47;
+  --yellow: #f8b83a;
+  --neutral: #b5b2c2;
+
+  --display: "Barlow Condensed", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --body: "Barlow", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --radius: 2px;
+  --radius-md: 4px;
+  --shadow: 0 24px 64px rgba(5, 4, 14, 0.68);
+  --max-width: 1320px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  color: var(--paper);
+  font-family: var(--body);
+  font-size: 16px;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--paper);
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.section-wrap {
+  width: min(var(--max-width), 100%);
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 56px);
+}
+
+.section-kicker {
+  font: 600 11px/1.2 var(--mono);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.section-kicker span {
+  color: var(--ember-hover);
+}
+
+.motto-serif {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}

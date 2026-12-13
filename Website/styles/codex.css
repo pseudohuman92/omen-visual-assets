@@ -1,0 +1,463 @@
+/* ==========================================================================
+   FACTIONS PAGE (factions.html)
+   ========================================================================== */
+
+.dossier-intro {
+  padding-block: clamp(44px, 6vw, 76px) 28px;
+}
+
+.dossier-intro h1 {
+  margin: 0 0 14px;
+  font: 800 clamp(40px, 6vw, 72px)/0.95 var(--display);
+  text-transform: uppercase;
+  color: var(--paper-bright);
+}
+
+.dossier-intro h1 em {
+  font-style: normal;
+  color: var(--ember-hover);
+}
+
+.dossier-intro p {
+  margin: 0;
+  max-width: 62ch;
+  color: #c5c2b8;
+  font-size: 18px;
+}
+
+.dossier-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: min(var(--max-width), 100%);
+  margin: 0 auto 28px;
+  padding-inline: clamp(20px, 5vw, 56px);
+}
+
+.dossier-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-top: 2px solid var(--accent);
+  font: 700 14px/1 var(--display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--paper-bright);
+}
+
+.dossier-nav a img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.dossier {
+  padding-block: 44px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 84px;
+}
+
+.dossier-banner {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 24px;
+  background: var(--surface);
+  background:
+    radial-gradient(circle at 0% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%),
+    var(--surface);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  margin-bottom: 24px;
+}
+
+.dossier-banner img {
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  object-fit: cover;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+}
+
+.dossier-banner h2 {
+  margin: 4px 0 8px;
+  font: 800 clamp(32px, 4vw, 48px)/0.98 var(--display);
+  text-transform: uppercase;
+  color: var(--paper-bright);
+}
+
+.dossier-motto {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 24px;
+  color: var(--paper);
+}
+
+.dossier-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.dossier-columns article {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.dossier h3 {
+  margin: 22px 0 12px;
+  font: 700 22px/1.1 var(--display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--paper-bright);
+}
+
+.dossier-columns h3 {
+  margin-top: 0;
+}
+
+.dossier h4 {
+  margin: 14px 0 4px;
+  font: 600 11px/1.2 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.dossier-strategy {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.dossier-strategy article {
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+
+.dossier-strategy span {
+  display: block;
+  font: 700 12px/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.dossier-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.dossier-cards a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 14px;
+  background: var(--raised);
+  border: 1px solid var(--line-strong);
+  font: 600 13px/1 var(--body);
+  color: var(--paper-bright);
+}
+
+.dossier-cards a:hover {
+  border-color: var(--accent);
+}
+
+.signature-play {
+  margin-top: 24px;
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--accent);
+}
+
+.signature-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.signature-cards a {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 14px;
+  padding: 14px;
+  background: var(--inset);
+  border: 1px solid var(--line);
+  align-items: start;
+}
+
+.signature-cards a:hover {
+  border-color: var(--accent);
+}
+
+.signature-cards img {
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.signature-cards strong {
+  display: block;
+  font: 700 18px/1.1 var(--display);
+  color: var(--paper-bright);
+}
+
+.signature-cards span {
+  display: block;
+  margin: 4px 0 6px;
+  font: 600 10px/1.2 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.signature-cards p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+  white-space: pre-line;
+}
+
+/* 10 Dual-Faction Archetypes Strip */
+.hybrid-strip {
+  padding-block: 48px;
+  border-top: 1px solid var(--line);
+}
+
+.hybrid-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+}
+
+.hybrid-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid transparent;
+  background-image: linear-gradient(var(--surface), var(--surface)), linear-gradient(90deg, var(--c1), var(--c2));
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  transition: transform 0.16s ease;
+}
+
+.hybrid-card:hover {
+  transform: translateY(-2px);
+}
+
+.hybrid-card strong {
+  font: 700 18px/1.1 var(--display);
+  text-transform: uppercase;
+  color: var(--paper-bright);
+}
+
+.hybrid-card span {
+  font: 600 10px/1.2 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hybrid-card p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #bcb9af;
+}
+
+.dossier-note {
+  padding-block: 28px 56px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.dossier-note a {
+  color: var(--focus);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Unified Footer */
+.footer {
+  padding: 36px clamp(20px, 5vw, 56px);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 28px;
+  border-top: 1px solid var(--line);
+  background: #070612;
+}
+
+.footer-brand {
+  font: 800 24px/1 var(--display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--paper-bright);
+}
+
+.footer p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+
+.footer-links a {
+  font: 600 11px/1 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-links a:hover {
+  color: var(--paper-bright);
+}
+
+.footer small {
+  font: 500 11px/1.2 var(--mono);
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1080px) {
+  .hero-inner,
+  .faction-stage,
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .advantages-grid,
+  .download-options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .faction-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .nav-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: #0f0d1f;
+    border-bottom: 1px solid var(--line-strong);
+    padding: 8px 20px 16px;
+  }
+
+  .nav-links.is-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    border-bottom: 1px solid var(--line);
+    padding: 12px 4px;
+  }
+
+  .dossier-banner,
+  .dossier-columns,
+  .dossier-strategy,
+  .signature-cards,
+  .mechanic-showcase,
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier-banner img {
+    max-width: 200px;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-fan {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .hero-fan .fan-card {
+    flex: 0 0 calc((100% - 16px) / 3);
+    max-width: calc((100% - 16px) / 3);
+  }
+
+  .faction-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .faction-signature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .advantages-grid,
+  .download-options,
+  .intro-stats,
+  .modal-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .catalog-card-body {
+    padding: 10px;
+  }
+
+  .catalog-card h3 {
+    font-size: 17px;
+  }
+}

@@ -11,12 +11,12 @@ Framework-free static multi-page website for **OMEN**, aligned with the monorepo
 - `learn.html`, `tutorial.html`, `rules.html`, `learn-games.html`, `learn-*.html` — 7-lesson interactive tutorial (Study & Ward widgets), complete post-Pale-Court rules reference (`Ward`, `Rouse N`, `Conclave N`, unified non-numeric `Seal`, `Shrapnel N`, `Displace N`, `Lien N`, `6-Pack Sealed`, Bo3 sideboarding, §13.14 Ward rulings, Impulse play, Alternate Victory), and 11 formatted crossover guides generated from `data/learn_guides.json` + `templates/learn_guide.html`.
 - `quiz.html` — Seven-question client-side faction affinity quiz.
 - `changelog.html` & `releases.json` — Structured release manifest and Wave 9–13 patch history.
-- `build_site.py`, `_partials/{head,header,footer}.html`, `templates/learn_guide.html`, `data/{pages,learn_guides}.json` — Zero-dependency static template & partial builder ensuring single-source chrome, OpenGraph/Twitter metadata, and crossover guide parity across all 21 public URLs.
+- `build_site.py`, `_partials/{head,header,footer}.html`, `templates/learn_guide.html`, `data/{pages,learn_guides}.json`, `styles/{tokens,layout,cards,codex,deckbuilder,widgets}.css`, `scripts/{catalog,deck_share,filters,api}.js` — Zero-dependency static template & asset-partial builder ensuring single-source chrome, OpenGraph/Twitter metadata, crossover guide parity, and deterministic `styles.css` + `app.js` bundles across all 21 public URLs.
 - `site.js`, `favicon.svg`, `sitemap.xml`, `robots.txt` — Shared chrome helper and full SEO/OG metadata across all 21 HTML routes.
 
 ## Static Template Build & Verification
 
-Edit shared chrome in `Website/_partials/`, route metadata in `Website/data/pages.json`, or crossover guides in `Website/data/learn_guides.json` + `Website/templates/learn_guide.html`, then rebuild & verify:
+Edit shared chrome in `Website/_partials/`, route metadata in `Website/data/pages.json`, crossover guides in `Website/data/learn_guides.json` + `Website/templates/learn_guide.html`, stylesheets in `Website/styles/*.css`, or application modules in `Website/scripts/*.js`, then rebuild & verify:
 
 ```sh
 python3 Website/build_site.py
