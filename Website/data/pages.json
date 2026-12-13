@@ -246,6 +246,27 @@
           "src": "site.js"
         }
       ]
+    },
+    {
+      "filename": "meta.html",
+      "title": "Global Meta Analytics — Omen",
+      "description": "Anonymized weekly Omen metagame snapshots: faction win rates, play vs draw splits, 5x5 faction matchup matrix, top cards, and interactive hypergeometric draw-odds calculator.",
+      "canonical_url": "https://pseudohuman92.github.io/omen-card-game/meta.html",
+      "og_title": "Global Meta Analytics — Omen",
+      "og_description": "Explore anonymized Omen faction win rates, play/draw splits, 5x5 matchup matrix, top cards, and exact hypergeometric opening-hand odds.",
+      "og_image": "https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg",
+      "og_image_alt": "Omen Dark Low Fantasy competitive digital card game battlefield",
+      "twitter_title": "Global Meta Analytics — Omen",
+      "twitter_description": "Anonymized weekly Omen metagame snapshots, 5x5 matchup matrix, top cards, and hypergeometric draw-odds calculator.",
+      "extra_styles": [],
+      "nav_active": null,
+      "is_home": false,
+      "has_card_modal": false,
+      "scripts": [
+        {
+          "src": "site.js"
+        }
+      ]
     }
   ]
 }

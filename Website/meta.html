@@ -1,0 +1,646 @@
+<!-- @partial:head -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a18">
+  <meta name="description" content="Anonymized weekly Omen metagame snapshots: faction win rates, play vs draw splits, 5x5 faction matchup matrix, top cards, and interactive hypergeometric draw-odds calculator.">
+  <link rel="canonical" href="https://pseudohuman92.github.io/omen-card-game/meta.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Omen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Global Meta Analytics — Omen">
+  <meta property="og:description" content="Explore anonymized Omen faction win rates, play/draw splits, 5x5 matchup matrix, top cards, and exact hypergeometric opening-hand odds.">
+  <meta property="og:url" content="https://pseudohuman92.github.io/omen-card-game/meta.html">
+  <meta property="og:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
+  <meta property="og:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Global Meta Analytics — Omen">
+  <meta name="twitter:description" content="Anonymized weekly Omen metagame snapshots, 5x5 matchup matrix, top cards, and hypergeometric draw-odds calculator.">
+  <meta name="twitter:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
+  <meta name="twitter:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
+  <title>Global Meta Analytics — Omen</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- /@partial:head -->
+<body>
+<!-- @partial:header -->
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Omen home">
+      <img src="assets/client/ui/omen_components/logo/omen_nav_logo.png" alt="Omen">
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="lore.html">World &amp; Lore</a>
+      <a href="quiz.html">Find your faction</a>
+      <a href="factions.html">Factions</a>
+      <a href="learn.html">Learn to play</a>
+      <a href="cards.html">Card archive</a>
+    </nav>
+    <a class="nav-cta" href="index.html#download">Download Omen</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+<!-- /@partial:header -->
+
+  <style>
+    .meta-shell {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    .meta-hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid rgba(248, 184, 58, 0.22);
+      padding-bottom: 1.5rem;
+    }
+    .meta-hero h1 {
+      font-family: "Barlow Condensed", sans-serif;
+      font-size: clamp(2.1rem, 4vw, 3.2rem);
+      letter-spacing: 0.03em;
+      margin: 0.35rem 0 0.5rem;
+      text-transform: uppercase;
+    }
+    .meta-hero h1 em {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      color: #f8b83a;
+      text-transform: none;
+    }
+    .meta-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      align-items: center;
+    }
+    .meta-select {
+      background: #141326;
+      color: #f3efe6;
+      border: 1px solid rgba(248, 184, 58, 0.32);
+      border-radius: 6px;
+      padding: 0.45rem 0.75rem;
+      font: 600 0.85rem/1.2 "Barlow", sans-serif;
+    }
+    .meta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.7rem;
+      border-radius: 999px;
+      font: 600 0.78rem/1 "Barlow Condensed", sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: #18172e;
+      border: 1px solid rgba(248, 184, 58, 0.28);
+      color: #e8a638;
+    }
+    .meta-badge.is-live {
+      color: #3cd97c;
+      border-color: rgba(60, 217, 124, 0.45);
+    }
+    .meta-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .meta-kpi-card {
+      background: #131224;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+    }
+    .meta-kpi-card span {
+      display: block;
+      font: 700 0.75rem/1.2 "Barlow Condensed", sans-serif;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #9ea6a8;
+    }
+    .meta-kpi-card strong {
+      display: block;
+      margin-top: 0.35rem;
+      font: 800 1.75rem/1.1 "Barlow Condensed", sans-serif;
+      color: #f3efe6;
+    }
+    .meta-panel {
+      background: #121122;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 12px;
+      padding: 1.35rem 1.4rem;
+      margin-bottom: 1.6rem;
+    }
+    .meta-panel h2 {
+      font: 700 1.25rem/1.2 "Barlow Condensed", sans-serif;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin: 0 0 1rem;
+      color: #f3efe6;
+    }
+    .meta-table-wrap {
+      overflow-x: auto;
+    }
+    .meta-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .meta-table th,
+    .meta-table td {
+      padding: 0.6rem 0.65rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      text-align: right;
+      white-space: nowrap;
+    }
+    .meta-table th:first-child,
+    .meta-table td:first-child {
+      text-align: left;
+    }
+    .meta-table th {
+      font: 700 0.76rem/1.2 "Barlow Condensed", sans-serif;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #9ea6a8;
+    }
+    .faction-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 600;
+    }
+    .faction-chip img {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+    }
+    .share-bar-track {
+      display: inline-block;
+      width: 84px;
+      height: 7px;
+      background: #23223b;
+      border-radius: 4px;
+      overflow: hidden;
+      vertical-align: middle;
+      margin-right: 0.45rem;
+    }
+    .share-bar-fill {
+      display: block;
+      height: 100%;
+      border-radius: 4px;
+    }
+    .wr-pos { color: #3cd97c; font-weight: 600; }
+    .wr-neg { color: #ff6b5a; font-weight: 600; }
+    .wr-neu { color: #d8d6ce; }
+    .meta-two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+    .hg-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .hg-field label {
+      display: block;
+      font: 700 0.74rem/1.2 "Barlow Condensed", sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9ea6a8;
+      margin-bottom: 0.3rem;
+    }
+    .hg-field input,
+    .hg-field select {
+      width: 100%;
+      box-sizing: border-box;
+      background: #18172e;
+      color: #f3efe6;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 6px;
+      padding: 0.45rem 0.6rem;
+      font: 600 0.92rem/1.2 "Barlow", sans-serif;
+    }
+    .hg-result-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 0.85rem 1rem;
+      background: #18172e;
+      border-radius: 8px;
+      border: 1px solid rgba(248, 184, 58, 0.25);
+    }
+    .hg-result-strip div {
+      flex: 1 1 130px;
+    }
+    .hg-result-strip span {
+      display: block;
+      font: 700 0.72rem/1.2 "Barlow Condensed", sans-serif;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9ea6a8;
+    }
+    .hg-result-strip strong {
+      font: 800 1.35rem/1.2 "Barlow Condensed", sans-serif;
+      color: #f8b83a;
+    }
+  </style>
+
+  <main class="meta-shell" id="meta-app" data-api-base="/api/meta/snapshot">
+    <section class="meta-hero">
+      <div>
+        <div class="section-kicker">COMPETITIVE TELEMETRY <span>/ ANONYMIZED WEEKLY SNAPSHOT</span></div>
+        <h1>Global Meta <em>Analytics</em></h1>
+        <p class="hero-description">Aggregated faction win rates, play-vs-draw splits, 5×5 matchup matrix, and exact hypergeometric draw-odds calculator. Strictly zero PII — no player identities or private decklists are ever exposed.</p>
+      </div>
+      <div class="meta-controls">
+        <label for="meta-format" class="sr-only">Format</label>
+        <select id="meta-format" class="meta-select" aria-label="Format filter">
+          <option value="constructed" selected>Constructed</option>
+          <option value="draft">Draft &amp; Sealed</option>
+          <option value="all">All Formats</option>
+        </select>
+        <label for="meta-window" class="sr-only">Time window</label>
+        <select id="meta-window" class="meta-select" aria-label="Time window filter">
+          <option value="7d" selected>Last 7 Days</option>
+          <option value="30d">Last 30 Days</option>
+          <option value="season">Current Season</option>
+        </select>
+        <span class="meta-badge" id="meta-source-badge">Static Baseline</span>
+        <span class="meta-badge">Zero PII · Cached</span>
+      </div>
+    </section>
+
+    <section class="meta-kpi-grid" aria-label="Global metagame summary">
+      <article class="meta-kpi-card">
+        <span>Sample Size</span>
+        <strong id="kpi-matches">—</strong>
+      </article>
+      <article class="meta-kpi-card">
+        <span>Average Turns</span>
+        <strong id="kpi-turns">—</strong>
+      </article>
+      <article class="meta-kpi-card">
+        <span>On The Play Win Rate</span>
+        <strong id="kpi-play-wr">—</strong>
+      </article>
+      <article class="meta-kpi-card">
+        <span>On The Draw Win Rate</span>
+        <strong id="kpi-draw-wr">—</strong>
+      </article>
+    </section>
+
+    <section class="meta-panel" aria-labelledby="factions-heading">
+      <h2 id="factions-heading">Faction Standings &amp; Play/Draw Splits</h2>
+      <div class="meta-table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Faction</th>
+              <th>Meta Share</th>
+              <th>Matches</th>
+              <th>Win Rate</th>
+              <th>On Play</th>
+              <th>On Draw</th>
+              <th>Avg Turns</th>
+            </tr>
+          </thead>
+          <tbody id="faction-standings-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="meta-panel" aria-labelledby="matrix-heading">
+      <h2 id="matrix-heading">5×5 Faction Matchup Matrix (Row vs Column)</h2>
+      <div class="meta-table-wrap">
+        <table class="meta-table">
+          <thead>
+            <tr>
+              <th>Faction</th>
+              <th>vs Parallax (B)</th>
+              <th>vs Strain (G)</th>
+              <th>vs Covenant (P)</th>
+              <th>vs Ash Front (R)</th>
+              <th>vs Pale Court (Y)</th>
+            </tr>
+          </thead>
+          <tbody id="matchup-matrix-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="meta-two-col">
+      <section class="meta-panel" aria-labelledby="top-cards-heading">
+        <h2 id="top-cards-heading">Top Meta Cards</h2>
+        <div class="meta-table-wrap">
+          <table class="meta-table">
+            <thead>
+              <tr>
+                <th>Card</th>
+                <th>Faction</th>
+                <th>Inclusion</th>
+                <th>Win Rate</th>
+                <th>Avg Copies</th>
+              </tr>
+            </thead>
+            <tbody id="top-cards-body"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="meta-panel" aria-labelledby="hypergeo-heading">
+        <h2 id="hypergeo-heading">Hypergeometric Draw-Odds Calculator</h2>
+        <p style="margin-top:0;color:#aeb4b2;font-size:0.88rem;">Exact OMEN opening hand (5 cards; first turn on Play has no automatic draw) and Turn-N cumulative probability <code>P(X ≥ k)</code>.</p>
+        <div class="hg-grid">
+          <div class="hg-field">
+            <label for="hg-deck">Deck Size (N)</label>
+            <input id="hg-deck" type="number" min="15" max="120" value="45">
+          </div>
+          <div class="hg-field">
+            <label for="hg-copies">Copies (K)</label>
+            <input id="hg-copies" type="number" min="1" max="30" value="3">
+          </div>
+          <div class="hg-field">
+            <label for="hg-hits">At Least (k)</label>
+            <input id="hg-hits" type="number" min="1" max="5" value="1">
+          </div>
+          <div class="hg-field">
+            <label for="hg-turn">By Turn (T)</label>
+            <input id="hg-turn" type="number" min="1" max="12" value="3">
+          </div>
+          <div class="hg-field">
+            <label for="hg-order">Turn Order</label>
+            <select id="hg-order">
+              <option value="play" selected>On the Play</option>
+              <option value="draw">On the Draw</option>
+            </select>
+          </div>
+        </div>
+        <div class="hg-result-strip" aria-live="polite">
+          <div>
+            <span>Opening Hand (5)</span>
+            <strong id="hg-open-out">—</strong>
+          </div>
+          <div>
+            <span id="hg-turn-label">By Turn 3 (7 cards)</span>
+            <strong id="hg-turn-out">—</strong>
+          </div>
+          <div>
+            <span>Expected Copies E[X]</span>
+            <strong id="hg-exp-out">—</strong>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+  (function () {
+    "use strict";
+
+    var FACTION_META = {
+      B: { name: "Parallax", color: "#3adcf2", icon: "assets/client/card-components/Icons/Factions/Blue.png" },
+      G: { name: "Primordial Strain", color: "#3cd97c", icon: "assets/client/card-components/Icons/Factions/Green.png" },
+      P: { name: "Hollow Covenant", color: "#bc72ff", icon: "assets/client/card-components/Icons/Factions/Purple.png" },
+      R: { name: "Ash Front", color: "#ff5a47", icon: "assets/client/card-components/Icons/Factions/Red.png" },
+      Y: { name: "The Pale Court", color: "#f8b83a", icon: "assets/client/card-components/Icons/Factions/Yellow.png" }
+    };
+    var ORDER = ["B", "G", "P", "R", "Y"];
+
+    var STATIC_FALLBACK = {
+      schemaVersion: 1,
+      format: "constructed",
+      window: "7d",
+      dataSource: "static_fallback",
+      anonymized: true,
+      totalMatches: 1240,
+      avgTurns: 7.4,
+      playDrawSplit: {
+        onPlayWins: 642,
+        onPlayMatches: 1240,
+        onPlayWinRate: 0.5177,
+        onDrawWins: 598,
+        onDrawMatches: 1240,
+        onDrawWinRate: 0.4823
+      },
+      factions: [
+        { factionCode: "B", factionName: "Parallax", wins: 268, losses: 242, matches: 510, winRate: 0.5255, metaShare: 0.2056, playWinRate: 0.541, drawWinRate: 0.509, avgTurns: 8.6 },
+        { factionCode: "Y", factionName: "The Pale Court", wins: 266, losses: 248, matches: 514, winRate: 0.5175, metaShare: 0.2073, playWinRate: 0.528, drawWinRate: 0.506, avgTurns: 8.9 },
+        { factionCode: "R", factionName: "Ash Front", wins: 259, losses: 255, matches: 514, winRate: 0.5039, metaShare: 0.2073, playWinRate: 0.546, drawWinRate: 0.461, avgTurns: 5.8 },
+        { factionCode: "P", factionName: "Hollow Covenant", wins: 236, losses: 246, matches: 482, winRate: 0.4896, metaShare: 0.1944, playWinRate: 0.504, drawWinRate: 0.475, avgTurns: 7.3 },
+        { factionCode: "G", factionName: "Primordial Strain", wins: 221, losses: 239, matches: 460, winRate: 0.4804, metaShare: 0.1855, playWinRate: 0.498, drawWinRate: 0.462, avgTurns: 7.1 }
+      ],
+      matchups: [
+        { faction: "B", opponents: { B: { winRate: 0.50, matches: 80 }, G: { winRate: 0.55, matches: 98 }, P: { winRate: 0.53, matches: 102 }, R: { winRate: 0.49, matches: 118 }, Y: { winRate: 0.54, matches: 112 } } },
+        { faction: "G", opponents: { B: { winRate: 0.45, matches: 98 }, G: { winRate: 0.50, matches: 72 }, P: { winRate: 0.51, matches: 96 }, R: { winRate: 0.47, matches: 100 }, Y: { winRate: 0.48, matches: 94 } } },
+        { faction: "P", opponents: { B: { winRate: 0.47, matches: 102 }, G: { winRate: 0.49, matches: 96 }, P: { winRate: 0.50, matches: 76 }, R: { winRate: 0.52, matches: 104 }, Y: { winRate: 0.47, matches: 104 } } },
+        { faction: "R", opponents: { B: { winRate: 0.51, matches: 118 }, G: { winRate: 0.53, matches: 100 }, P: { winRate: 0.48, matches: 104 }, R: { winRate: 0.50, matches: 84 }, Y: { winRate: 0.49, matches: 108 } } },
+        { faction: "Y", opponents: { B: { winRate: 0.46, matches: 112 }, G: { winRate: 0.52, matches: 94 }, P: { winRate: 0.53, matches: 104 }, R: { winRate: 0.51, matches: 108 }, Y: { winRate: 0.50, matches: 96 } } }
+      ],
+      topCards: [
+        { cardId: "base.ParallaxEntity", faction: "B", inclusionRate: 0.34, winRate: 0.538, avgCopies: 2.9 },
+        { cardId: "base.AegisCommander", faction: "Y", inclusionRate: 0.31, winRate: 0.529, avgCopies: 2.8 },
+        { cardId: "base.ShockRaiders", faction: "R", inclusionRate: 0.29, winRate: 0.518, avgCopies: 3.0 },
+        { cardId: "base.InfernalContract", faction: "P", inclusionRate: 0.26, winRate: 0.506, avgCopies: 2.7 },
+        { cardId: "base.AlphaPredator", faction: "G", inclusionRate: 0.24, winRate: 0.498, avgCopies: 2.6 },
+        { cardId: "set2.ShieldSystemsAnalyst", faction: "B", inclusionRate: 0.22, winRate: 0.524, avgCopies: 2.5 }
+      ]
+    };
+
+    function fmtPct(v) {
+      if (typeof v !== "number" || !isFinite(v)) return "—";
+      return (v * 100).toFixed(1) + "%";
+    }
+
+    function wrClass(v, matches) {
+      if (!matches) return "wr-neu";
+      if (v >= 0.52) return "wr-pos";
+      if (v <= 0.48) return "wr-neg";
+      return "wr-neu";
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    }
+
+    function prettyCardName(cardId) {
+      var raw = String(cardId || "").replace(/^(base|set2)\./, "");
+      if (raw === "AegisCommander") return "Caelen, Birch-Weir Archon";
+      return raw.replace(/([a-z])([A-Z])/g, "$1 $2");
+    }
+
+    function renderSnapshot(data, isLive) {
+      var badge = document.getElementById("meta-source-badge");
+      if (badge) {
+        badge.textContent = isLive ? "Live /api/meta/snapshot" : "Static Baseline";
+        badge.className = "meta-badge" + (isLive ? " is-live" : "");
+      }
+
+      var pd = data.playDrawSplit || {};
+      document.getElementById("kpi-matches").textContent = String(data.totalMatches || 0);
+      document.getElementById("kpi-turns").textContent = data.avgTurns ? Number(data.avgTurns).toFixed(1) : "—";
+      document.getElementById("kpi-play-wr").textContent = pd.onPlayMatches ? fmtPct(pd.onPlayWinRate) : "—";
+      document.getElementById("kpi-draw-wr").textContent = pd.onDrawMatches ? fmtPct(pd.onDrawWinRate) : "—";
+
+      var fBody = document.getElementById("faction-standings-body");
+      var factions = (data.factions || []).slice().sort(function (a, b) {
+        return (b.winRate || 0) - (a.winRate || 0);
+      });
+      fBody.innerHTML = factions.map(function (f) {
+        var meta = FACTION_META[f.factionCode] || { name: f.factionName || f.factionCode, color: "#9ea6a8", icon: "" };
+        var sharePct = Math.max(0, Math.min(100, (f.metaShare || 0) * 100));
+        return "<tr>" +
+          "<td><span class=\"faction-chip\">" +
+            (meta.icon ? "<img src=\"" + meta.icon + "\" alt=\"" + escapeHtml(meta.name) + "\">" : "") +
+            "<span style=\"color:" + meta.color + "\">" + escapeHtml(meta.name) + "</span></span></td>" +
+          "<td><span class=\"share-bar-track\"><span class=\"share-bar-fill\" style=\"width:" + sharePct.toFixed(1) + "%;background:" + meta.color + "\"></span></span>" + fmtPct(f.metaShare || 0) + "</td>" +
+          "<td>" + String(f.matches || 0) + "</td>" +
+          "<td class=\"" + wrClass(f.winRate, f.matches) + "\">" + (f.matches ? fmtPct(f.winRate) : "—") + "</td>" +
+          "<td>" + (f.matches ? fmtPct(f.playWinRate) : "—") + "</td>" +
+          "<td>" + (f.matches ? fmtPct(f.drawWinRate) : "—") + "</td>" +
+          "<td>" + (f.avgTurns ? Number(f.avgTurns).toFixed(1) : "—") + "</td>" +
+        "</tr>";
+      }).join("");
+
+      var mBody = document.getElementById("matchup-matrix-body");
+      var byRow = {};
+      (data.matchups || []).forEach(function (r) { byRow[r.faction] = r.opponents || {}; });
+      mBody.innerHTML = ORDER.map(function (rowCode) {
+        var meta = FACTION_META[rowCode];
+        var opps = byRow[rowCode] || {};
+        var cells = ORDER.map(function (colCode) {
+          var cell = opps[colCode] || {};
+          if (!cell.matches) return "<td class=\"wr-neu\">—</td>";
+          return "<td class=\"" + wrClass(cell.winRate, cell.matches) + "\" title=\"" + cell.matches + " matches\">" + fmtPct(cell.winRate) + "</td>";
+        }).join("");
+        return "<tr><td><span class=\"faction-chip\"><img src=\"" + meta.icon + "\" alt=\"" + escapeHtml(meta.name) + "\"><span style=\"color:" + meta.color + "\">" + escapeHtml(meta.name) + "</span></span></td>" + cells + "</tr>";
+      }).join("");
+
+      var cBody = document.getElementById("top-cards-body");
+      cBody.innerHTML = (data.topCards || []).map(function (c) {
+        var meta = FACTION_META[c.faction] || { name: c.faction || "Neutral", color: "#9ea6a8" };
+        return "<tr>" +
+          "<td><a class=\"text-link\" href=\"cards.html?card=" + encodeURIComponent(c.cardId) + "\">" + escapeHtml(prettyCardName(c.cardId)) + "</a></td>" +
+          "<td style=\"color:" + meta.color + "\">" + escapeHtml(meta.name) + "</td>" +
+          "<td>" + fmtPct(c.inclusionRate || 0) + "</td>" +
+          "<td class=\"" + wrClass(c.winRate, 1) + "\">" + fmtPct(c.winRate || 0) + "</td>" +
+          "<td>" + Number(c.avgCopies || 0).toFixed(1) + "</td>" +
+        "</tr>";
+      }).join("");
+    }
+
+    function logChoose(n, k) {
+      if (k < 0 || k > n) return -Infinity;
+      if (k === 0 || k === n) return 0;
+      var r = Math.min(k, n - k);
+      var acc = 0;
+      for (var i = 1; i <= r; i++) {
+        acc += Math.log(n - r + i) - Math.log(i);
+      }
+      return acc;
+    }
+
+    function hypergeoAtLeast(N, K, n, kMin) {
+      if (kMin <= 0) return 1;
+      if (N <= 0 || K <= 0 || n <= 0) return 0;
+      var draw = Math.min(n, N);
+      var pop = Math.min(K, N);
+      if (kMin > pop || kMin > draw) return 0;
+      var maxHits = Math.min(pop, draw);
+      var total = 0;
+      for (var i = kMin; i <= maxHits; i++) {
+        if (draw - i <= N - pop) {
+          total += Math.exp(logChoose(pop, i) + logChoose(N - pop, draw - i) - logChoose(N, draw));
+        }
+      }
+      return Math.max(0, Math.min(1, total));
+    }
+
+    function updateHypergeo() {
+      var N = Math.max(1, parseInt(document.getElementById("hg-deck").value, 10) || 45);
+      var K = Math.max(1, Math.min(N, parseInt(document.getElementById("hg-copies").value, 10) || 3));
+      var kMin = Math.max(1, Math.min(K, parseInt(document.getElementById("hg-hits").value, 10) || 1));
+      var turn = Math.max(1, parseInt(document.getElementById("hg-turn").value, 10) || 3);
+      var onPlay = document.getElementById("hg-order").value !== "draw";
+      var seen = 5 + (onPlay ? Math.max(0, turn - 1) : turn);
+      var openP = hypergeoAtLeast(N, K, 5, kMin);
+      var turnP = hypergeoAtLeast(N, K, seen, kMin);
+      var expX = (Math.min(seen, N) * K) / N;
+      document.getElementById("hg-open-out").textContent = fmtPct(openP);
+      document.getElementById("hg-turn-label").textContent = "By Turn " + turn + " (" + seen + " cards)";
+      document.getElementById("hg-turn-out").textContent = fmtPct(turnP);
+      document.getElementById("hg-exp-out").textContent = expX.toFixed(2);
+    }
+
+    function loadSnapshot() {
+      var fmt = document.getElementById("meta-format").value;
+      var win = document.getElementById("meta-window").value;
+      var params = new URLSearchParams(window.location.search);
+      var appEl = document.getElementById("meta-app");
+      var apiBase = params.get("api") || (appEl ? appEl.getAttribute("data-api-base") : "/api/meta/snapshot");
+      var url = apiBase + "?format=" + encodeURIComponent(fmt) + "&window=" + encodeURIComponent(win);
+
+      fetch(url, { headers: { Accept: "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          return res.json();
+        })
+        .then(function (json) {
+          if (json && Array.isArray(json.factions) && (json.totalMatches || 0) > 0) {
+            renderSnapshot(json, true);
+          } else {
+            renderSnapshot(STATIC_FALLBACK, false);
+          }
+        })
+        .catch(function () {
+          renderSnapshot(STATIC_FALLBACK, false);
+        });
+    }
+
+    ["meta-format", "meta-window"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.addEventListener("change", loadSnapshot);
+    });
+    ["hg-deck", "hg-copies", "hg-hits", "hg-turn", "hg-order"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.addEventListener("input", updateHypergeo);
+        el.addEventListener("change", updateHypergeo);
+      }
+    });
+
+    updateHypergeo();
+    loadSnapshot();
+  })();
+  </script>
+
+<!-- @partial:footer -->
+  <footer class="footer">
+    <a href="index.html" class="footer-brand">Omen</a>
+    <p>Made to be played. Not purchased.</p>
+    <div class="footer-links">
+      <a href="lore.html">World &amp; Lore</a>
+      <a href="factions.html">Factions</a>
+      <a href="learn.html">Learn to play</a>
+      <a href="cards.html">Card archive</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="https://github.com/pseudohuman92/omen-card-game" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+    <small>© <span id="year"></span> Omen</small>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
+<!-- /@partial:footer -->
