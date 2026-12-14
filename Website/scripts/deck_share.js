@@ -203,7 +203,7 @@ function parseDeckImport(rawText) {
     let card = null;
     if (parsed.isCanonical) {
       const lower = parsed.identifier.toLowerCase();
-      card = byLowerId.get(lower) || byLowerId.get(lower.replace(/^base\./, 'set2.')) || null;
+      card = byLowerId.get(lower) || null;
     } else {
       card = byLowerName.get(normalise(parsed.identifier)) || null;
     }
@@ -263,12 +263,14 @@ function decodeBase64Url(token) {
 function compactCardId(id) {
   if (id.startsWith('base.')) return `b:${id.slice(5)}`;
   if (id.startsWith('set2.')) return `s:${id.slice(5)}`;
+  if (id.startsWith('set3.')) return `t:${id.slice(5)}`;
   return id;
 }
 
 function expandCardId(token) {
   if (token.startsWith('b:')) return `base.${token.slice(2)}`;
   if (token.startsWith('s:')) return `set2.${token.slice(2)}`;
+  if (token.startsWith('t:')) return `set3.${token.slice(2)}`;
   return token;
 }
 

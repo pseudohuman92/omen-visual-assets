@@ -149,7 +149,10 @@ function cardSetCode(card) {
 
 function cardSetLabel(card) {
   if (card.generatedOnly) return 'GENERATED ONLY';
-  return cardSetCode(card) === 'set2' ? 'SET 2' : 'BASE SET';
+  const code = cardSetCode(card);
+  if (code === 'set3') return 'SET 3';
+  if (code === 'set2') return 'SET 2';
+  return 'BASE SET';
 }
 
 function normalizeKeywordName(key) {

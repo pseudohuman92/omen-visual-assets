@@ -221,7 +221,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
 
       // 10-Borderland quick filter chip + hybrid mode
       await page.locator('.borderland-chip[data-borderland="GREEN+YELLOW"]').click();
-      await page.locator('[data-card-id="set2.MossGrownGargoyle"]').waitFor();
+      await page.locator('[data-card-id="set3.MossGrownGargoyle"]').waitFor();
       assert.equal(await page.locator('#faction-match').inputValue(), 'hybrid');
       await page.locator('#reset-filters').click();
 

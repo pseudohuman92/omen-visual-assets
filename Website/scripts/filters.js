@@ -18,9 +18,11 @@ function cardMarkup(card) {
   const setCode = cardSetCode(card);
   const setBadge = card.generatedOnly
     ? '<span class="set-badge set-badge-gen">GENERATED</span>'
-    : setCode === 'set2'
-      ? '<span class="set-badge set-badge-2">SET 2</span>'
-      : '';
+    : setCode === 'set3'
+      ? '<span class="set-badge set-badge-3">SET 3</span>'
+      : setCode === 'set2'
+        ? '<span class="set-badge set-badge-2">SET 2</span>'
+        : '';
   const m = deckState.main[card.id] || 0;
   const s = deckState.sideboard[card.id] || 0;
   const deckLabel = [m ? `M×${m}` : '', s ? `SB×${s}` : ''].filter(Boolean).join(' · ');
@@ -329,7 +331,7 @@ function openCard(card, follow = false) {
       <div class="modal-facts">
         <div><b>${card.essenceCost == null ? '—' : esc(card.essenceCost)}</b><span>ESSENCE COST</span></div>
         <div><b>${req.length ? esc(req.join(' / ')) : '—'}</b><span>KNOWLEDGE</span></div>
-        <div><b>${card.generatedOnly ? 'Generated' : cardSetCode(card) === 'set2' ? 'Set 2 Deck' : 'Set 1 Deck'}</b><span>AVAILABILITY</span></div>
+        <div><b>${card.generatedOnly ? 'Generated' : cardSetCode(card) === 'set3' ? 'Set 3 Deck' : cardSetCode(card) === 'set2' ? 'Set 2 Deck' : 'Set 1 Deck'}</b><span>AVAILABILITY</span></div>
       </div>
       ${stats ? `<div class="modal-stats"><span><b>ATTACK</b> ${esc(stats.attack)}</span><span><b>HEALTH</b> ${esc(stats.health)}</span><span><b>WARD</b> ${esc(cardWardValue(stats))}</span></div>` : ''}
       ${keys.length ? `<div class="modal-tags">${keys.map(k => `<span>${esc(k)}</span>`).join('')}</div>` : ''}
