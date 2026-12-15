@@ -151,7 +151,10 @@ function cardSetCode(card) {
 
 function cardSetLabel(card) {
   if (card.generatedOnly) return 'GENERATED ONLY';
-  return cardSetCode(card) === 'set2' ? 'SET 2' : 'BASE SET';
+  const code = cardSetCode(card);
+  if (code === 'set3') return 'SET 3';
+  if (code === 'set2') return 'SET 2';
+  return 'BASE SET';
 }
 
 function normalizeKeywordName(key) {
@@ -509,7 +512,7 @@ function parseDeckImport(rawText) {
     let card = null;
     if (parsed.isCanonical) {
       const lower = parsed.identifier.toLowerCase();
-      card = byLowerId.get(lower) || byLowerId.get(lower.replace(/^base\./, 'set2.')) || null;
+      card = byLowerId.get(lower) || null;
     } else {
       card = byLowerName.get(normalise(parsed.identifier)) || null;
     }
@@ -569,12 +572,14 @@ function decodeBase64Url(token) {
 function compactCardId(id) {
   if (id.startsWith('base.')) return `b:${id.slice(5)}`;
   if (id.startsWith('set2.')) return `s:${id.slice(5)}`;
+  if (id.startsWith('set3.')) return `t:${id.slice(5)}`;
   return id;
 }
 
 function expandCardId(token) {
   if (token.startsWith('b:')) return `base.${token.slice(2)}`;
   if (token.startsWith('s:')) return `set2.${token.slice(2)}`;
+  if (token.startsWith('t:')) return `set3.${token.slice(2)}`;
   return token;
 }
 
@@ -972,9 +977,11 @@ function cardMarkup(card) {
   const setCode = cardSetCode(card);
   const setBadge = card.generatedOnly
     ? '<span class="set-badge set-badge-gen">GENERATED</span>'
-    : setCode === 'set2'
-      ? '<span class="set-badge set-badge-2">SET 2</span>'
-      : '';
+    : setCode === 'set3'
+      ? '<span class="set-badge set-badge-3">SET 3</span>'
+      : setCode === 'set2'
+        ? '<span class="set-badge set-badge-2">SET 2</span>'
+        : '';
   const m = deckState.main[card.id] || 0;
   const s = deckState.sideboard[card.id] || 0;
   const deckLabel = [m ? `M×${m}` : '', s ? `SB×${s}` : ''].filter(Boolean).join(' · ');
@@ -1283,7 +1290,7 @@ function openCard(card, follow = false) {
       <div class="modal-facts">
         <div><b>${card.essenceCost == null ? '—' : esc(card.essenceCost)}</b><span>ESSENCE COST</span></div>
         <div><b>${req.length ? esc(req.join(' / ')) : '—'}</b><span>KNOWLEDGE</span></div>
-        <div><b>${card.generatedOnly ? 'Generated' : cardSetCode(card) === 'set2' ? 'Set 2 Deck' : 'Set 1 Deck'}</b><span>AVAILABILITY</span></div>
+        <div><b>${card.generatedOnly ? 'Generated' : cardSetCode(card) === 'set3' ? 'Set 3 Deck' : cardSetCode(card) === 'set2' ? 'Set 2 Deck' : 'Set 1 Deck'}</b><span>AVAILABILITY</span></div>
       </div>
       ${stats ? `<div class="modal-stats"><span><b>ATTACK</b> ${esc(stats.attack)}</span><span><b>HEALTH</b> ${esc(stats.health)}</span><span><b>WARD</b> ${esc(cardWardValue(stats))}</span></div>` : ''}
       ${keys.length ? `<div class="modal-tags">${keys.map(k => `<span>${esc(k)}</span>`).join('')}</div>` : ''}
