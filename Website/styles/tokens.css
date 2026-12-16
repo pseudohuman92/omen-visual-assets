@@ -1,14 +1,17 @@
-/* OMEN — Dark Low Fantasy Web Design System
-   Palette discipline: 70–75% midnight-indigo obsidian foundation, 15–20% warm parchment/slate, 10% vibrant jewel & Sunset-Gold accents.
-   Typography: Barlow Condensed (display), Barlow (UI/body), Cormorant Garamond (lore/motto serif accent), ui-monospace (metadata). */
+/* OMEN — Dark Low Fantasy Web Design System (v4: The Occult Industrial Field Manual)
+   Palette discipline: 75% midnight-indigo obsidian foundation, 15% warm parchment/slate, 10% tarnished Sunset Gold & canonical faction accents.
+   Typography: Barlow Condensed (display), Barlow (UI/body), Cormorant Garamond (editorial serif accent), ui-monospace (telemetry/technical metadata). */
 
 :root {
-  --bg: #0b0a18;
-  --surface: #151329;
-  --raised: #1e1b38;
-  --inset: #0f0d1f;
-  --line: #2a2748;
-  --line-strong: #433e6b;
+  --bg: #080714;
+  --bg-elevated: #0e0c1e;
+  --surface: #141228;
+  --raised: #1c1936;
+  --inset: #0b0a19;
+  --line: #272446;
+  --line-strong: #3e3966;
+  --line-brass: rgba(248, 184, 58, 0.34);
+
   --paper: #eae4d9;
   --paper-bright: #fbf6ec;
   --muted: #a6a3bd;
@@ -18,8 +21,9 @@
   --gold-deep: #e8a638;
   --ember: #d44d3a;
   --ember-hover: #f8b83a;
-  --cta-ink: #0b0a18;
+  --cta-ink: #080714;
 
+  /* Faction-specific tokens (strictly scoped to faction content, never generic UI chrome) */
   --blue: #3adcf2;
   --green: #3cd97c;
   --purple: #bc72ff;
@@ -35,7 +39,8 @@
 
   --radius: 2px;
   --radius-md: 4px;
-  --shadow: 0 24px 64px rgba(5, 4, 14, 0.68);
+  --shadow: 0 24px 64px rgba(4, 3, 12, 0.74);
+  --shadow-card: 0 18px 42px rgba(4, 3, 12, 0.68);
   --max-width: 1320px;
 }
 
@@ -58,7 +63,9 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse 80% 35% at 50% 0%, rgba(248, 184, 58, 0.04), transparent 70%),
+    var(--bg);
   color: var(--paper);
   overflow-x: hidden;
 }
@@ -76,7 +83,8 @@ a {
 
 button,
 input,
-select {
+select,
+textarea {
   font: inherit;
   color: inherit;
 }
@@ -105,6 +113,9 @@ select {
 }
 
 .section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   font: 600 11px/1.2 var(--mono);
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -113,7 +124,7 @@ select {
 }
 
 .section-kicker span {
-  color: var(--ember-hover);
+  color: var(--gold);
 }
 
 .motto-serif {

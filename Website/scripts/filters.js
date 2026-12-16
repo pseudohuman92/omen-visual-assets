@@ -1,5 +1,5 @@
 /* ==========================================================================
-   CARD GALLERY RENDERING
+   CARD GALLERY RENDERING & DETAIL MODAL
    ========================================================================== */
 
 function cardMarkup(card) {
@@ -18,20 +18,29 @@ function cardMarkup(card) {
   const setCode = cardSetCode(card);
   const setBadge = card.generatedOnly
     ? '<span class="set-badge set-badge-gen">GENERATED</span>'
-    : setCode === 'set3'
-      ? '<span class="set-badge set-badge-3">SET 3</span>'
-      : setCode === 'set2'
-        ? '<span class="set-badge set-badge-2">SET 2</span>'
-        : '';
+    : isVanguardCard(card)
+      ? '<span class="set-badge set-badge-vanguard">VANGUARD</span>'
+      : setCode === 'set3'
+        ? '<span class="set-badge set-badge-3">SET 3</span>'
+        : setCode === 'set2'
+          ? '<span class="set-badge set-badge-2">SET 2</span>'
+          : '';
+  const isVgd = isVanguardCard(card);
+  const isSelectedVgd = deckState.vanguardId === card.id;
   const m = deckState.main[card.id] || 0;
   const s = deckState.sideboard[card.id] || 0;
-  const deckLabel = [m ? `M×${m}` : '', s ? `SB×${s}` : ''].filter(Boolean).join(' · ');
+  const deckLabel = isSelectedVgd ? 'LEADER' : [m ? `M×${m}` : '', s ? `SB×${s}` : ''].filter(Boolean).join(' · ');
   const deckControls = !card.generatedOnly
-    ? `<div class="card-deck-actions">
-        <button type="button" class="deck-add-btn" data-add-main="${esc(card.id)}" aria-label="Add ${esc(card.name)} to Main Deck">+ Main</button>
-        <button type="button" class="deck-add-btn" data-add-sb="${esc(card.id)}" aria-label="Add ${esc(card.name)} to Sideboard">+ SB</button>
-        <span class="deck-count-pill"${deckLabel ? '' : ' hidden'}>${esc(deckLabel)}</span>
-      </div>`
+    ? isVgd
+      ? `<div class="card-deck-actions">
+          <button type="button" class="deck-add-btn is-vanguard-btn" data-set-vanguard="${esc(card.id)}" aria-pressed="${isSelectedVgd}" aria-label="Set ${esc(card.name)} as Vanguard Leader">${isSelectedVgd ? '★ Vanguard Active' : '★ Set Vanguard'}</button>
+          <span class="deck-count-pill"${deckLabel ? '' : ' hidden'}>${esc(deckLabel)}</span>
+        </div>`
+      : `<div class="card-deck-actions">
+          <button type="button" class="deck-add-btn" data-add-main="${esc(card.id)}" aria-label="Add ${esc(card.name)} to Main Deck">+ Main</button>
+          <button type="button" class="deck-add-btn" data-add-sb="${esc(card.id)}" aria-label="Add ${esc(card.name)} to Sideboard">+ SB</button>
+          <span class="deck-count-pill"${deckLabel ? '' : ' hidden'}>${esc(deckLabel)}</span>
+        </div>`
     : '';
 
   return `<article class="catalog-card" role="button" tabindex="0" data-card-id="${esc(card.id)}" style="--accent:${f.colour};--rim:${f.rim}">
@@ -237,6 +246,12 @@ function renderCards() {
     .forEach(el => {
       const open = () => openCard(state.byId.get(el.dataset.cardId));
       el.addEventListener('click', event => {
+        const vgdBtn = event.target.closest('[data-set-vanguard]');
+        if (vgdBtn) {
+          event.stopPropagation();
+          setDeckVanguard(vgdBtn.dataset.setVanguard);
+          return;
+        }
         const mainBtn = event.target.closest('[data-add-main]');
         if (mainBtn) {
           event.stopPropagation();
@@ -261,7 +276,7 @@ function renderCards() {
 }
 
 /* ==========================================================================
-   CARD DETAIL MODAL (Set 2 Badges, flavorText, Lore Cross-Links, ID History)
+   CARD DETAIL MODAL (Set 1-3 Badges, flavorText, Lore Cross-Links, ID History)
    ========================================================================== */
 
 function openCard(card, follow = false) {
@@ -313,10 +328,14 @@ function openCard(card, follow = false) {
 
   const deckBar =
     $('#deckbuilder-drawer') && !card.generatedOnly
-      ? `<div class="modal-deck-actions">
-          <button type="button" class="button button-primary" data-modal-add-main="${esc(card.id)}">+ Add to Main Deck</button>
-          <button type="button" class="button button-quiet" data-modal-add-sb="${esc(card.id)}">+ Add to Sideboard</button>
-        </div>`
+      ? isVanguardCard(card)
+        ? `<div class="modal-deck-actions">
+            <button type="button" class="button button-primary" data-modal-set-vanguard="${esc(card.id)}">★ Set as Vanguard Leader</button>
+          </div>`
+        : `<div class="modal-deck-actions">
+            <button type="button" class="button button-primary" data-modal-add-main="${esc(card.id)}">+ Add to Main Deck</button>
+            <button type="button" class="button button-quiet" data-modal-add-sb="${esc(card.id)}">+ Add to Sideboard</button>
+          </div>`
       : '';
 
   const permHref = `cards.html?card=${encodeURIComponent(card.id)}`;
@@ -324,14 +343,14 @@ function openCard(card, follow = false) {
   $('#modal-body').innerHTML = `<div class="modal-grid">
     <div>${cardArt(card, true)}</div>
     <div>
-      <div class="modal-kicker" style="--accent:${f.colour}">${esc(f.name)} / ${esc(setLabel)}</div>
+      <div class="modal-kicker" style="--accent:${f.colour}">${esc(f.name)} / ${esc(setLabel)}${isVanguardCard(card) ? ' · VANGUARD' : ''}</div>
       <h2 class="modal-title" id="modal-title">${esc(card.name)}</h2>
       <div class="modal-sub">${esc([...(card.supertypes || []), ...(card.types || []), ...(card.subtypes || [])].join(' / '))}</div>
       <div class="modal-rule"></div>
       <div class="modal-facts">
         <div><b>${card.essenceCost == null ? '—' : esc(card.essenceCost)}</b><span>ESSENCE COST</span></div>
         <div><b>${req.length ? esc(req.join(' / ')) : '—'}</b><span>KNOWLEDGE</span></div>
-        <div><b>${card.generatedOnly ? 'Generated' : cardSetCode(card) === 'set3' ? 'Set 3 Deck' : cardSetCode(card) === 'set2' ? 'Set 2 Deck' : 'Set 1 Deck'}</b><span>AVAILABILITY</span></div>
+        <div><b>${card.generatedOnly ? 'Generated' : isVanguardCard(card) ? 'Vanguard Leader' : cardSetCode(card) === 'set3' ? 'Set 3 Deck' : cardSetCode(card) === 'set2' ? 'Set 2 Deck' : 'Set 1 Deck'}</b><span>AVAILABILITY</span></div>
       </div>
       ${stats ? `<div class="modal-stats"><span><b>ATTACK</b> ${esc(stats.attack)}</span><span><b>HEALTH</b> ${esc(stats.health)}</span><span><b>WARD</b> ${esc(cardWardValue(stats))}</span></div>` : ''}
       ${keys.length ? `<div class="modal-tags">${keys.map(k => `<span>${esc(k)}</span>`).join('')}</div>` : ''}

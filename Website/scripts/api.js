@@ -238,10 +238,13 @@ async function loadCards() {
       const decoded = decodeDeckPermalink(p.get('deck'));
       if (decoded.ok) {
         deckState.name = decoded.name;
+        deckState.format = decoded.format || DECK_FORMAT_EXPANDED;
+        deckState.vanguardId = decoded.vanguardId || '';
         deckState.main = decoded.main;
         deckState.sideboard = decoded.sideboard;
         saveDeckStorage();
-        sharedDeckMsg = `Loaded shared deck "${deckState.name}" (${totalZoneCount(deckState.main)} Main · ${totalZoneCount(deckState.sideboard)} Sideboard).`;
+        const vNote = deckState.vanguardId ? ' + Vanguard' : '';
+        sharedDeckMsg = `Loaded shared ${deckState.format} deck "${deckState.name}" (${totalZoneCount(deckState.main)} Main${vNote} · ${totalZoneCount(deckState.sideboard)} Sideboard).`;
       } else {
         loadDeckStorage();
         sharedDeckMsg = decoded.error;
@@ -351,6 +354,10 @@ if ($('#deckbuilder-drawer')) {
     if (codeBox && document.activeElement !== codeBox) codeBox.value = formatDeckExport();
   });
 
+  $('#deck-format')?.addEventListener('change', event => {
+    setDeckFormat(event.target.value);
+  });
+
   $('#deck-tab-main')?.addEventListener('click', () => {
     deckState.activeZone = 'main';
     renderDeckbuilder();
@@ -382,7 +389,7 @@ if ($('#deckbuilder-drawer')) {
     const text = formatDeckExport();
     const codeBox = $('#deck-code-box');
     if (codeBox) codeBox.value = text;
-    if (!text.trim() || (!Object.keys(deckState.main).length && !Object.keys(deckState.sideboard).length)) {
+    if (!text.trim() || (!Object.keys(deckState.main).length && !Object.keys(deckState.sideboard).length && !deckState.vanguardId)) {
       setDeckFeedback('Add cards before copying a decklist.', true);
       return;
     }
@@ -395,7 +402,7 @@ if ($('#deckbuilder-drawer')) {
   });
 
   $('#deck-share-btn')?.addEventListener('click', async () => {
-    if (!Object.keys(deckState.main).length && !Object.keys(deckState.sideboard).length) {
+    if (!Object.keys(deckState.main).length && !Object.keys(deckState.sideboard).length && !deckState.vanguardId) {
       setDeckFeedback('Add cards before creating a shareable ?deck= link.', true);
       return;
     }
@@ -431,11 +438,14 @@ if ($('#deckbuilder-drawer')) {
       return;
     }
     deckState.name = parsed.name || deckState.name || 'Imported Deck';
+    deckState.format = parsed.format || DECK_FORMAT_EXPANDED;
+    deckState.vanguardId = parsed.vanguardId || '';
     deckState.main = parsed.main;
     deckState.sideboard = parsed.sideboard;
     saveDeckStorage();
+    const vgdNote = deckState.vanguardId ? ' + Vanguard' : '';
     setDeckFeedback(
-      `Imported ${totalZoneCount(deckState.main)} Main + ${totalZoneCount(deckState.sideboard)} Sideboard cards.`,
+      `Imported ${deckState.format} deck: ${totalZoneCount(deckState.main)} Main${vgdNote} + ${totalZoneCount(deckState.sideboard)} Sideboard cards.`,
       false
     );
     renderDeckbuilder();
@@ -443,6 +453,7 @@ if ($('#deckbuilder-drawer')) {
   });
 
   $('#deck-clear-btn')?.addEventListener('click', () => {
+    deckState.vanguardId = '';
     deckState.main = {};
     deckState.sideboard = {};
     saveDeckStorage();
@@ -467,6 +478,9 @@ if ($('#card-modal')) {
     }
     if (e.target.hasAttribute('data-back-card')) {
       openCard(state.byId.get(cardTrail.pop()), true);
+    }
+    if (e.target.dataset.modalSetVanguard) {
+      setDeckVanguard(e.target.dataset.modalSetVanguard);
     }
     if (e.target.dataset.modalAddMain) {
       addCardToDeck(e.target.dataset.modalAddMain, 'main');

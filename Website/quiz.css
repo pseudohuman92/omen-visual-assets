@@ -8,7 +8,7 @@
   padding: clamp(48px, 7vw, 88px) clamp(20px, 8vw, 110px);
   background:
     radial-gradient(ellipse 55% 55% at 80% 30%, rgba(248, 184, 58, 0.14), transparent 65%),
-    linear-gradient(90deg, rgba(11, 10, 24, 0.96), rgba(11, 10, 24, 0.84)),
+    linear-gradient(90deg, rgba(8, 7, 20, 0.96), rgba(8, 7, 20, 0.84)),
     url("assets/client/backgrounds/omen_board_background.png") center/cover no-repeat;
 }
 

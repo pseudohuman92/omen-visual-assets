@@ -161,8 +161,8 @@
   padding: clamp(20px, 3vw, 30px);
   background:
     radial-gradient(ellipse 60% 70% at 92% 10%, rgba(248, 184, 58, 0.14), transparent 60%),
-    radial-gradient(ellipse 55% 65% at 8% 92%, rgba(34, 238, 255, 0.11), transparent 60%),
-    rgba(15, 13, 31, 0.94);
+    radial-gradient(ellipse 55% 65% at 8% 92%, rgba(58, 220, 242, 0.09), transparent 60%),
+    rgba(11, 10, 25, 0.96);
   border: 1px solid var(--line-strong);
   border-top: 3px solid var(--gold);
   border-radius: var(--radius-md);

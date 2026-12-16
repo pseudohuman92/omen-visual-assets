@@ -9,9 +9,9 @@
 .lore-hero {
   padding-block: clamp(56px, 8vw, 108px) clamp(40px, 6vw, 72px);
   background:
-    radial-gradient(ellipse 65% 60% at 80% 25%, rgba(188, 114, 255, 0.16), transparent 65%),
-    radial-gradient(ellipse 55% 50% at 20% 75%, rgba(248, 184, 58, 0.14), transparent 65%),
-    linear-gradient(180deg, rgba(11, 10, 24, 0.78), rgba(11, 10, 24, 0.96)),
+    radial-gradient(ellipse 65% 60% at 80% 25%, rgba(248, 184, 58, 0.15), transparent 65%),
+    radial-gradient(ellipse 55% 50% at 18% 78%, rgba(58, 220, 242, 0.09), transparent 65%),
+    linear-gradient(180deg, rgba(8, 7, 20, 0.78), rgba(8, 7, 20, 0.96)),
     url("assets/client/backgrounds/omen_board_background.png") center/cover no-repeat;
   border-bottom: 1px solid var(--line);
 }
