@@ -407,8 +407,7 @@
   }
 
   .pillars-grid,
-  .sets-band,
-  .download-options {
+  .sets-band {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -508,7 +507,6 @@
   .pillars-grid,
   .sets-band,
   .vanguard-rules-bar,
-  .download-options,
   .intro-stats,
   .modal-facts,
   .footer-grid {

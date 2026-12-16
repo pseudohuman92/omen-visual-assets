@@ -24,9 +24,6 @@
         },
         {
           "src": "app.js"
-        },
-        {
-          "src": "puzzle.js"
         }
       ]
     },

@@ -28,6 +28,9 @@ FORBIDDEN_PATTERNS = [
     (re.compile(r'Card(%20|\s)Back\.png', re.I), 'broken legacy Card Back.png fallback'),
     (re.compile(r'(Aegis(%20|\s)Commander|Guardian(%20|\s)Drone|Recon(%20|\s)Drone)\.png', re.I), 'deleted pre-rename Aegis PNG path'),
     (re.compile(r'#c4a34f\b', re.I), 'retired Aegis muted-gold hex #c4a34f (use Sunset Gold #f8b83a / #e8a638)'),
+    (re.compile(r'tactical-puzzle-widget|puzzle\.js|\.puzzle-', re.I), 'retired 1-turn tactical puzzle preview widget'),
+    (re.compile(r'github\.com/pseudohuman92/omen-card-game/releases|OMEN-Windows\.exe|OMEN-macOS\.zip|OMEN-Linux\.x86_64|Desktop Releases', re.I), 'retired desktop binary download/release link'),
+    (re.compile(r'#download\b|download-options|download-option|download-section|download-notes', re.I), 'retired #download desktop section reference'),
 ]
 
 HTML_ONLY_FORBIDDEN_PATTERNS = [
@@ -191,6 +194,11 @@ def main() -> int:
             errors.append(f'{path.name}: missing lore.html navigation link')
         if 'meta.html' not in page.links:
             errors.append(f'{path.name}: missing meta.html navigation link')
+        expected_cta = '#play' if path.name == 'index.html' else 'index.html#play'
+        if expected_cta not in page.links:
+            errors.append(f'{path.name}: missing Play Free {expected_cta} navigation link')
+        if 'https://pseudohuman.itch.io/omen' not in page.links:
+            errors.append(f'{path.name}: missing live WebGL itch.io link')
         if not page.meta_names.get('description'):
             errors.append(f'{path.name}: missing non-empty <meta name="description">')
         if not page.canonical or not page.canonical.startswith('https://'):
@@ -280,8 +288,14 @@ def main() -> int:
         errors.append('Missing releases.json manifest')
     else:
         rel_data = json.loads(releases_path.read_text(encoding='utf-8'))
-        if not isinstance(rel_data.get('platforms'), list) or len(rel_data['platforms']) < 3:
-            errors.append('releases.json must list at least 3 desktop platforms')
+        if rel_data.get('itchUrl') != 'https://pseudohuman.itch.io/omen':
+            errors.append('releases.json must preserve canonical itchUrl https://pseudohuman.itch.io/omen')
+        web_play = rel_data.get('webPlay')
+        if not isinstance(web_play, dict) or not web_play.get('title') or not web_play.get('cta'):
+            errors.append('releases.json must define webPlay.title and webPlay.cta metadata')
+        for retired_key in ('platforms', 'releasesUrl', 'releaseNotesUrl', 'checksumsUrl', 'nativeNote'):
+            if retired_key in rel_data:
+                errors.append(f'releases.json must not contain retired desktop download key "{retired_key}"')
 
     # 4. CSS url(...) integrity & color-mix() solid fallback check.
     for css_path in sorted(root.rglob('*.css')):
@@ -326,7 +340,10 @@ def main() -> int:
                 if pattern.search(text):
                     errors.append(f'{file_path.name}: forbidden {label}')
 
-    # 6. Domain, Pale Court Decrees & Oaths, Vanguard, Tactical Puzzle Widget, Deck Sharing & Meta checks.
+    if (root / 'puzzle.js').exists() or (website_src / 'puzzle.js').exists():
+        errors.append('puzzle.js must be removed from Website/')
+
+    # 6. Domain, Pale Court Decrees & Oaths, Vanguard, WebGL Play, The Parallax Institute, Deck Sharing & Meta checks.
     factions_page = root / 'factions.html'
     if factions_page.is_file():
         ftext = factions_page.read_text(encoding='utf-8')
@@ -358,8 +375,8 @@ def main() -> int:
             'Edict',
             'Oath',
             'Tactical Puzzles',
-            'tactical-puzzle-widget',
-            'puzzle.js',
+            'id="play"',
+            'https://pseudohuman.itch.io/omen',
             '6-Pack Sealed',
             'Cosmetic Sanctuary',
             'Battle Pass',
@@ -380,6 +397,16 @@ def main() -> int:
         for required_id in ('deck-format', 'deck-vanguard-slot', 'deck-share-btn', 'deck-export-png-btn'):
             if f'id="{required_id}"' not in ctext:
                 errors.append(f'cards.html: missing required deckbuilder/Vanguard control #{required_id}')
+        if not re.search(r'<input[^>]*value="BLUE"[^>]*>.*?The Parallax Institute</label>', ctext):
+            errors.append('cards.html: BLUE faction filter pill must read "The Parallax Institute"')
+
+    app_js = root / 'app.js'
+    if app_js.is_file():
+        atext = app_js.read_text(encoding='utf-8')
+        if "name: 'The Parallax Institute'" not in atext:
+            errors.append('app.js: FACTIONS.BLUE.name must be "The Parallax Institute"')
+        if atext.count("factionName: 'The Parallax Institute'") != 3:
+            errors.append('app.js: all 3 Blue LORE_CHARACTERS must use factionName "The Parallax Institute"')
 
     rules_page = root / 'rules.html'
     if rules_page.is_file():
@@ -424,6 +451,15 @@ def main() -> int:
         ):
             if vignette_title not in lore_page.text:
                 errors.append(f'lore.html: missing vignette "{vignette_title}"')
+        for required_lore in (
+            'Explore The Parallax Institute gameplay',
+            'Vignette 01 · The Parallax Institute',
+            'The Parallax Institute (3)</button>',
+        ):
+            if required_lore not in lore_page.text:
+                errors.append(f'lore.html: missing standardized Parallax reference "{required_lore}"')
+        if lore_page.text.count('<span class="character-faction">The Parallax Institute</span>') != 3:
+            errors.append('lore.html: expected 3 character cards labeled "The Parallax Institute"')
 
     print(
         f'Checked {len(pages)} HTML pages, {len(valid_card_ids)} cards, '

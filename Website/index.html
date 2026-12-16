@@ -42,7 +42,7 @@
       <a href="meta.html">Meta</a>
       <a href="quiz.html">Quiz</a>
     </nav>
-    <a class="nav-cta" href="#download">Play Free</a>
+    <a class="nav-cta" href="#play">Play Free</a>
     <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
   </header>
 <!-- /@partial:header -->
@@ -74,8 +74,6 @@
           </div>
           <div class="hero-actions">
             <a class="button button-primary" href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a>
-            <a class="button button-quiet" href="#tactical-puzzle-widget">Try 1-Turn Puzzle ↓</a>
-            <a class="button button-quiet" href="#download">Download Client</a>
             <a class="button button-quiet" href="cards.html">Cards &amp; Deckbuilder</a>
           </div>
         </div>
@@ -111,116 +109,6 @@
             </figcaption>
           </figure>
         </div>
-      </div>
-
-      <div class="section-wrap">
-        <section class="puzzle-widget" id="tactical-puzzle-widget" aria-labelledby="puzzle-widget-title" data-puzzle-state="playing" data-puzzle-solved="false">
-          <div class="puzzle-header">
-            <div>
-              <div class="section-kicker">PLAYABLE 1-TURN PREVIEW <span>/ PALE COURT &amp; PARALLAX TACTICAL PUZZLE</span></div>
-              <h2 id="puzzle-widget-title">Break the Dusk Perimeter — <em>Find Lethal in 2 Plays</em></h2>
-            </div>
-            <div class="puzzle-hud" aria-label="Puzzle resources">
-              <div class="puzzle-hud-pill puzzle-hud-essence">
-                <span>ESSENCE</span>
-                <strong id="puzzle-essence">3 / 3</strong>
-              </div>
-              <div class="puzzle-hud-pill puzzle-hud-knowledge" title="Persistent Knowledge is never spent when playing cards">
-                <span>KNOWLEDGE (PERSISTENT)</span>
-                <div class="puzzle-knowledge-pips" aria-label="2 Blue Knowledge and 2 Yellow Knowledge">
-                  <img src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue Knowledge">
-                  <img src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue Knowledge">
-                  <img src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow Knowledge">
-                  <img src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow Knowledge">
-                </div>
-              </div>
-              <div class="puzzle-hud-pill puzzle-hud-enemy">
-                <span>OPPONENT</span>
-                <strong id="puzzle-opp-hp">3 HP</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="puzzle-grid">
-            <div class="puzzle-board">
-              <article class="puzzle-unit puzzle-unit-enemy" id="puzzle-enemy-unit">
-                <button type="button" class="puzzle-art-btn" data-open-card="base.BriarStagWarden" aria-label="Inspect Briar-Stag Warden">
-                  <img src="assets/web-art/thumb/base.BriarStagWarden.webp" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Briar-Stag Warden card art">
-                </button>
-                <div class="puzzle-unit-info">
-                  <span class="puzzle-unit-state">READY BLOCKER</span>
-                  <h3>Briar-Stag Warden</h3>
-                  <p>Enemy Pale Court Edict unit. Its 2 Ward absorbs the first 2 damage before Health.</p>
-                  <div class="puzzle-stat-row">
-                    <span><b>ATK</b> <em data-stat="atk">2</em></span>
-                    <span><b>HP</b> <em data-stat="hp">2</em></span>
-                    <span class="is-ward"><b>WARD</b> <em data-stat="ward">2</em></span>
-                  </div>
-                </div>
-              </article>
-
-              <article class="puzzle-unit puzzle-unit-ally" id="puzzle-ally-unit">
-                <button type="button" class="puzzle-art-btn" data-open-card="base.CaelenBirchWeirArchon" aria-label="Inspect Caelen, Birch-Weir Archon">
-                  <img src="assets/web-art/thumb/base.CaelenBirchWeirArchon.webp" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Caelen, Birch-Weir Archon card art">
-                </button>
-                <div class="puzzle-unit-info">
-                  <span class="puzzle-unit-state">READY TO ATTACK</span>
-                  <h3>Caelen, Birch-Weir Archon</h3>
-                  <p>Your ready Pale Court Oath commander. Unblocked combat deals 3 lethal damage.</p>
-                  <div class="puzzle-stat-row">
-                    <span><b>ATK</b> <em data-stat="atk">3</em></span>
-                    <span><b>HP</b> <em data-stat="hp">5</em></span>
-                    <span class="is-ward"><b>WARD</b> <em data-stat="ward">2</em></span>
-                  </div>
-                  <button type="button" id="puzzle-attack-btn" class="button button-quiet puzzle-attack-btn">Attack Opponent (3 ATK)</button>
-                </div>
-              </article>
-            </div>
-
-            <div class="puzzle-hand-pane">
-              <div class="puzzle-hand-heading">YOUR HAND (2 FAST ACTIONS)</div>
-              <div class="puzzle-hand">
-                <article class="puzzle-hand-card is-playable" style="--accent:#22eeff">
-                  <div class="puzzle-hand-top">
-                    <button type="button" class="puzzle-mini-art" data-open-card="set2.HarmonicWardWeave" aria-label="Inspect Harmonic Ward-Weave">
-                      <img src="assets/web-art/thumb/set2.HarmonicWardWeave.webp" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Harmonic Ward-Weave card art">
-                    </button>
-                    <div>
-                      <div class="puzzle-card-meta"><span>COST 2</span> · <b>FAST ACTION</b></div>
-                      <h4>Harmonic Ward-Weave</h4>
-                      <p>Give Caelen +2 Ward. <b><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue"><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Blue.png" alt="Blue"><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow"><img class="rule-icon" src="assets/client/card-components/Icons/Factions/Yellow.png" alt="Yellow"> Active:</b> Give +3 Ward instead.</p>
-                    </div>
-                  </div>
-                  <button type="button" class="button button-primary puzzle-play-btn" data-puzzle-play="ward-weave">Play (2 Essence)</button>
-                </article>
-
-                <article class="puzzle-hand-card is-playable" style="--accent:#f8b83a">
-                  <div class="puzzle-hand-top">
-                    <button type="button" class="puzzle-mini-art" data-open-card="base.ShatteredWard" aria-label="Inspect Shattered Ward">
-                      <img src="assets/web-art/thumb/base.ShatteredWard.webp" data-fallback="assets/client/card-backs/omen_default_card_back.png" alt="Shattered Ward card art">
-                    </button>
-                    <div>
-                      <div class="puzzle-card-meta"><span>COST 1</span> · <b>FAST ACTION</b></div>
-                      <h4>Shattered Ward</h4>
-                      <p>Remove all current Wards from Caelen. Deal that much damage to Briar-Stag Warden.</p>
-                    </div>
-                  </div>
-                  <button type="button" class="button button-primary puzzle-play-btn" data-puzzle-play="shattered-ward">Play (1 Essence)</button>
-                </article>
-              </div>
-            </div>
-          </div>
-
-          <div class="puzzle-footer">
-            <p class="puzzle-status" id="puzzle-status" role="status" aria-live="polite">Your Main Phase · 1 turn to win. Briar-Stag Warden’s 2 Ward blocks Caelen cleanly. Sequence your two Fast Actions to shatter the blocker and swing for 3 lethal.</p>
-            <p class="puzzle-hint-box" id="puzzle-hint-box" hidden></p>
-            <div class="puzzle-controls">
-              <button type="button" id="puzzle-hint-btn" class="button button-quiet">Hint (1/2)</button>
-              <button type="button" id="puzzle-reset-btn" class="button button-quiet">Reset Puzzle</button>
-              <a id="puzzle-victory-cta" class="button button-primary" href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer" hidden>Play All 14 Puzzles Free on itch.io ↗</a>
-            </div>
-          </div>
-        </section>
       </div>
     </section>
 
@@ -265,7 +153,7 @@
             <p class="faction-stage-desc">Clandestine observatories, teaching hospitals, and neural-optics archives measuring real anomalies that refuse ordinary physics.</p>
             <div class="faction-stage-actions">
               <a class="button button-primary" href="factions.html#parallax">Read dossier ↗</a>
-              <a class="button button-quiet" href="cards.html?faction=BLUE#cards">Browse Parallax cards</a>
+              <a class="button button-quiet" href="cards.html?faction=BLUE#cards">Browse The Parallax Institute cards</a>
             </div>
           </div>
           <div class="faction-signature-grid"></div>
@@ -602,49 +490,31 @@
       </div>
     </section>
 
-    <section class="section-block download-section" id="download" aria-labelledby="download-title">
+    <section class="section-block play-section" id="play" aria-labelledby="play-title">
       <div class="section-wrap">
         <div class="section-heading">
           <div>
-            <div class="section-kicker" id="download-kicker">PLAY OR INSTALL <span>/ WEBGL BROWSER &amp; NATIVE BUILDS</span></div>
-            <h2 id="download-title">Play or Download <em>Omen.</em></h2>
+            <div class="section-kicker" id="play-kicker">INSTANT BROWSER PLAY <span>/ WEBGL ON ITCH.IO</span></div>
+            <h2 id="play-title">Play <em>Omen</em> Free.</h2>
           </div>
-          <p>Jump in instantly in your browser on itch.io (WebGL, zero install) or install a native desktop client for Windows, macOS, or Linux. Always free.</p>
+          <p>Jump straight into Omen in your browser on itch.io (WebGL, zero install required) with Play as Guest or federated OAuth login. Always free.</p>
         </div>
 
         <div class="webplay-banner" id="webplay-banner">
           <div>
-            <div class="section-kicker">INSTANT PLAY <span>/ ZERO DOWNLOAD</span></div>
+            <div class="section-kicker">INSTANT PLAY <span>/ LIVE WEBGL BUILD</span></div>
             <h3>Play in Browser (WebGL on itch.io)</h3>
-            <p>Launch straight into Omen from any modern desktop browser with one-click <strong>Play as Guest</strong> or federated OAuth login — ideal for jumping immediately into Tactical Puzzles, Vanguard, AI Drafts, 6-Pack Sealed, and online matches. Native builds below offer the sharpest Foil/3D Parallax shaders and full local performance.</p>
+            <p>Launch straight into Omen from any modern desktop browser with one-click <strong>Play as Guest</strong> or federated OAuth login — ideal for jumping immediately into Tactical Puzzles, Vanguard (44+1), AI Drafts, 6-Pack Sealed, and online matches.</p>
           </div>
           <a class="button button-primary" href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a>
         </div>
 
-        <div class="download-options" id="download-options">
-          <div class="download-option">
-            <h3>Windows</h3>
-            <p>Native desktop executable · Full shaders &amp; audio</p>
-            <a class="button button-primary" href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Get Windows Build ↗</a>
-          </div>
-          <div class="download-option">
-            <h3>macOS</h3>
-            <p>Native desktop ZIP archive · Full shaders &amp; audio</p>
-            <a class="button button-primary" href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Get macOS Build ↗</a>
-          </div>
-          <div class="download-option">
-            <h3>Linux</h3>
-            <p>64-bit native binary · Full shaders &amp; audio</p>
-            <a class="button button-primary" href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Get Linux Build ↗</a>
-          </div>
-        </div>
-
-        <p class="download-notes" id="download-notes">
+        <p class="play-notes" id="play-notes">
           <a href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a> ·
           <a href="changelog.html">Changelog &amp; patch notes ↗</a> ·
-          <a href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">All GitHub releases ↗</a>
+          <a href="cards.html">Card Gallery &amp; Deckbuilder ↗</a>
         </p>
-        <p class="source-note" id="download-source-note">Download metadata loads dynamically from releases.json. Review the Changelog for Website v4, Vanguard, Set 1–3, and Pale Court updates.</p>
+        <p class="source-note" id="play-source-note">Live WebGL release metadata loads dynamically from releases.json. Review the Changelog for Website v4, Vanguard, Set 1–3, and Pale Court updates.</p>
       </div>
     </section>
 
@@ -692,7 +562,6 @@
           <a href="changelog.html">Patch Notes &amp; Changelog</a>
           <a href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play WebGL on itch.io ↗</a>
           <a href="https://github.com/pseudohuman92/omen-card-game" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
-          <a href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Desktop Releases ↗</a>
         </div>
       </div>
     </div>
@@ -713,7 +582,6 @@
   <script>if(location.hash==="#cards" || new URLSearchParams(location.search).has("faction") || new URLSearchParams(location.search).has("q") || new URLSearchParams(location.search).has("deck")) location.replace("cards.html"+location.search+location.hash);</script>
   <script src="site.js"></script>
   <script src="app.js"></script>
-  <script src="puzzle.js"></script>
 </body>
 </html>
 <!-- /@partial:footer -->

@@ -57,39 +57,40 @@ function renderFactionShowcase(code) {
 }
 
 async function loadReleaseManifest() {
-  const host = $('#download-options');
-  if (!host) return;
+  const banner = $('#webplay-banner');
+  if (!banner) return;
   try {
     const res = await fetch(RELEASES_URL, { cache: 'no-cache' });
     if (!res.ok) return;
     const manifest = await res.json();
-    if (!Array.isArray(manifest.platforms)) return;
 
-    const kicker = $('#download-kicker');
-    if (kicker && manifest.channel && manifest.latestLabel) {
-      kicker.innerHTML = `PLAY OR INSTALL <span>/ ${esc(manifest.latestLabel.toUpperCase())}</span>`;
+    const kicker = $('#play-kicker');
+    if (kicker && manifest.latestLabel) {
+      kicker.innerHTML = `INSTANT BROWSER PLAY <span>/ WEBGL · ${esc(manifest.latestLabel.toUpperCase())}</span>`;
     }
 
-    host.innerHTML = manifest.platforms
-      .map(
-        p => `<div class="download-option">
-          <h3>${esc(p.name)}</h3>
-          <p>${esc(p.format)} · ${esc(manifest.latestLabel)} · ${esc(p.size)}</p>
-          <a class="button button-primary" href="${esc(p.url)}">${esc(p.cta)}</a>
-        </div>`
-      )
-      .join('');
+    if (manifest.webPlay) {
+      const titleEl = banner.querySelector('h3');
+      const summaryEl = banner.querySelector('p');
+      const ctaEl = banner.querySelector('a.button');
+      if (titleEl && manifest.webPlay.title) titleEl.textContent = manifest.webPlay.title;
+      if (summaryEl && manifest.webPlay.summary) summaryEl.textContent = manifest.webPlay.summary;
+      if (ctaEl) {
+        if (manifest.itchUrl) ctaEl.href = manifest.itchUrl;
+        if (manifest.webPlay.cta) ctaEl.textContent = manifest.webPlay.cta;
+      }
+    }
 
-    const notesEl = $('#download-notes');
+    const notesEl = $('#play-notes');
     if (notesEl) {
-      notesEl.innerHTML = `<a href="${esc(manifest.itchUrl)}" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a> ·
-        <a href="${esc(manifest.changelogUrl || 'changelog.html')}">Changelog &amp; patch notes ↗</a> ·
-        <a href="${esc(manifest.releaseNotesUrl)}" target="_blank" rel="noopener noreferrer">GitHub release notes ↗</a> ·
-        <a href="${esc(manifest.checksumsUrl)}" target="_blank" rel="noopener noreferrer">SHA-256 checksums ↗</a> ·
-        <a href="${esc(manifest.releasesUrl)}" target="_blank" rel="noopener noreferrer">All releases ↗</a>`;
+      const itchHref = manifest.itchUrl || 'https://pseudohuman.itch.io/omen';
+      const changelogHref = manifest.changelogUrl || 'changelog.html';
+      notesEl.innerHTML = `<a href="${esc(itchHref)}" target="_blank" rel="noopener noreferrer">Play on itch.io ↗</a> ·
+        <a href="${esc(changelogHref)}">Changelog &amp; patch notes ↗</a> ·
+        <a href="cards.html">Card Gallery &amp; Deckbuilder ↗</a>`;
     }
 
-    const sourceNote = $('#download-source-note');
+    const sourceNote = $('#play-source-note');
     if (sourceNote && manifest.notes) {
       sourceNote.textContent = manifest.notes;
     }

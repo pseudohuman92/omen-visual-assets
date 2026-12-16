@@ -1,4 +1,4 @@
-/* OMEN — Interactive Faction Showcase, 543-Card Gallery, Web Deckbuilder (Constructed & Vanguard 44+1), Modal, Releases & Lore Cross-Links */
+/* OMEN — Interactive Faction Showcase, 543-Card Gallery, Web Deckbuilder (Constructed & Vanguard 44+1), Modal, Web Play & Lore Cross-Links */
 
 const CARD_DATA_URL = 'assets/omen_cards.json';
 const RELEASES_URL = 'releases.json';
@@ -48,7 +48,7 @@ const FACTIONS = {
   BLUE: {
     id: 'parallax',
     code: 'BLUE',
-    name: 'Parallax',
+    name: 'The Parallax Institute',
     full: 'The Parallax Institute',
     colour: '#3adcf2',
     verb: 'Observes',
@@ -56,7 +56,7 @@ const FACTIONS = {
     palette: '6500K clinical electric cyan · reticle glass & steel',
     mechanics: 'Insight · Forecast · Displace · Card Draw · Knowledge Scaling',
     description:
-      'Clandestine observatories, teaching hospitals, and neural-optics archives measuring real anomalies that refuse ordinary physics. Parallax promises clarity and mastery of the unknown — at the cost of turning human lives into experimental subjects.',
+      'Clandestine observatories, teaching hospitals, and neural-optics archives measuring real anomalies that refuse ordinary physics. The Parallax Institute promises clarity and mastery of the unknown — at the cost of turning human lives into experimental subjects.',
     signatures: ['base.ParallaxEntity', 'base.AbsoluteUnderstanding', 'base.ExperimentalBreakthrough']
   },
   GREEN: {
@@ -118,9 +118,9 @@ const FACTIONS = {
 };
 
 const LORE_CHARACTERS = [
-  { slug: 'mara-vey', name: 'Mara Vey', faction: 'BLUE', factionName: 'Parallax Institute' },
-  { slug: 'ilya-sorn', name: 'Ilya Sorn', faction: 'BLUE', factionName: 'Parallax Institute' },
-  { slug: 'nadi-rahal', name: 'Nadi Rahal', faction: 'BLUE', factionName: 'Parallax Institute' },
+  { slug: 'mara-vey', name: 'Mara Vey', faction: 'BLUE', factionName: 'The Parallax Institute' },
+  { slug: 'ilya-sorn', name: 'Ilya Sorn', faction: 'BLUE', factionName: 'The Parallax Institute' },
+  { slug: 'nadi-rahal', name: 'Nadi Rahal', faction: 'BLUE', factionName: 'The Parallax Institute' },
   { slug: 'edda-vale', name: 'Edda Vale', faction: 'GREEN', factionName: 'Primordial Strain' },
   { slug: 'sable-korr', name: 'Sable Korr', faction: 'GREEN', factionName: 'Primordial Strain' },
   { slug: 'tomas-reed', name: 'Tomas Reed', faction: 'GREEN', factionName: 'Primordial Strain' },

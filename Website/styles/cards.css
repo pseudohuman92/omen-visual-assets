@@ -329,6 +329,7 @@
 }
 
 .cost-badge {
+  flex: none;
   width: 30px;
   height: 30px;
   display: grid;
@@ -345,9 +346,10 @@
   background: rgba(8, 7, 20, 0.88);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: var(--radius);
-  font: 600 9px/1 var(--mono);
-  letter-spacing: 0.12em;
+  font: 600 9px/1.15 var(--mono);
+  letter-spacing: 0.08em;
   text-transform: uppercase;
+  text-align: right;
   color: var(--accent, var(--paper));
 }
 

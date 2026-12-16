@@ -54,7 +54,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
         }
       });
 
-      // 0. All 22 routes: zero overflow, landmark, SEO/OG/favicon tags
+      // 0. All 22 routes: zero overflow, landmark, SEO/OG/favicon tags & #play CTA
       for (const route of ROUTES) {
         await page.goto(`${BASE_URL}/${route}`, { waitUntil: 'networkidle' });
         await page.locator('main').waitFor();
@@ -65,7 +65,8 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
           icon: document.querySelector('link[rel="icon"]')?.getAttribute('href') || '',
           ogTitle: document.querySelector('meta[property="og:title"]')?.getAttribute('content') || '',
           ogImageAlt: document.querySelector('meta[property="og:image:alt"]')?.getAttribute('content') || '',
-          twitterTitle: document.querySelector('meta[name="twitter:title"]')?.getAttribute('content') || ''
+          twitterTitle: document.querySelector('meta[name="twitter:title"]')?.getAttribute('content') || '',
+          navCtaHref: document.querySelector('header .nav-cta')?.getAttribute('href') || ''
         }));
         assert(check.overflow, `${route} horizontal overflow at ${viewport.name}`);
         assert(check.desc.length > 20, `${route} missing meta description`);
@@ -74,6 +75,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
         assert(check.ogTitle.length > 0, `${route} missing og:title`);
         assert(check.ogImageAlt.length > 10, `${route} missing og:image:alt`);
         assert(check.twitterTitle.length > 0, `${route} missing twitter:title`);
+        assert.equal(check.navCtaHref, route === 'index.html' ? '#play' : 'index.html#play', `${route} Play Free CTA must point to #play`);
 
         if (SCREENSHOT_DIR && SHOT_ROUTES.includes(route)) {
           const stem = route.replace(/\.html$/, '');
@@ -84,8 +86,8 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
         }
       }
 
-      // 1. Home: 5-faction hero visibility (desktop & mobile), Playable 1-Turn Tactical Puzzle Widget,
-      //    Pale Court tab, 10 Vanguard gallery, hero modal, releases.json, and 6 synced emotes
+      // 1. Home: 5-faction hero visibility (desktop & mobile), Pale Court tab, 10 Vanguard gallery,
+      //    hero modal, #play itch.io WebGL manifest, 6 synced emotes, and zero puzzle/download regressions
       await page.goto(`${BASE_URL}/index.html`, { waitUntil: 'networkidle' });
       const visibleHeroCards = await page.evaluate(() =>
         [...document.querySelectorAll('.hero-fan .fan-card')].filter(el => {
@@ -95,38 +97,10 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       );
       assert.equal(visibleHeroCards, 5, `All 5 faction hero cards must remain visible at ${viewport.name}`);
       assert.equal(await page.locator('.vanguard-grid .vanguard-card').count(), 10, 'Homepage must showcase all 10 Vanguard Leaders');
-
-      // 1b. Playable 1-Turn Tactical Puzzle Widget: trap order -> reset -> hints -> 2-card lethal victory
-      const puzzle = page.locator('#tactical-puzzle-widget');
-      await puzzle.scrollIntoViewIfNeeded();
-      assert.equal(await puzzle.getAttribute('data-puzzle-solved'), 'false');
-      assert.equal(await page.locator('#puzzle-victory-cta').isVisible(), false, 'Victory CTA must stay hidden until lethal is found');
-      assert.equal(await page.locator('#puzzle-essence').textContent(), '3 / 3');
-
-      await page.locator('[data-puzzle-play="shattered-ward"]').click();
-      assert.match(await page.locator('#puzzle-status').textContent(), /absorbed/i);
-      assert.equal(await page.locator('#puzzle-enemy-unit [data-stat="hp"]').textContent(), '2');
-      await page.locator('#puzzle-reset-btn').click();
-      assert.equal(await page.locator('#puzzle-essence').textContent(), '3 / 3');
-      assert.equal(await page.locator('#puzzle-enemy-unit [data-stat="ward"]').textContent(), '2');
-
-      await page.locator('#puzzle-hint-btn').click();
-      assert.match(await page.locator('#puzzle-hint-box').textContent(), /Hint 1\/2/i);
-      await page.locator('#puzzle-hint-btn').click();
-      assert.match(await page.locator('#puzzle-hint-box').textContent(), /Hint 2\/2/i);
-
-      await page.locator('[data-puzzle-play="ward-weave"]').click();
-      assert.equal(await page.locator('#puzzle-essence').textContent(), '1 / 3');
-      assert.equal(await page.locator('#puzzle-ally-unit [data-stat="ward"]').textContent(), '5');
-      await page.locator('[data-puzzle-play="shattered-ward"]').click();
-      assert.equal(await page.locator('#puzzle-essence').textContent(), '0 / 3');
-      assert.match(await page.locator('#puzzle-enemy-unit .puzzle-unit-state').textContent(), /DESTROYED/i);
-      await page.locator('#puzzle-attack-btn').click();
-      assert.equal(await puzzle.getAttribute('data-puzzle-solved'), 'true');
-      assert.match(await page.locator('#puzzle-opp-hp').textContent(), /0 HP/i);
-      assert.match(await page.locator('#puzzle-status').textContent(), /VICTORY/i);
-      assert.equal(await page.locator('#puzzle-victory-cta').isVisible(), true);
-      await page.locator('#puzzle-reset-btn').click();
+      assert.equal(await page.locator('#tactical-puzzle-widget').count(), 0, 'Tactical puzzle preview widget must be removed');
+      assert.equal(await page.locator('script[src="puzzle.js"]').count(), 0, 'puzzle.js must not be wired on index.html');
+      assert.equal(await page.locator('#download, #download-options').count(), 0, 'Desktop download section must be removed');
+      assert.equal(await page.locator('a[href*="github.com/pseudohuman92/omen-card-game/releases"]').count(), 0, 'Desktop release links must be removed');
 
       await page.locator('.faction-tab[data-faction-code="YELLOW"]').click();
       assert.match(await page.locator('#faction-stage').textContent(), /The Pale Court/i);
@@ -138,17 +112,29 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       await page.locator('#card-modal.is-open').waitFor();
       await page.keyboard.press('Escape');
       await page.locator('#card-modal.is-open').waitFor({ state: 'hidden' });
-      assert.equal(await page.locator('#download-options .download-option').count(), 3);
-      assert.match(await page.locator('#download-options').textContent(), /Windows[\s\S]*macOS[\s\S]*Linux/i);
+
+      await page.locator('#play').scrollIntoViewIfNeeded();
+      assert.equal(await page.locator('#webplay-banner a[href="https://pseudohuman.itch.io/omen"]').count(), 1);
+      assert.match(await page.locator('#webplay-banner').textContent(), /Play on itch\.io/i);
+      assert.doesNotMatch(await page.locator('#play').textContent(), /Windows|macOS|Linux|Download Client/i);
+
       await page.locator('.emote-showcase').scrollIntoViewIfNeeded();
       await page.waitForFunction(() => {
         const imgs = [...document.querySelectorAll('.emote-tile img:not([hidden])')];
         return imgs.length === 6 && imgs.every(img => img.complete && img.naturalWidth > 0);
       }, null, { timeout: 10000 });
 
-      // 2. Lore: 15 character dossiers, pale-court filter, and Lore -> Card modal cross-link
+      // 2. Lore: 15 character dossiers, The Parallax Institute standardization, pale-court filter, and Lore -> Card modal cross-link
       await page.goto(`${BASE_URL}/lore.html`, { waitUntil: 'networkidle' });
       assert.equal(await page.locator('.character-card:not([hidden])').count(), 15);
+      assert.match(await page.locator('#faction-lore a[href="factions.html#parallax"]').textContent(), /Explore The Parallax Institute gameplay/i);
+      assert.match(await page.locator('#escalation').textContent(), /Vignette 01 · The Parallax Institute/);
+      assert.match(await page.locator('.lore-filter-btn[data-faction-filter="parallax"]').textContent(), /The Parallax Institute \(3\)/);
+      await page.locator('.lore-filter-btn[data-faction-filter="parallax"]').click();
+      assert.equal(await page.locator('.character-card:not([hidden])').count(), 3);
+      assert.equal(await page.locator('#mara-vey .character-faction').textContent(), 'The Parallax Institute');
+      assert.equal(await page.locator('#ilya-sorn .character-faction').textContent(), 'The Parallax Institute');
+      assert.equal(await page.locator('#nadi-rahal .character-faction').textContent(), 'The Parallax Institute');
       await page.locator('.lore-filter-btn[data-faction-filter="pale-court"]').click();
       assert.equal(await page.locator('.character-card:not([hidden])').count(), 3);
       assert.match(await page.locator('#oren-vale').textContent(), /Edda Vale/);
@@ -162,11 +148,24 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       await page.keyboard.press('Escape');
       await page.locator('#card-modal.is-open').waitFor({ state: 'hidden' });
 
-      // 3. Card Gallery: Set 2 & Set 3 (132 each), Edict & Oath filters, Vanguard Deckbuilder (44+1), ?deck=, PNG
+      // 3. Card Gallery: The Parallax Institute pill/labels, Set 2 & Set 3 (132 each), Edict & Oath filters, Vanguard Deckbuilder (44+1), ?deck=, PNG
       await page.goto(`${BASE_URL}/cards.html`, { waitUntil: 'networkidle' });
       await page.evaluate(() => localStorage.removeItem('omen_web_deck_v1'));
       await page.reload({ waitUntil: 'networkidle' });
       await page.locator('[data-card-id]').first().waitFor();
+      assert.equal((await page.locator('.faction-pill:has(input[value="BLUE"])').textContent()).trim(), 'The Parallax Institute');
+
+      await page.locator('#card-search').fill('Parallax Entity');
+      await page.locator('[data-card-id="base.ParallaxEntity"]').waitFor();
+      assert.equal((await page.locator('[data-card-id="base.ParallaxEntity"] h3').textContent()).trim(), 'Parallax Entity');
+      assert.equal((await page.locator('[data-card-id="base.ParallaxEntity"] .faction-label').textContent()).trim(), 'The Parallax Institute');
+      await page.locator('[data-card-id="base.ParallaxEntity"]').click();
+      await page.locator('#card-modal.is-open').waitFor();
+      assert.match(await page.locator('.modal-kicker').textContent(), /The Parallax Institute/i);
+      assert.equal((await page.locator('.modal-lore-chip[href="factions.html#parallax"]').textContent()).trim(), 'Faction: The Parallax Institute ↗');
+      await page.keyboard.press('Escape');
+      await page.locator('#card-modal.is-open').waitFor({ state: 'hidden' });
+      await page.locator('#reset-filters').click();
 
       const advOpenInitially = await page.locator('#advanced-filters').evaluate(el => el.open);
       if (viewport.name === 'mobile') {

@@ -121,7 +121,7 @@ def _render_header(partials: dict[str, str], meta: dict[str, Any]) -> str:
         partials["header"],
         {
             "BRAND_HREF": "#top" if is_home else "index.html",
-            "CTA_HREF": "#download" if is_home else "index.html#download",
+            "CTA_HREF": "#play" if is_home else "index.html#play",
             "CURRENT_LORE": current_attr if nav_active == "lore.html" else "",
             "CURRENT_QUIZ": current_attr if nav_active == "quiz.html" else "",
             "CURRENT_FACTIONS": current_attr if nav_active == "factions.html" else "",

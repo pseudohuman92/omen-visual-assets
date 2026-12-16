@@ -951,8 +951,8 @@
   color: var(--muted);
 }
 
-/* Download Section */
-.download-section {
+/* Play Section */
+.play-section {
   background: linear-gradient(180deg, var(--surface), var(--bg));
 }
 
@@ -963,7 +963,7 @@
   justify-content: space-between;
   gap: 18px 28px;
   padding: 22px 24px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   background: linear-gradient(135deg, rgba(58, 220, 242, 0.08), rgba(248, 184, 58, 0.09) 60%, var(--raised));
   border: 1px solid var(--line-strong);
   border-left: 3px solid var(--focus);
@@ -984,42 +984,12 @@
   font-size: 15px;
 }
 
-.download-options {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  margin: 24px 0 18px;
-}
-
-.download-option {
-  padding: 22px;
-  background: var(--raised);
-  border: 1px solid var(--line-strong);
-  border-radius: var(--radius);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.download-option h3 {
-  margin: 0;
-  font: 700 24px/1 var(--display);
-  text-transform: uppercase;
-  color: var(--paper-bright);
-}
-
-.download-option p {
-  margin: 0 0 10px;
-  font: 500 13px/1.4 var(--mono);
-  color: var(--muted);
-}
-
-.download-notes {
+.play-notes {
   font-size: 14px;
   color: var(--muted);
 }
 
-.download-notes a {
+.play-notes a {
   color: var(--focus);
   text-decoration: underline;
   text-underline-offset: 0.2em;
