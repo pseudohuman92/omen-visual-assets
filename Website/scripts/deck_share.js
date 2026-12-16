@@ -105,7 +105,7 @@ function setDeckVanguard(cardId) {
   delete deckState.main[card.id];
   delete deckState.sideboard[card.id];
   saveDeckStorage();
-  setDeckFeedback(`Set ${card.name} as Vanguard Leader (44+1, 2-of cap, Strict Color Identity).`, false);
+  setDeckFeedback(`Set ${card.name} as Vanguard Leader (44+1, Singleton, Strict Color Identity).`, false);
   renderDeckbuilder();
   updateCardGridDeckBadges();
   return true;
@@ -790,7 +790,7 @@ function renderDeckbuilder() {
       if (status.vanguardCard) {
         const urls = cardArtUrls(status.vanguardCard, false);
         const cols = [...cardColorIdentity(status.vanguardCard)].map(c => FACTIONS[c]?.name || c).join(' / ') || 'Colorless';
-        vgdSlot.innerHTML = `<div class="deck-vanguard-header"><span>VANGUARD LEADER (2-OF CAP)</span><span>${esc(cols)}</span></div>
+        vgdSlot.innerHTML = `<div class="deck-vanguard-header"><span>VANGUARD LEADER (SINGLETON)</span><span>${esc(cols)}</span></div>
           <div class="deck-vanguard-card">
             <img src="${esc(urls.primary)}" data-secondary="${esc(urls.secondary)}" data-fallback="${esc(urls.fallback)}" alt="${esc(status.vanguardCard.name)}">
             <div>
