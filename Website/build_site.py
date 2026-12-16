@@ -37,6 +37,7 @@ STYLE_PARTIALS: tuple[str, ...] = (
     "codex.css",
     "deckbuilder.css",
     "widgets.css",
+    "meta.css",
 )
 SCRIPT_PARTIALS: tuple[str, ...] = (
     "catalog.js",
@@ -126,6 +127,7 @@ def _render_header(partials: dict[str, str], meta: dict[str, Any]) -> str:
             "CURRENT_FACTIONS": current_attr if nav_active == "factions.html" else "",
             "CURRENT_LEARN": current_attr if nav_active == "learn.html" else "",
             "CURRENT_CARDS": current_attr if nav_active == "cards.html" else "",
+            "CURRENT_META": current_attr if nav_active == "meta.html" else "",
         },
         label=f"header:{meta['filename']}",
     )

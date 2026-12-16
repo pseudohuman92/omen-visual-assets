@@ -1,15 +1,48 @@
-/* OMEN — Interactive Faction Showcase, 272-Card Gallery, Web Deckbuilder, Modal, Releases & Lore Cross-Links */
+/* OMEN — Interactive Faction Showcase, 543-Card Gallery, Web Deckbuilder (Constructed & Vanguard 44+1), Modal, Releases & Lore Cross-Links */
 
 const CARD_DATA_URL = 'assets/omen_cards.json';
 const RELEASES_URL = 'releases.json';
 const NEUTRAL_CARD_BACK = 'assets/client/card-backs/omen_default_card_back.png';
 const DECK_STORAGE_KEY = 'omen_web_deck_v1';
 const CONSTRUCTED_MIN_MAIN = 45;
+const VANGUARD_MAIN_EXACT = 44;
 const MAX_SIDEBOARD_CARDS = 15;
 const MAX_COPIES_PER_CARD = 3;
+const VANGUARD_MAX_COPIES = 2;
 
-const NUMBERED_KEYWORDS = new Set(['Insight', 'Forecast', 'Debt', 'Rouse', 'Conclave', 'Shrapnel']);
+const DECK_FORMAT_EXPANDED = 'EXPANDED';
+const DECK_FORMAT_STANDARD = 'STANDARD';
+const DECK_FORMAT_VANGUARD = 'VANGUARD';
+
+const NUMBERED_KEYWORDS = new Set([
+  'Adapt',
+  'Arc',
+  'Assimilate',
+  'Augur',
+  'Bloodrush',
+  'Bulwark',
+  'Daunt',
+  'Debt',
+  'Forecast',
+  'Formation',
+  'Inquest',
+  'Insight',
+  'Martyrdom',
+  'Regenerate',
+  'Revenant',
+  'Shrapnel',
+  'Sunder',
+  'Veil'
+]);
 const TEXT_KEYWORDS = ['Displace', 'Lien', 'Seal'];
+
+const IDENTITY_SYMBOL_TO_COLOR = {
+  B: 'BLUE',
+  G: 'GREEN',
+  P: 'PURPLE',
+  R: 'RED',
+  Y: 'YELLOW'
+};
 
 const FACTIONS = {
   BLUE: {
@@ -49,7 +82,7 @@ const FACTIONS = {
     verb: 'Bargains',
     motto: 'A promise survives its speaker.',
     palette: 'Candlelit obsidian · royal amethyst smoke & crimson wax',
-    mechanics: 'Deadly · Drain · Debt · Lien · Forecast · Death Triggers',
+    mechanics: 'Deadly · Drain · Debt · Lien · Forecast · Cancel · Death Triggers',
     description:
       'Subterranean record vaults, disused mortuaries, and candlelit chapels where necromancy and binding ledgers answer to Three Threshold Patrons: blindfolded Fallen Seraphs, Infernal Debt-Brokers, and Abyssal Old Gods. Every contract collects its due.',
     signatures: ['base.ThresholdAssassin', 'base.InfernalContract', 'base.DeathlessSpawn']
@@ -77,10 +110,10 @@ const FACTIONS = {
     verb: 'Controls',
     motto: 'Continuity is care.',
     palette: 'Sunset-gold eclipse · weathered limestone & burnished brass',
-    mechanics: 'Ward · Rouse · Conclave · Seal · Retaliate · Transform',
+    mechanics: 'Edict · Oath · Ward · Seal · Cancel · Forecast · Transform',
     description:
-      'A sunset-gold sanctuary compact uniting five Dark Low Fantasy lineages — Twilight Fae, Dusk-Vampires, Moonlit Gargoyles, Lycan Pack-Wardens, and Bog-Dryads — alongside contracted municipal ward-grids and private containment enclaves.',
-    signatures: ['base.CaelenBirchWeirArchon', 'base.SovereignOfTheOldBlood', 'base.FenLanternWisp']
+      'A sunset-gold sanctuary compact uniting five Dark Low Fantasy lineages — Twilight Fae, Dusk-Vampires, Moonlit Gargoyles, Lycan Pack-Wardens, and Bog-Dryads — imposing non-locking Edict charters, fulfilling proactive Oaths, and enforcing perimeter Wards.',
+    signatures: ['base.CaelenBirchWeirArchon', 'base.SovereignOfTheOldBlood', 'base.BriarStagWarden']
   }
 };
 
@@ -103,21 +136,28 @@ const LORE_CHARACTERS = [
 ];
 
 const BORDERLANDS = [
-  { key: 'BLUE+GREEN', colors: ['BLUE', 'GREEN'], label: 'Xenobiology', c1: '#3adcf2', c2: '#3cd97c' },
-  { key: 'BLUE+PURPLE', colors: ['BLUE', 'PURPLE'], label: 'Forbidden Archives', c1: '#3adcf2', c2: '#bc72ff' },
-  { key: 'BLUE+RED', colors: ['BLUE', 'RED'], label: 'Overclocked Sabotage', c1: '#3adcf2', c2: '#ff5a47' },
-  { key: 'BLUE+YELLOW', colors: ['BLUE', 'YELLOW'], label: 'Harmonic Protocol', c1: '#3adcf2', c2: '#f8b83a' },
-  { key: 'GREEN+PURPLE', colors: ['GREEN', 'PURPLE'], label: 'Ossuary Nests', c1: '#3cd97c', c2: '#bc72ff' },
-  { key: 'GREEN+RED', colors: ['GREEN', 'RED'], label: 'Feral Insurgency', c1: '#3cd97c', c2: '#ff5a47' },
-  { key: 'GREEN+YELLOW', colors: ['GREEN', 'YELLOW'], label: 'Living Sanctuary', c1: '#3cd97c', c2: '#f8b83a' },
-  { key: 'PURPLE+RED', colors: ['PURPLE', 'RED'], label: 'Blood Debt & Fury', c1: '#bc72ff', c2: '#ff5a47' },
-  { key: 'PURPLE+YELLOW', colors: ['PURPLE', 'YELLOW'], label: 'Vigil of the Fallen', c1: '#bc72ff', c2: '#f8b83a' },
-  { key: 'RED+YELLOW', colors: ['RED', 'YELLOW'], label: 'Torch & Fang', c1: '#ff5a47', c2: '#f8b83a' }
+  { key: 'BLUE+GREEN', set: 'set2', colors: ['BLUE', 'GREEN'], label: 'Xenobiology (S2)', c1: '#3adcf2', c2: '#3cd97c' },
+  { key: 'BLUE+YELLOW', set: 'set2', colors: ['BLUE', 'YELLOW'], label: 'Harmonic Protocol (S2)', c1: '#3adcf2', c2: '#f8b83a' },
+  { key: 'GREEN+RED', set: 'set2', colors: ['GREEN', 'RED'], label: 'Feral Insurgency (S2)', c1: '#3cd97c', c2: '#ff5a47' },
+  { key: 'PURPLE+RED', set: 'set2', colors: ['PURPLE', 'RED'], label: 'Blood Debt & Fury (S2)', c1: '#bc72ff', c2: '#ff5a47' },
+  { key: 'PURPLE+YELLOW', set: 'set2', colors: ['PURPLE', 'YELLOW'], label: 'Vigil of the Fallen (S2)', c1: '#bc72ff', c2: '#f8b83a' },
+  { key: 'BLUE+PURPLE', set: 'set3', colors: ['BLUE', 'PURPLE'], label: 'Forbidden Archives (S3)', c1: '#3adcf2', c2: '#bc72ff' },
+  { key: 'BLUE+RED', set: 'set3', colors: ['BLUE', 'RED'], label: 'Overclocked Sabotage (S3)', c1: '#3adcf2', c2: '#ff5a47' },
+  { key: 'GREEN+PURPLE', set: 'set3', colors: ['GREEN', 'PURPLE'], label: 'Ossuary Nests (S3)', c1: '#3cd97c', c2: '#bc72ff' },
+  { key: 'GREEN+YELLOW', set: 'set3', colors: ['GREEN', 'YELLOW'], label: 'Living Sanctuary (S3)', c1: '#3cd97c', c2: '#f8b83a' },
+  { key: 'RED+YELLOW', set: 'set3', colors: ['RED', 'YELLOW'], label: 'Torch & Fang (S3)', c1: '#ff5a47', c2: '#f8b83a' }
 ];
 
 const NEUTRAL = { name: 'Factionless', colour: '#b5b2c2', rim: '#b5b2c2' };
 const state = { all: [], byId: new Map(), filtered: [], page: 0, pageSize: 24 };
-const deckState = { name: 'Untitled Omen Deck', main: {}, sideboard: {}, activeZone: 'main' };
+const deckState = {
+  name: 'Untitled Omen Deck',
+  format: DECK_FORMAT_EXPANDED,
+  vanguardId: '',
+  main: {},
+  sideboard: {},
+  activeZone: 'main'
+};
 let artManifest = {};
 let cardTrail = [];
 let previousFocus = null;
@@ -135,6 +175,60 @@ function normalise(value) {
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '');
+}
+
+function isVanguardCard(card) {
+  return Boolean(card && (card.supertypes || []).includes('Vanguard'));
+}
+
+function normalizeDeckFormat(rawFmt, vanguardId = '') {
+  if (String(vanguardId || '').trim()) return DECK_FORMAT_VANGUARD;
+  const norm = String(rawFmt || '')
+    .trim()
+    .toUpperCase()
+    .replace(/[\s-]+/g, '_');
+  if (norm === 'VANGUARD' || norm === 'LEADER' || norm === 'VGD') return DECK_FORMAT_VANGUARD;
+  if (
+    norm === 'STANDARD' ||
+    norm === 'SET1_STANDARD' ||
+    norm === 'SET_1_STANDARD' ||
+    norm === 'SET1' ||
+    norm === 'BASE' ||
+    norm === 'CARD_FORMAT_SET1_STANDARD'
+  ) {
+    return DECK_FORMAT_STANDARD;
+  }
+  return DECK_FORMAT_EXPANDED;
+}
+
+function cardColorIdentity(card, visited = new Set()) {
+  const out = new Set();
+  if (!card || card.id === 'base.UniversalCompendium' || visited.has(card.id)) return out;
+  visited.add(card.id);
+  for (const k of Object.keys(card.knowledgeRequirements || {})) {
+    if (FACTIONS[k]) out.add(k);
+  }
+  const symRe = /\{([BGPRY])\}/g;
+  let m;
+  while ((m = symRe.exec(card.text || '')) !== null) {
+    const c = IDENTITY_SYMBOL_TO_COLOR[m[1]];
+    if (c) out.add(c);
+  }
+  if (card.transformInto && state.byId.has(card.transformInto)) {
+    for (const c of cardColorIdentity(state.byId.get(card.transformInto), visited)) {
+      out.add(c);
+    }
+  }
+  return out;
+}
+
+function matchesVanguardIdentity(card, vanguardCard) {
+  if (!vanguardCard) return true;
+  const vId = cardColorIdentity(vanguardCard);
+  for (const c of cardColorIdentity(card)) {
+    if (!vId.has(c)) return false;
+  }
+  return true;
 }
 
 function cardWardValue(stats) {
@@ -156,7 +250,9 @@ function cardSetLabel(card) {
 }
 
 function normalizeKeywordName(key) {
-  return key === 'FirstStrike' ? 'First Strike' : key;
+  if (key === 'FirstStrike') return 'First Strike';
+  if (key === 'DoubleStrike') return 'Double Strike';
+  return key;
 }
 
 function extractedTextKeywords(card) {
@@ -276,6 +372,7 @@ function rulesMarkup(value) {
     P: 'Factions/Purple',
     R: 'Factions/Red',
     Y: 'Factions/Yellow',
+    C: 'Factions/Colorless',
     A: 'Combat/Attack',
     H: 'Combat/Health',
     S: 'Keywords/ward'
@@ -286,11 +383,12 @@ function rulesMarkup(value) {
     P: 'Purple Knowledge',
     R: 'Red Knowledge',
     Y: 'Yellow Knowledge',
+    C: 'Colorless Knowledge',
     A: 'Attack',
     H: 'Health',
     S: 'Ward'
   };
-  return esc(value).replace(/\{([BGPRYAHS]|[0-9]+)\}/g, (match, key) => {
+  return esc(value).replace(/\{([BGPRYCAHS]|[0-9]+)\}/g, (match, key) => {
     const path = icons[key] || (+key <= 10 ? `EssenceCost/${key}` : null);
     return path
       ? `<img class="rule-icon" src="assets/client/card-components/Icons/${path}.png" alt="${names[key] || `${key} Essence`}">`

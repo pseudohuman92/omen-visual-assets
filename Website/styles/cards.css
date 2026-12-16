@@ -334,7 +334,7 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: rgba(11, 12, 13, 0.88);
+  background: rgba(8, 7, 20, 0.9);
   border: 1px solid var(--accent, var(--line-strong));
   font: 800 15px/1 var(--display);
   color: var(--paper-bright);
@@ -342,8 +342,8 @@
 
 .faction-label {
   padding: 4px 8px;
-  background: rgba(11, 12, 13, 0.85);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(8, 7, 20, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: var(--radius);
   font: 600 9px/1 var(--mono);
   letter-spacing: 0.12em;

@@ -37,8 +37,8 @@ const factions = [
     'The Pale Court',
     'Yellow',
     '#f8b83a',
-    'You value continuity and sunset-forged sanctuary. You prefer disciplined Conclaves and ward-grids uniting ancient lineages to withstand chaos and control the pace.',
-    'Ward, Rouse, Conclave, Seal and Retaliate.'
+    'You value continuity and sunset-forged sanctuary. You prefer disciplined Edicts, proactive Oaths, and ward-grids uniting ancient lineages to withstand chaos and control the pace.',
+    'Edict, Oath, Ward, Seal, Cancel and Forecast.'
   ]
 ];
 const questions = [
@@ -80,7 +80,7 @@ const questions = [
     'A resilient unit evolving into an unstoppable threat.',
     'Turning calculated sacrifices and Debt into a winning advantage.',
     'A decisive offensive before the opponent can recover.',
-    'Absorbing pressure behind Wards and winning from a secure Conclave.'
+    'Enforcing Edicts behind Wards and fulfilling proactive Oaths to dominate the board.'
   ],
   [
     'Your opponent has the advantage. What is your preferred response?',

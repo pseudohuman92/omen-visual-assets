@@ -2,7 +2,7 @@
   "channel": "Pre-release",
   "latestTag": "v0.1.0-prerelease",
   "latestLabel": "v0.1.0 Pre-release",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "itchUrl": "https://pseudohuman.itch.io/omen",
   "releasesUrl": "https://github.com/pseudohuman92/omen-card-game/releases",
   "releaseNotesUrl": "https://github.com/pseudohuman92/omen-card-game/releases/tag/v0.1.0-prerelease",
@@ -10,7 +10,7 @@
   "changelogUrl": "changelog.html",
   "webPlay": {
     "title": "Instant Browser Play (WebGL on itch.io)",
-    "summary": "Zero download required. Jump straight into Omen with Play as Guest or OAuth login — ideal for trying Tactical Puzzles, AI Drafts, 6-Pack Sealed, and online matches immediately.",
+    "summary": "Zero download required. Jump straight into Omen with Play as Guest or OAuth login — ideal for trying Tactical Puzzles, Vanguard (44+1), AI Drafts, 6-Pack Sealed, and online matches immediately.",
     "cta": "Play in Browser on itch.io ↗"
   },
   "nativeNote": "Native desktop builds deliver the sharpest Foil/Parallax shaders, fastest local archive loading, full 10-track soundtrack streaming, and lowest memory overhead.",
@@ -40,5 +40,5 @@
       "url": "https://github.com/pseudohuman92/omen-card-game/releases/download/v0.1.0-prerelease/OMEN-Linux.x86_64"
     }
   ],
-  "notes": "Browser play on itch.io runs the live WebGL build with zero install (supports Play as Guest and OAuth). Native desktop builds run fastest with full Foil/3D Parallax shaders and 10-track soundtrack streaming. On Linux, mark the binary executable before launching; on macOS, extract the ZIP archive first. See the Changelog for Wave 10–13 updates including The Pale Court, 14 Tactical Puzzles, 6-Pack Sealed, Cosmetic Boosters, Seasonal Battle Pass, Friends/Direct Challenge, Quests, and Replays."
+  "notes": "Browser play on itch.io runs the live WebGL build with zero install (supports Play as Guest and OAuth). Native desktop builds run fastest with full Foil/3D Parallax shaders and 10-track soundtrack streaming. On Linux, mark the binary executable before launching; on macOS, extract the ZIP archive first. See the Changelog for 543-card Set 1–3, OMEN Vanguard (44+1), Pale Court Decrees & Oaths, 14 Tactical Puzzles, 6-Pack Sealed, Cosmetic Boosters, Seasonal Battle Pass, and Replays updates."
 }

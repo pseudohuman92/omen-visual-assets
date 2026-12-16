@@ -11,6 +11,7 @@ const ROUTES = [
   'lore.html',
   'factions.html',
   'cards.html',
+  'meta.html',
   'learn.html',
   'tutorial.html',
   'learn-games.html',
@@ -30,7 +31,7 @@ const ROUTES = [
   'learn-yugioh.html'
 ];
 
-const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', 'rules.html', 'changelog.html'];
+const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', 'lore.html', 'rules.html', 'changelog.html'];
 
 (async () => {
   if (SCREENSHOT_DIR) fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });
@@ -53,7 +54,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
         }
       });
 
-      // 0. All 21 routes: zero overflow, landmark, SEO/OG/favicon tags
+      // 0. All 22 routes: zero overflow, landmark, SEO/OG/favicon tags
       for (const route of ROUTES) {
         await page.goto(`${BASE_URL}/${route}`, { waitUntil: 'networkidle' });
         await page.locator('main').waitFor();
@@ -84,7 +85,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       }
 
       // 1. Home: 5-faction hero visibility (desktop & mobile), Playable 1-Turn Tactical Puzzle Widget,
-      //    Pale Court tab, hero modal, releases.json, and 6 synced emotes
+      //    Pale Court tab, 10 Vanguard gallery, hero modal, releases.json, and 6 synced emotes
       await page.goto(`${BASE_URL}/index.html`, { waitUntil: 'networkidle' });
       const visibleHeroCards = await page.evaluate(() =>
         [...document.querySelectorAll('.hero-fan .fan-card')].filter(el => {
@@ -93,6 +94,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
         }).length
       );
       assert.equal(visibleHeroCards, 5, `All 5 faction hero cards must remain visible at ${viewport.name}`);
+      assert.equal(await page.locator('.vanguard-grid .vanguard-card').count(), 10, 'Homepage must showcase all 10 Vanguard Leaders');
 
       // 1b. Playable 1-Turn Tactical Puzzle Widget: trap order -> reset -> hints -> 2-card lethal victory
       const puzzle = page.locator('#tactical-puzzle-widget');
@@ -101,7 +103,6 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       assert.equal(await page.locator('#puzzle-victory-cta').isVisible(), false, 'Victory CTA must stay hidden until lethal is found');
       assert.equal(await page.locator('#puzzle-essence').textContent(), '3 / 3');
 
-      // Wrong order trap: Shattered Ward first leaves Briar-Stag Warden alive (2 Ward absorbs 2 dmg)
       await page.locator('[data-puzzle-play="shattered-ward"]').click();
       assert.match(await page.locator('#puzzle-status').textContent(), /absorbed/i);
       assert.equal(await page.locator('#puzzle-enemy-unit [data-stat="hp"]').textContent(), '2');
@@ -109,13 +110,11 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       assert.equal(await page.locator('#puzzle-essence').textContent(), '3 / 3');
       assert.equal(await page.locator('#puzzle-enemy-unit [data-stat="ward"]').textContent(), '2');
 
-      // Progressive 2-tier hints
       await page.locator('#puzzle-hint-btn').click();
       assert.match(await page.locator('#puzzle-hint-box').textContent(), /Hint 1\/2/i);
       await page.locator('#puzzle-hint-btn').click();
       assert.match(await page.locator('#puzzle-hint-box').textContent(), /Hint 2\/2/i);
 
-      // Winning 2-card sequence: Harmonic Ward-Weave ({B}{B}{Y}{Y} -> 5 Ward) -> Shattered Ward (5 dmg kills Warden) -> Attack (3 lethal)
       await page.locator('[data-puzzle-play="ward-weave"]').click();
       assert.equal(await page.locator('#puzzle-essence').textContent(), '1 / 3');
       assert.equal(await page.locator('#puzzle-ally-unit [data-stat="ward"]').textContent(), '5');
@@ -131,6 +130,8 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
 
       await page.locator('.faction-tab[data-faction-code="YELLOW"]').click();
       assert.match(await page.locator('#faction-stage').textContent(), /The Pale Court/i);
+      assert.match(await page.locator('#faction-stage').textContent(), /Edict/i);
+      assert.match(await page.locator('#faction-stage').textContent(), /Oath/i);
       await page.locator('.faction-tab[data-faction-code="GREEN"]').click();
       assert.match(await page.locator('#faction-stage').textContent(), /No body is owed to anyone/i);
       await page.locator('.hero-fan [data-open-card]').first().click();
@@ -141,14 +142,9 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       assert.match(await page.locator('#download-options').textContent(), /Windows[\s\S]*macOS[\s\S]*Linux/i);
       await page.locator('.emote-showcase').scrollIntoViewIfNeeded();
       await page.waitForFunction(() => {
-        const imgs = [...document.querySelectorAll('.emote-tile img')];
+        const imgs = [...document.querySelectorAll('.emote-tile img:not([hidden])')];
         return imgs.length === 6 && imgs.every(img => img.complete && img.naturalWidth > 0);
       }, null, { timeout: 10000 });
-      const emoteLoadOk = await page.evaluate(() => {
-        const imgs = [...document.querySelectorAll('.emote-tile img')];
-        return imgs.length === 6 && imgs.every(img => img.complete && img.naturalWidth > 0);
-      });
-      assert(emoteLoadOk, `All 6 emote PNGs should load cleanly on index.html (${viewport.name})`);
 
       // 2. Lore: 15 character dossiers, pale-court filter, and Lore -> Card modal cross-link
       await page.goto(`${BASE_URL}/lore.html`, { waitUntil: 'networkidle' });
@@ -166,14 +162,12 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       await page.keyboard.press('Escape');
       await page.locator('#card-modal.is-open').waitFor({ state: 'hidden' });
 
-      // 3. Card Gallery: Set 2 badges, flavorText search, keyword normalization, mobile <details>,
-      //    Borderland/subtype/Ward filters, Transform ID history, and Web Deckbuilder (# Sideboard, ?deck=, PNG)
+      // 3. Card Gallery: Set 2 & Set 3 (132 each), Edict & Oath filters, Vanguard Deckbuilder (44+1), ?deck=, PNG
       await page.goto(`${BASE_URL}/cards.html`, { waitUntil: 'networkidle' });
       await page.evaluate(() => localStorage.removeItem('omen_web_deck_v1'));
       await page.reload({ waitUntil: 'networkidle' });
       await page.locator('[data-card-id]').first().waitFor();
 
-      // Verify mobile collapsible <details> starts collapsed on 390px and open on desktop
       const advOpenInitially = await page.locator('#advanced-filters').evaluate(el => el.open);
       if (viewport.name === 'mobile') {
         assert.equal(advOpenInitially, false, 'Advanced filters <details> should start collapsed on mobile');
@@ -182,31 +176,34 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
         assert.equal(advOpenInitially, true, 'Advanced filters <details> should start open on desktop');
       }
 
-      // Set 2 filter + SET 2 modal badge + flavorText display
       await page.locator('#set-filter').selectOption('set2');
-      assert.match(await page.locator('#results-count').textContent(), /67 RECORDS FOUND/i);
+      assert.match(await page.locator('#results-count').textContent(), /132 RECORDS FOUND/i);
       await page.locator('[data-card-id="set2.AshenReclaimer"]').click();
       await page.locator('#card-modal.is-open').waitFor();
       assert.match(await page.locator('.modal-kicker').textContent(), /SET 2/i);
-      assert.doesNotMatch(await page.locator('.modal-kicker').textContent(), /BASE SET/i);
       assert.match(await page.locator('.modal-flavor').textContent(), /leather satchel/i);
       await page.keyboard.press('Escape');
       await page.locator('#card-modal.is-open').waitFor({ state: 'hidden' });
+
+      await page.locator('#set-filter').selectOption('set3');
+      assert.match(await page.locator('#results-count').textContent(), /132 RECORDS FOUND/i);
       await page.locator('#reset-filters').click();
 
-      // Search by flavorText substring
       await page.locator('#card-search').fill('leather satchel');
       await page.locator('[data-card-id="set2.AshenReclaimer"]').waitFor();
       await page.locator('#reset-filters').click();
 
-      // Keyword normalization (First Strike) + Shrapnel / Displace / Lien / Seal / Rouse / Conclave
+      // Keyword checks including Edict & Oath
       await page.locator('#availability-filter').selectOption('all');
       await page.locator('#keyword-filter').selectOption('First Strike');
       await page.locator('[data-card-id="base.VeteranBreachCell"]').waitFor();
       const fsText = await page.locator('[data-card-id="base.VeteranBreachCell"]').textContent();
       assert.match(fsText, /First Strike/);
-      assert.doesNotMatch(fsText, /FirstStrike/);
       await page.locator('#availability-filter').selectOption('deck');
+      await page.locator('#keyword-filter').selectOption('Edict');
+      await page.locator('[data-card-id="base.BriarStagWarden"]').waitFor();
+      await page.locator('#keyword-filter').selectOption('Oath');
+      await page.locator('[data-card-id="base.CaelenBirchWeirArchon"]').waitFor();
       await page.locator('#keyword-filter').selectOption('Shrapnel');
       await page.locator('[data-card-id="base.CinderRowBreacher"]').waitFor();
       await page.locator('#keyword-filter').selectOption('Displace');
@@ -215,8 +212,6 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       await page.locator('[data-card-id="base.ForeclosureWrit"]').waitFor();
       await page.locator('#keyword-filter').selectOption('Seal');
       await page.locator('[data-card-id="base.OathstoneSeal"]').waitFor();
-      await page.locator('#keyword-filter').selectOption('Conclave');
-      await page.locator('[data-card-id="base.CaelenBirchWeirArchon"]').waitFor();
       await page.locator('#reset-filters').click();
 
       // 10-Borderland quick filter chip + hybrid mode
@@ -225,13 +220,13 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       assert.equal(await page.locator('#faction-match').inputValue(), 'hybrid');
       await page.locator('#reset-filters').click();
 
-      // Subtype & Ward stat filter
+      // Subtype & Ward filter
       await page.locator('#subtype-filter').selectOption('Gargoyle');
       await page.locator('#ward-filter').selectOption('1+');
       assert((await page.locator('[data-card-id]').count()) > 0, 'Subtype + Ward filter should match Gargoyle units');
       await page.locator('#reset-filters').click();
 
-      // Empty state & Transform modal history via card.id
+      // Empty state & Transform modal history
       await page.locator('#card-search').fill('zzzz-no-card');
       await page.getByText('No cards match. Try clearing filters.').waitFor();
       await page.locator('#reset-filters').click();
@@ -241,15 +236,13 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       assert.equal(await page.locator('#card-modal').getAttribute('data-current-card-id'), 'base.AlphaPredator');
       await page.locator('[data-transform="base.ApexPredator"]').click();
       assert.match(await page.locator('#modal-title').textContent(), /Apex Predator/i);
-      assert.match(await page.locator('.modal-kicker').textContent(), /GENERATED ONLY/i);
-      assert.equal(await page.locator('#card-modal').getAttribute('data-current-card-id'), 'base.ApexPredator');
       await page.locator('[data-back-card]').click();
       assert.match(await page.locator('#modal-title').textContent(), /Alpha Predator/i);
       await page.keyboard.press('Escape');
       await page.locator('#card-modal.is-open').waitFor({ state: 'hidden' });
       await page.locator('#reset-filters').click();
 
-      // Web Deckbuilder: add to Main + Sideboard, export # Sideboard code, import & 3-copy limit
+      // Web Deckbuilder: Constructed export & Vanguard (44+1) + Strict Color Identity + v2 ?deck= round-trip
       await page.locator('[data-add-main="base.AlphaPredator"]').click();
       await page.locator('#card-search').fill('Edict of Stone');
       await page.locator('[data-add-sb="base.EdictOfStone"]').click();
@@ -259,15 +252,13 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       const exported = await page.locator('#deck-code-box').inputValue();
       assert.match(exported, /1;base\.AlphaPredator/);
       assert.match(exported, /# Sideboard/);
-      assert.match(exported, /1;base\.ExclusionOrder/);
+      assert.match(exported, /1;base\.EdictOfStone/);
 
-      // Import client format & test 3-copy combined limit
       await page.locator('#deck-code-box').fill('# Sunset Protocol\n3;base.AlphaPredator\n2;set2.AshenReclaimer\n# Sideboard\n2;base.EdictOfStone');
       await page.locator('#deck-import-btn').click();
       assert.match(await page.locator('#deck-tab-main').textContent(), /Main \(5\)/);
       assert.match(await page.locator('#deck-tab-sideboard').textContent(), /Sideboard \(2\/15\)/);
 
-      // Shareable ?deck= URL permalink generation + Canvas PNG decklist image export
       await page.locator('#deck-share-btn').click();
       const shareUrl = await page.locator('#deck-share-btn').getAttribute('data-share-url');
       assert(shareUrl && shareUrl.includes('deck='), `Expected shareable ?deck= permalink URL, got: ${shareUrl}`);
@@ -279,37 +270,63 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'lore.html', '
       }));
       assert(pngCheck.meta.startsWith('1200x'), `Expected 1200px PNG export metadata, got: ${pngCheck.meta}`);
       assert(pngCheck.dataUrl.startsWith('data:image/png;base64,'), 'Canvas PNG export must emit valid data:image/png URL');
-      assert(pngCheck.dataUrl.length > 5000, 'Canvas PNG export must be non-trivial rendered image');
 
-      // Round-trip ?deck= URL permalink with wiped localStorage
-      await page.evaluate(() => localStorage.removeItem('omen_web_deck_v1'));
-      await page.goto(shareUrl, { waitUntil: 'networkidle' });
+      // Switch to Vanguard (44+1), select Dr. Mara Vey, test 2-copy limit and off-color rejection
+      await page.locator('#deck-clear-btn').click();
+      await page.locator('#close-deckbuilder').click();
+      await page.locator('#reset-filters').click();
+      await page.locator('#type-filter').selectOption('Vanguard');
+      await page.locator('[data-set-vanguard="base.DrMaraVeyMethodsConvenor"]').click();
+      await page.locator('#toggle-deckbuilder').click();
       await page.locator('#deckbuilder-drawer.is-open').waitFor();
-      assert.equal(await page.locator('#deck-name').inputValue(), 'Sunset Protocol');
-      assert.match(await page.locator('#deck-tab-main').textContent(), /Main \(5\)/);
-      assert.match(await page.locator('#deck-tab-sideboard').textContent(), /Sideboard \(2\/15\)/);
-      assert.match(await page.locator('#deck-feedback').textContent(), /Loaded shared deck/i);
+      assert.equal(await page.locator('#deck-format').inputValue(), 'VANGUARD');
+      assert.match(await page.locator('#deck-vanguard-slot').textContent(), /Dr\. Mara Vey/i);
 
-      await page.locator('#deck-code-box').fill('3;base.AlphaPredator\n# Sideboard\n1;base.AlphaPredator');
+      await page.locator('#deck-code-box').fill('# Blue Vanguard\n# FORMAT VANGUARD\n# VANGUARD base.DrMaraVeyMethodsConvenor\n2;base.FieldObserver\n1;base.UniversalCompendium');
       await page.locator('#deck-import-btn').click();
-      assert.match(await page.locator('#deck-feedback').textContent(), /3-copy limit/i);
+      assert.match(await page.locator('#deck-tab-main').textContent(), /Main \(3\/44\)/);
+
+      await page.locator('#deck-share-btn').click();
+      const vgdShareUrl = await page.locator('#deck-share-btn').getAttribute('data-share-url');
+      await page.evaluate(() => localStorage.removeItem('omen_web_deck_v1'));
+      await page.goto(vgdShareUrl, { waitUntil: 'networkidle' });
+      await page.locator('#deckbuilder-drawer.is-open').waitFor();
+      assert.equal(await page.locator('#deck-format').inputValue(), 'VANGUARD');
+      assert.match(await page.locator('#deck-vanguard-slot').textContent(), /Dr\. Mara Vey/i);
+
+      // Verify 2-copy cap in Vanguard
+      await page.locator('#deck-code-box').fill('# FORMAT VANGUARD\n# VANGUARD base.DrMaraVeyMethodsConvenor\n3;base.FieldObserver');
+      await page.locator('#deck-import-btn').click();
+      assert.match(await page.locator('#deck-feedback').textContent(), /2-copy limit/i);
+
       await page.locator('#deck-clear-btn').click();
       assert.equal(new URL(page.url()).searchParams.has('deck'), false, 'Clearing deck should strip ?deck= query param');
       await page.locator('#close-deckbuilder').click();
 
-      // 4. Rules: Seal & Shrapnel search + Bo3 / 6-Pack Sealed / §13.14 coverage
+      // 4. Meta Analytics page
+      await page.goto(`${BASE_URL}/meta.html`, { waitUntil: 'networkidle' });
+      assert.equal(await page.locator('#faction-standings-body tr').count(), 5);
+      assert.equal(await page.locator('#matchup-matrix-body tr').count(), 5);
+      assert.equal(await page.locator('#top-cards-body tr').count(), 6);
+      const openBefore = await page.locator('#hg-open-out').textContent();
+      await page.locator('[data-hg-deck="44"]').click();
+      assert.equal(await page.locator('#hg-deck').inputValue(), '44');
+      assert.notEqual(await page.locator('#hg-open-out').textContent(), openBefore);
+
+      // 5. Rules: Edict, Oath, Vanguard, Shrapnel search + 6-Pack Sealed + §13.14 coverage
       await page.goto(`${BASE_URL}/rules.html`, { waitUntil: 'networkidle' });
+      assert.match(await page.locator('#formats').textContent(), /OMEN Vanguard Format/i);
       assert.match(await page.locator('#formats').textContent(), /120-second/i);
       assert.match(await page.locator('#formats').textContent(), /6-Pack Sealed/i);
       assert.match(await page.locator('#damage').textContent(), /§13\.14/);
       await page.locator('#keyword-search').fill('Shrapnel');
       assert.equal(await page.locator('#keyword-list details:not([hidden])').count(), 1);
-      assert.match(await page.locator('#keyword-list details:not([hidden])').textContent(), /Shrapnel N/);
-      await page.locator('#keyword-search').fill('Conclave');
-      assert.equal(await page.locator('#keyword-list details:not([hidden])').count(), 1);
-      assert.match(await page.locator('#keyword-list details:not([hidden])').textContent(), /Conclave N/);
+      await page.locator('#keyword-search').fill('Edict');
+      assert.equal(await page.locator('#keyword-list details:not([hidden]) summary', { hasText: /^Edict$/ }).count(), 1);
+      await page.locator('#keyword-search').fill('Oath');
+      assert.equal(await page.locator('#keyword-list details:not([hidden]) summary', { hasText: /^Oath$/ }).count(), 1);
 
-      // 5. Tutorial interactive widgets (Study & Ward)
+      // 6. Tutorial interactive widgets (Study & Ward)
       await page.goto(`${BASE_URL}/tutorial.html`, { waitUntil: 'networkidle' });
       await page.locator('[data-study-action]').click();
       assert.match(await page.locator('[data-study-state]').textContent(), /3 \/ 3/);

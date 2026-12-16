@@ -5,20 +5,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0a18">
-  <meta name="description" content="Explore all 272 Omen cards across Set 1 and Set 2, search rules and flavor text, filter by Borderlands, subtype, Ward, and stats, share ?deck= permalink URLs, and export PNG decklist images.">
+  <meta name="description" content="Explore all 543 Omen cards across Set 1, Set 2 Allied Borderlands &amp; Set 3 Enemy Borderlands, filter by Vanguard Leaders, Edict/Oath, stats &amp; keywords, build Standard, Expanded, or Vanguard (44+1) decks, share ?deck= URLs, and export PNG decklist images.">
   <link rel="canonical" href="https://pseudohuman92.github.io/omen-card-game/cards.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Omen">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Card Gallery &amp; Web Deckbuilder — Omen">
-  <meta property="og:description" content="Browse all 272 Omen cards free from day one. Filter by set, dual-faction Borderlands, subtype, stats, and keywords, share ?deck= URLs, and export PNG decklist images.">
+  <meta property="og:title" content="543-Card Gallery &amp; Web Deckbuilder — Omen">
+  <meta property="og:description" content="Browse all 543 Omen cards free from day one. Filter by set, dual-faction Borderlands, subtype, Vanguard Leaders &amp; keywords, build 44+1 Vanguard or 45+ Constructed decks, and export PNG decklists.">
   <meta property="og:url" content="https://pseudohuman92.github.io/omen-card-game/cards.html">
   <meta property="og:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
   <meta property="og:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Card Gallery &amp; Web Deckbuilder — Omen">
-  <meta name="twitter:description" content="Browse all 272 Omen cards free from day one, build Constructed decks with 15-card sideboards, share ?deck= URLs, and export PNG decklists.">
+  <meta name="twitter:title" content="543-Card Gallery &amp; Web Deckbuilder — Omen">
+  <meta name="twitter:description" content="Browse all 543 Omen cards free from day one, build Expanded, Standard, or Vanguard (44+1) decks with 15-card sideboards, share ?deck= URLs, and export PNG decklists.">
   <meta name="twitter:image" content="https://pseudohuman92.github.io/omen-card-game/assets/client/tutorial/screenshots/01-board-overview.jpg">
   <meta name="twitter:image:alt" content="Omen Dark Low Fantasy competitive digital card game battlefield">
   <title>Card Gallery &amp; Deckbuilder — Omen</title>
@@ -36,12 +36,13 @@
     </a>
     <nav class="nav-links" aria-label="Main navigation">
       <a href="lore.html">World &amp; Lore</a>
-      <a href="quiz.html">Find your faction</a>
       <a href="factions.html">Factions</a>
-      <a href="learn.html">Learn to play</a>
-      <a href="cards.html" aria-current="page">Card archive</a>
+      <a href="cards.html" aria-current="page">Cards &amp; Decks</a>
+      <a href="learn.html">Learn</a>
+      <a href="meta.html">Meta</a>
+      <a href="quiz.html">Quiz</a>
     </nav>
-    <a class="nav-cta" href="index.html#download">Download Omen</a>
+    <a class="nav-cta" href="index.html#download">Play Free</a>
     <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
   </header>
 <!-- /@partial:header -->
@@ -50,10 +51,10 @@
     <section class="archive-section section-wrap" id="cards">
       <div class="section-heading">
         <div>
-          <div class="section-kicker">FIELD RECORDS <span>/ 272-CARD ARCHIVE &amp; DECKBUILDER</span></div>
+          <div class="section-kicker">FIELD RECORDS <span>/ 543-CARD ARCHIVE &amp; DECKBUILDER</span></div>
           <h1>The Card <em>Gallery.</em></h1>
         </div>
-        <p>Every deck-buildable card across Set 1 and Set 2 is free from day one. Search names, rules, or flavor text, filter by Borderlands, subtypes, or stats, and assemble client-compatible decks with 15-card sideboards.</p>
+        <p>Every deck-buildable card across Set 1 (Base), Set 2 (Allied Borderlands), and Set 3 (Enemy Borderlands) is free from day one. Filter by 10 Vanguard Leaders, Borderlands, Edict/Oath, or stats, and build Constructed (45+) or Vanguard (44+1) decks synced with the Godot client.</p>
       </div>
 
       <div class="archive-controls" aria-label="Card filters">
@@ -77,7 +78,7 @@
           <label class="filter-field">
             <span>Set</span>
             <select id="set-filter">
-              <option value="all">All sets</option>
+              <option value="all">All sets (Set 1–3)</option>
               <option value="base">Set 1 (Base)</option>
               <option value="set2">Set 2 (Allied Borderlands)</option>
               <option value="set3">Set 3 (Enemy Borderlands)</option>
@@ -98,7 +99,7 @@
         </div>
 
         <details class="archive-advanced" id="advanced-filters" open>
-          <summary>Advanced filters, stats &amp; 10 Borderlands</summary>
+          <summary>Advanced filters, stats &amp; 10 Borderlands (S2 Allied / S3 Enemy)</summary>
           <div class="archive-advanced-body">
             <div class="archive-dropdowns">
               <label class="filter-field">
@@ -187,7 +188,7 @@
             </div>
 
             <div class="borderland-strip" aria-label="10 Dual-Faction Borderland quick filters">
-              <span class="borderland-strip-label">10 Borderlands</span>
+              <span class="borderland-strip-label">10 Borderlands (S2 Allied / S3 Enemy)</span>
               <div class="borderland-chips" id="borderland-chips"></div>
             </div>
           </div>
@@ -250,16 +251,28 @@
     <div class="deck-drawer-header">
       <div>
         <div class="section-kicker">WEB DECKBUILDER <span>/ CLIENT COMPATIBLE</span></div>
-        <h2>Constructed Deck</h2>
+        <h2 id="deck-drawer-title">Expanded Deck</h2>
       </div>
       <button type="button" class="modal-close deck-drawer-close" id="close-deckbuilder" aria-label="Close deckbuilder">×</button>
     </div>
 
     <div class="deck-drawer-body">
-      <label class="filter-field deck-name-field">
-        <span>Deck Name</span>
-        <input id="deck-name" type="text" value="Untitled Omen Deck" maxlength="60" autocomplete="off">
-      </label>
+      <div class="deck-meta-row">
+        <label class="filter-field deck-name-field">
+          <span>Deck Name</span>
+          <input id="deck-name" type="text" value="Untitled Omen Deck" maxlength="60" autocomplete="off">
+        </label>
+        <label class="filter-field">
+          <span>Format</span>
+          <select id="deck-format">
+            <option value="EXPANDED" selected>Expanded (45+)</option>
+            <option value="STANDARD">Standard (Set 1)</option>
+            <option value="VANGUARD">Vanguard (44+1)</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="deck-vanguard-slot" class="deck-vanguard-slot" hidden></div>
 
       <div class="deck-zone-tabs" role="tablist" aria-label="Deck zone">
         <button type="button" id="deck-tab-main" role="tab" aria-selected="true">Main (0)</button>
@@ -276,8 +289,8 @@
       <div id="deck-list" class="deck-list" aria-live="polite"></div>
 
       <div class="deck-io">
-        <label class="deck-io-label" for="deck-code-box">Deck Code (<code>qty;set.CardId</code> or <code>qty Card Name</code> + <code># Sideboard</code>)</label>
-        <textarea id="deck-code-box" rows="6" spellcheck="false" placeholder="# My Deck&#10;3;base.AlphaPredator&#10;# Sideboard&#10;2;base.EdictOfStone"></textarea>
+        <label class="deck-io-label" for="deck-code-box">Deck Code (<code># FORMAT</code> · <code># VANGUARD</code> · <code>qty;set.CardId</code> + <code># Sideboard</code>)</label>
+        <textarea id="deck-code-box" rows="6" spellcheck="false" placeholder="# My Deck&#10;# FORMAT EXPANDED&#10;3;base.AlphaPredator&#10;# Sideboard&#10;2;base.EdictOfStone"></textarea>
         <div class="deck-io-actions">
           <button type="button" id="deck-copy-btn" class="button button-primary">Copy Deck Code</button>
           <button type="button" id="deck-share-btn" class="button button-quiet">Share ?deck= Link</button>
@@ -285,25 +298,51 @@
           <button type="button" id="deck-import-btn" class="button button-quiet">Import List</button>
           <button type="button" id="deck-clear-btn" class="button button-quiet">Clear</button>
         </div>
-        <p id="deck-feedback" class="deck-feedback" role="status">Paste directly into the Omen Godot client DeckBuilder (3-copy combined limit), share a ?deck= permalink, or export a PNG decklist.</p>
+        <p id="deck-feedback" class="deck-feedback" role="status">Paste directly into the Omen Godot client DeckBuilder (3-copy Constructed / 2-copy Vanguard limit), share a ?deck= permalink, or export a PNG decklist.</p>
       </div>
     </div>
   </aside>
 
 <!-- @partial:footer -->
   <footer class="footer">
-    <a href="index.html" class="footer-brand">Omen</a>
-    <p>Made to be played. Not purchased.</p>
-    <div class="footer-links">
-      <a href="lore.html">World &amp; Lore</a>
-      <a href="factions.html">Factions</a>
-      <a href="learn.html">Learn to play</a>
-      <a href="cards.html">Card archive</a>
-      <a href="quiz.html">Quiz</a>
-      <a href="changelog.html">Changelog</a>
-      <a href="https://github.com/pseudohuman92/omen-card-game" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    <div class="section-wrap footer-grid">
+      <div class="footer-colophon">
+        <a href="index.html" class="footer-brand">Omen</a>
+        <p class="motto-serif">“Made to be played. Not purchased.”</p>
+        <p class="footer-sub">543 cards free from day one across Set 1, Set 2 Allied Borderlands, Set 3 Enemy Borderlands, and 10 Vanguard Leaders.</p>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Archive &amp; World</span>
+        <div class="footer-links">
+          <a href="cards.html">Card Gallery &amp; Deckbuilder</a>
+          <a href="factions.html">Five Factions &amp; Vanguards</a>
+          <a href="lore.html">World &amp; Lore Codex</a>
+          <a href="quiz.html">Faction Affinity Quiz</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Learn &amp; Compete</span>
+        <div class="footer-links">
+          <a href="learn.html">Learn to Play</a>
+          <a href="tutorial.html">7-Lesson First Match</a>
+          <a href="rules.html">Rules &amp; Vanguard Reference</a>
+          <a href="meta.html">Global Meta Analytics</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <span class="footer-col-title">Project</span>
+        <div class="footer-links">
+          <a href="changelog.html">Patch Notes &amp; Changelog</a>
+          <a href="https://pseudohuman.itch.io/omen" target="_blank" rel="noopener noreferrer">Play WebGL on itch.io ↗</a>
+          <a href="https://github.com/pseudohuman92/omen-card-game" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+          <a href="https://github.com/pseudohuman92/omen-card-game/releases" target="_blank" rel="noopener noreferrer">Desktop Releases ↗</a>
+        </div>
+      </div>
     </div>
-    <small>© <span id="year"></span> Omen</small>
+    <div class="section-wrap footer-bottom">
+      <small>© <span id="year"></span> Omen · Occult Industrial Competitive Strategy</small>
+      <small>Server-Authoritative Rules · Cosmetics-Only Store · Free Forever</small>
+    </div>
   </footer>
 
   <div class="modal" id="card-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">

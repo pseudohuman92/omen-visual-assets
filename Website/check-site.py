@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate assembled OMEN website links, data-fallback paths, JS asset constants, WebP art, emotes, SEO/OG tags, CSS fallbacks, landmarks, Pale Court canon, and omen_cards.json parity."""
+"""Validate assembled OMEN website links, data-fallback paths, JS asset constants, WebP art, emotes, SEO/OG tags, CSS fallbacks, landmarks, Pale Court Decrees & Oaths canon, Vanguard support, and 543-card omen_cards.json parity."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
@@ -19,8 +19,11 @@ FORBIDDEN_PATTERNS = [
     (re.compile(r'\bAegis\s+Directorate\b', re.I), 'retired Aegis Directorate faction name'),
     (re.compile(r'\bAegis\b(?!Commander|Marshal|SectorDirector)', re.I), 'retired Aegis faction reference'),
     (re.compile(r'\bLockdown\b(?!\")', re.I), 'retired Lockdown keyword (use Seal)'),
-    (re.compile(r'\bMobilize\b', re.I), 'retired Mobilize keyword (use Rouse)'),
-    (re.compile(r'\bCommand\s+\d+\b|\bCommand\s+N\b', re.I), 'retired Command N keyword (use Conclave N)'),
+    (re.compile(r'\bMobilize\b', re.I), 'retired Mobilize keyword (retired — use Edict/Oath)'),
+    (re.compile(r'\bCommand\s+\d+\b|\bCommand\s+N\b', re.I), 'retired Command N keyword (retired — use Edict/Oath)'),
+    (re.compile(r'\bRouse\s+\d+\b|\bRouse\s+N\b|\bRouse\b', re.I), 'retired Rouse keyword (use Edict/Oath)'),
+    (re.compile(r'\bConclave\s+\d+\b|\bConclave\s+N\b|\bContainment\s+Conclave\b|\bConclave\b', re.I), 'retired Conclave keyword (use Edict/Oath)'),
+    (re.compile(r'\bRetaliate\b', re.I), 'retired Retaliate keyword (use Edict/Oath)'),
     (re.compile(r'\bSuppress(?:es|ed|ing)?\b|suppression\s+counter', re.I), 'retired Suppress keyword (use Seal)'),
     (re.compile(r'Card(%20|\s)Back\.png', re.I), 'broken legacy Card Back.png fallback'),
     (re.compile(r'(Aegis(%20|\s)Commander|Guardian(%20|\s)Drone|Recon(%20|\s)Drone)\.png', re.I), 'deleted pre-rename Aegis PNG path'),
@@ -30,7 +33,7 @@ FORBIDDEN_PATTERNS = [
 HTML_ONLY_FORBIDDEN_PATTERNS = [
     (re.compile(r'\bShields?\b', re.I), 'retired Shield stat/term (use Ward)'),
     (re.compile(r'\bshield-filter\b|\bshield-desc\b|\bdata-shield\b', re.I), 'retired shield DOM/filter identifier (use ward)'),
-    (re.compile(r'\bCommand\s+formations\b|\bCommand\s+bonuses\b|\bCommand\s+readiness\b|\bContainment\s+Command\b', re.I), 'retired Command faction terminology (use Conclave)'),
+    (re.compile(r'\bCommand\s+formations\b|\bCommand\s+bonuses\b|\bCommand\s+readiness\b|\bContainment\s+Command\b', re.I), 'retired Command faction terminology (use Edict/Oath)'),
 ]
 
 CSS_URL_RE = re.compile(r'url\(\s*["\']?([^"\')]+)["\']?\s*\)')
@@ -140,7 +143,7 @@ def main() -> int:
         for drift_err in build_site.check_site(website_src):
             errors.append(f'build_site.py --check: {drift_err}')
 
-    # 1. Dynamic omen_cards.json parity & 272-card WebP art + emote coverage.
+    # 1. Dynamic omen_cards.json parity & 543-card WebP art + emote coverage.
     valid_card_ids: set[str] = set()
     if not site_db.is_file():
         errors.append(f'Missing {site_db.relative_to(root)}')
@@ -186,6 +189,8 @@ def main() -> int:
             errors.append(f'{path.name}: missing non-empty <h1> landmark')
         if 'lore.html' not in page.links:
             errors.append(f'{path.name}: missing lore.html navigation link')
+        if 'meta.html' not in page.links:
+            errors.append(f'{path.name}: missing meta.html navigation link')
         if not page.meta_names.get('description'):
             errors.append(f'{path.name}: missing non-empty <meta name="description">')
         if not page.canonical or not page.canonical.startswith('https://'):
@@ -290,7 +295,6 @@ def main() -> int:
             if not target.exists():
                 errors.append(f'{css_path.name}: missing CSS url({raw_url})')
 
-        # Ensure every color-mix() background declaration has a preceding solid background fallback in the same rule
         for block in css_text.split('}'):
             if 'color-mix(' in block:
                 bg_decls = re.findall(r'\bbackground\s*:\s*([^;]+);', block)
@@ -322,7 +326,7 @@ def main() -> int:
                 if pattern.search(text):
                     errors.append(f'{file_path.name}: forbidden {label}')
 
-    # 6. Domain, Pale Court, Tactical Puzzle Widget, Deck Sharing & Wave 9-13 parity checks.
+    # 6. Domain, Pale Court Decrees & Oaths, Vanguard, Tactical Puzzle Widget, Deck Sharing & Meta checks.
     factions_page = root / 'factions.html'
     if factions_page.is_file():
         ftext = factions_page.read_text(encoding='utf-8')
@@ -333,8 +337,11 @@ def main() -> int:
         if not pc_match:
             errors.append('factions.html: missing id="pale-court" section')
         else:
-            if re.search(r'\b(Vigilance|Cancel)\b', pc_match.group(0), re.I):
-                errors.append('factions.html: Pale Court section mentions Vigilance/Cancel (violates color-pie invariant)')
+            if re.search(r'\bVigilance\b', pc_match.group(0), re.I):
+                errors.append('factions.html: Pale Court section mentions Vigilance (violates color-pie invariant)')
+            for required_kw in ('Edict', 'Oath'):
+                if required_kw not in pc_match.group(0):
+                    errors.append(f'factions.html: Pale Court section missing "{required_kw}"')
             for lineage in ('Twilight Fae', 'Dusk-Vampires', 'Moonlit Gargoyles', 'Lycan Pack-Wardens', 'Bog-Dryads'):
                 if lineage not in pc_match.group(0):
                     errors.append(f'factions.html: Pale Court section missing lineage "{lineage}"')
@@ -346,6 +353,10 @@ def main() -> int:
             errors.append('index.html: hardcoded v0.1.0-prerelease metadata should load from releases.json')
         for required_term in (
             'Pale Court',
+            'Vanguard',
+            'Set 3',
+            'Edict',
+            'Oath',
             'Tactical Puzzles',
             'tactical-puzzle-widget',
             'puzzle.js',
@@ -355,32 +366,34 @@ def main() -> int:
             'Direct Challenge',
             'Soundtrack',
             'Ranked Ladder',
-            'Tournament Runs',
             'Best-of-3',
             'High-Contrast',
             'emote_salute.png',
+            'meta.html',
         ):
             if required_term not in itext:
-                errors.append(f'index.html: missing Wave 9-13 / storefront spotlight "{required_term}"')
+                errors.append(f'index.html: missing required spotlight "{required_term}"')
 
     cards_page = root / 'cards.html'
     if cards_page.is_file():
         ctext = cards_page.read_text(encoding='utf-8')
-        for required_id in ('deck-share-btn', 'deck-export-png-btn'):
+        for required_id in ('deck-format', 'deck-vanguard-slot', 'deck-share-btn', 'deck-export-png-btn'):
             if f'id="{required_id}"' not in ctext:
-                errors.append(f'cards.html: missing required deck sharing/export control #{required_id}')
+                errors.append(f'cards.html: missing required deckbuilder/Vanguard control #{required_id}')
 
     rules_page = root / 'rules.html'
     if rules_page.is_file():
         rtext = rules_page.read_text(encoding='utf-8')
         for required_term in (
+            'Edict',
+            'Oath',
+            'Vanguard',
+            '44',
             'Shrapnel N',
             'Displace N',
             'Lien N',
             'Seal',
             'Ward',
-            'Rouse N',
-            'Conclave N',
             '6-Pack Sealed',
             '120-second',
             '§13.14',
@@ -389,6 +402,12 @@ def main() -> int:
         ):
             if required_term not in rtext:
                 errors.append(f'rules.html: missing canonical rules coverage "{required_term}"')
+
+    meta_page = root / 'meta.html'
+    if meta_page.is_file():
+        mtext = meta_page.read_text(encoding='utf-8')
+        if '<style>' in mtext.lower():
+            errors.append('meta.html: inline <style> should live in Website/styles/meta.css')
 
     lore_page = pages.get((root / 'lore.html').resolve())
     if lore_page:
@@ -404,7 +423,7 @@ def main() -> int:
             'Eclipse Over Meridian',
         ):
             if vignette_title not in lore_page.text:
-                errors.append(f'lore.html: missing Set 2 vignette "{vignette_title}"')
+                errors.append(f'lore.html: missing vignette "{vignette_title}"')
 
     print(
         f'Checked {len(pages)} HTML pages, {len(valid_card_ids)} cards, '
