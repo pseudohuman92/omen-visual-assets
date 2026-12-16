@@ -271,7 +271,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       assert(pngCheck.meta.startsWith('1200x'), `Expected 1200px PNG export metadata, got: ${pngCheck.meta}`);
       assert(pngCheck.dataUrl.startsWith('data:image/png;base64,'), 'Canvas PNG export must emit valid data:image/png URL');
 
-      // Switch to Vanguard (44+1), select Dr. Mara Vey, test 2-copy limit and off-color rejection
+      // Switch to Vanguard (44+1), select Dr. Mara Vey, test 1-copy Singleton limit and off-color rejection
       await page.locator('#deck-clear-btn').click();
       await page.locator('#close-deckbuilder').click();
       await page.locator('#reset-filters').click();
@@ -282,9 +282,9 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       assert.equal(await page.locator('#deck-format').inputValue(), 'VANGUARD');
       assert.match(await page.locator('#deck-vanguard-slot').textContent(), /Dr\. Mara Vey/i);
 
-      await page.locator('#deck-code-box').fill('# Blue Vanguard\n# FORMAT VANGUARD\n# VANGUARD base.DrMaraVeyMethodsConvenor\n2;base.FieldObserver\n1;base.UniversalCompendium');
+      await page.locator('#deck-code-box').fill('# Blue Vanguard\n# FORMAT VANGUARD\n# VANGUARD base.DrMaraVeyMethodsConvenor\n1;base.FieldObserver\n1;base.UniversalCompendium');
       await page.locator('#deck-import-btn').click();
-      assert.match(await page.locator('#deck-tab-main').textContent(), /Main \(3\/44\)/);
+      assert.match(await page.locator('#deck-tab-main').textContent(), /Main \(2\/44\)/);
 
       await page.locator('#deck-share-btn').click();
       const vgdShareUrl = await page.locator('#deck-share-btn').getAttribute('data-share-url');
@@ -294,10 +294,10 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       assert.equal(await page.locator('#deck-format').inputValue(), 'VANGUARD');
       assert.match(await page.locator('#deck-vanguard-slot').textContent(), /Dr\. Mara Vey/i);
 
-      // Verify 2-copy cap in Vanguard
-      await page.locator('#deck-code-box').fill('# FORMAT VANGUARD\n# VANGUARD base.DrMaraVeyMethodsConvenor\n3;base.FieldObserver');
+      // Verify 1-copy Singleton cap in Vanguard
+      await page.locator('#deck-code-box').fill('# FORMAT VANGUARD\n# VANGUARD base.DrMaraVeyMethodsConvenor\n2;base.FieldObserver');
       await page.locator('#deck-import-btn').click();
-      assert.match(await page.locator('#deck-feedback').textContent(), /2-copy limit/i);
+      assert.match(await page.locator('#deck-feedback').textContent(), /1-copy limit/i);
 
       await page.locator('#deck-clear-btn').click();
       assert.equal(new URL(page.url()).searchParams.has('deck'), false, 'Clearing deck should strip ?deck= query param');
