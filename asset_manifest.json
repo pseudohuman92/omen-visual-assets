@@ -4866,52 +4866,52 @@
       "tier": 0
     },
     "client-assets/tutorial/screenshots/01-board-overview.jpg": {
-      "bytes": 158234,
+      "bytes": 587604,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/01-board-overview.jpg",
-      "sha256": "ce500874fbcb4696aa49c5da31420bcb3aab925d864945c2f516778220474468",
+      "sha256": "a9e0a9bdd38528a40089d54f6c037b94d4b106ac4a6d615e44246aee32d32ca9",
       "tier": 3
     },
     "client-assets/tutorial/screenshots/02-opening-hand.jpg": {
-      "bytes": 148262,
+      "bytes": 452835,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/02-opening-hand.jpg",
-      "sha256": "5c2c912ce4aac7a0692896ac1cfc860b413ad7e87e6d58b8dd0dc3e6cea6831d",
+      "sha256": "9df54325de7e70a3dd5b7d0db45cb34fe427350d2216bf9ad51499492b70cd4d",
       "tier": 3
     },
     "client-assets/tutorial/screenshots/03-card-anatomy.jpg": {
-      "bytes": 143343,
+      "bytes": 481483,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/03-card-anatomy.jpg",
-      "sha256": "63c0fb44372944834a50e54396b4108cd76a4cc53fae43c5d927537efeae6867",
+      "sha256": "a5f0a2a23c91aa530509b82852fc7e924c422459981ddfa3cc47f8c766fb2378",
       "tier": 3
     },
     "client-assets/tutorial/screenshots/04-study.jpg": {
-      "bytes": 153991,
+      "bytes": 477853,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/04-study.jpg",
-      "sha256": "2b290046ec1e9576699e7226cc87066945c45358c7e366cc58e3d59d672cd994",
+      "sha256": "5603fd77fd930990f6856c0f39528918482e9c88c28916ff3f7945a8113965c5",
       "tier": 3
     },
     "client-assets/tutorial/screenshots/05-turn-order.jpg": {
-      "bytes": 143348,
+      "bytes": 548071,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/05-turn-order.jpg",
-      "sha256": "d41e99e5f57b6df5ae66a0346862c3a28674eba25e1bd220564d1024a7bc7ed3",
+      "sha256": "90d811bfce66ef2d96d8da6852c63a6a6809132b5163565c2d4f2b79a5ce93ba",
       "tier": 3
     },
     "client-assets/tutorial/screenshots/06-stack-response.jpg": {
-      "bytes": 142684,
+      "bytes": 465843,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/06-stack-response.jpg",
-      "sha256": "c02ac42d92a73309d24f21221b7c179a15d339b17d3dfa20a493874bc8209d43",
+      "sha256": "354102d86a97bb7e803a8ca04053ae237ec5458725eebf98d59002ad03c2c12f",
       "tier": 3
     },
     "client-assets/tutorial/screenshots/07-combat.jpg": {
-      "bytes": 151957,
+      "bytes": 570358,
       "category": "tutorial_screenshot",
       "remotePath": "client-assets/tutorial/screenshots/07-combat.jpg",
-      "sha256": "d8e43157cc2c257fd45b4702b7de3e66660a1d68399474294a338b56a74b8504",
+      "sha256": "75e839bc0b7bfd0a9d570c4a4b841111f8fee11ccf8e0b55deb59da728cc7451",
       "tier": 3
     },
     "client-assets/ui/STYLE_TOKENS.md": {
@@ -8858,7 +8858,7 @@
       "count": 523
     },
     "3": {
-      "bytes": 33471567,
+      "bytes": 36013795,
       "count": 54
     }
   }
