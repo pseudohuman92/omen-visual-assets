@@ -1,14 +1,14 @@
 # OMEN Website
 
-Framework-free static multi-page website for **OMEN**, aligned with the monorepo's canonical 543-card database (`Guides/omen_cards.json`), visual aesthetic guidelines (`Guides/OMEN_Visual_Aesthetic_Guidelines.md`), rules reference (`Guides/OMEN_Rules_Reference.md`), and narrative canon (`Lore/`).
+Framework-free static multi-page website for **OMEN**, aligned with the monorepo's canonical 548-card database (`Guides/omen_cards.json`), visual aesthetic guidelines (`Guides/OMEN_Visual_Aesthetic_Guidelines.md`), rules reference (`Guides/OMEN_Rules_Reference.md`), and narrative canon (`Lore/`).
 
 ## Pages & Assets
 
-- `index.html` — Elevated Dark Low Fantasy landing page with signature 5-faction perspective card fan, metric hero ledger (`543` cards / `3` sets / `10` Vanguards), interactive 5-faction showcase (Pale Court Decrees & Oaths: `Edict` & `Oath`), full **10-Vanguard Leader** & 3-Set showcase, focused design pillars & arena cards, 6 starter emotes, live WebGL browser play on `itch.io` (`releases.json`, `#play`), and World teaser.
-- `cards.html` — Visual-first 5:7 Card Gallery (`543` cards across Set 1 Base, Set 2 Allied Borderlands & Set 3 Enemy Borderlands) with flavor text search & display, subtype/ATK/HP/Ward/Vanguard/10-Borderland filters, mobile collapsible `<details>` disclosure, faction-trimmed card modal with `card.id` Transform history & Lore cross-links, and an interactive **Web Deckbuilder** supporting **Expanded (45+)**, **Standard (Set 1)**, and **Vanguard (44+1 · Singleton · Strict Color Identity)** lists compatible with Godot `DeckSideboardFile.gd`, shareable compact `?deck=` URL permalinks (`v1`/`v2`), and one-click 1200px Canvas PNG decklist export.
-- `factions.html` — Five faction dossiers (including The Pale Court's 5 lineages with `Edict` & `Oath` Decrees and Hollow Covenant's 3 Threshold Patrons), full clickable **10 Vanguard Leaders** showcase, Set 2's 5 Allied vs Set 3's 5 Enemy Dual-Faction Borderlands & 10 Choice Tomes, and Cosmetic Sanctuary / 7 client themes / 6 starter emotes.
+- `index.html` — Elevated Dark Low Fantasy landing page with signature 5-faction perspective card fan, metric hero ledger (`548` cards / `3` sets / `15` Vanguards), interactive 5-faction showcase (Pale Court Decrees & Oaths: `Edict` & `Oath`), full **15-Vanguard Leader** & 3-Set showcase, focused design pillars & arena cards, 6 starter emotes, live WebGL browser play on `itch.io` (`releases.json`, `#play`), and World teaser.
+- `cards.html` — Visual-first 5:7 Card Gallery (`548` cards across Set 1 Base, Set 2 Allied Borderlands & Set 3 Enemy Borderlands) with flavor text search & display, subtype/ATK/HP/Ward/Vanguard/10-Borderland filters, mobile collapsible `<details>` disclosure, faction-trimmed card modal with `card.id` Transform history & Lore cross-links, and an interactive **Web Deckbuilder** supporting **Expanded (45+)**, **Standard (Set 1)**, and **Vanguard (44+1 · Singleton · Strict Color Identity)** lists compatible with Godot `DeckSideboardFile.gd`, shareable compact `?deck=` URL permalinks (`v1`/`v2`), and one-click 1200px Canvas PNG decklist export.
+- `factions.html` — Five faction dossiers (including The Pale Court's 5 lineages with `Edict` & `Oath` Decrees and Hollow Covenant's 3 Threshold Patrons), full clickable **15 Vanguard Leaders** showcase, Set 2's 5 Allied vs Set 3's 5 Enemy Dual-Faction Borderlands & 10 Choice Tomes, and Cosmetic Sanctuary / 7 client themes / 6 starter emotes.
 - `meta.html` — Unified **Global Meta Analytics** hub (styled via `styles/meta.css`) displaying live/baseline faction standings, Play/Draw splits, 5×5 matchup matrix, top meta cards, Constructed/Vanguard/Draft & Sealed selectors, and an interactive hypergeometric draw-odds calculator.
-- `lore.html` — World & Lore hub (The Unsealing, Meridian Discrepancy, Set 2 & 3 Borderlands Escalation, 10 Vanguard Leaders, 7 in-world vignettes synced with the In-Client Lore Codex, interactive faction filter tabs, and all 15 canonical character dossiers cross-linked to the cards referencing them).
+- `lore.html` — World & Lore hub (The Unsealing, Meridian Discrepancy, Set 2 & 3 Borderlands Escalation, 15 Vanguard Leaders, 7 in-world vignettes synced with the In-Client Lore Codex, interactive faction filter tabs, and all 15 canonical character dossiers cross-linked to the cards referencing them).
 - `learn.html`, `tutorial.html`, `rules.html`, `learn-games.html`, `learn-*.html` — 7-lesson interactive tutorial (Study & Ward widgets), complete rules reference (`OMEN Vanguard 44+1`, `Edict`, `Oath`, `Ward`, unified non-numeric `Seal`, `Shrapnel N`, `Displace N`, `Lien N`, `6-Pack Sealed`, Bo3 sideboarding, §13.14 Ward rulings, Impulse play, Alternate Victory, Set 2–3 keywords), and 11 formatted crossover guides generated from `data/learn_guides.json` + `templates/learn_guide.html`.
 - `quiz.html` — Seven-question client-side faction affinity quiz.
 - `changelog.html` & `releases.json` — Structured WebGL release manifest and v4 / Set 1–3 patch history.
@@ -29,7 +29,7 @@ python3 Website/build_site.py --check
 From the monorepo root (matching `.github/workflows/pages.yml` slim artifact assembly):
 
 ```sh
-# 1. Verify templates/partials are in sync, then assemble _site/ with canonical 543-card database, client assets, and Card Art/
+# 1. Verify templates/partials are in sync, then assemble _site/ with canonical 548-card database, client assets, and Card Art/
 python3 VisualAssets/Website/build_site.py --check
 rm -rf /tmp/omen-site && mkdir -p /tmp/omen-site/assets/client/ui/omen_components/logo \
   /tmp/omen-site/assets/client/card-backs \
@@ -54,13 +54,13 @@ cp Client/assets/card-components/Icons/Keywords/ward.png /tmp/omen-site/assets/c
 find /tmp/omen-site -type f \( -name '*.import' -o -name '*.zip' \) -delete
 rm -f /tmp/omen-site/sync-art.py
 
-# 2. Sync all 543 card artworks directly from VisualAssets/Card Art/
+# 2. Sync all 548 card artworks directly from VisualAssets/Card Art/
 python3 VisualAssets/Website/sync-art.py --dest /tmp/omen-site --source "VisualAssets/Card Art" --database Guides/omen_cards.json
 
 # 3. Generate WebP thumbnails & detail images and prune unreferenced raw PNGs
 python3 VisualAssets/Website/optimise-art.py /tmp/omen-site --prune-raw
 
-# 4. Syntax check JS + validate template sync, links, WebP assets, SEO/OG/favicon tags, landmarks, retired terms, and 543-card parity
+# 4. Syntax check JS + validate template sync, links, WebP assets, SEO/OG/favicon tags, landmarks, retired terms, and 548-card parity
 for file in VisualAssets/Website/*.js VisualAssets/Website/*.cjs VisualAssets/Website/scripts/*.js; do node --check "$file"; done
 python3 VisualAssets/Website/check-site.py /tmp/omen-site
 

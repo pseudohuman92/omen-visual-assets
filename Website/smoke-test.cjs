@@ -86,7 +86,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
         }
       }
 
-      // 1. Home: 5-faction hero visibility (desktop & mobile), Pale Court tab, 10 Vanguard gallery,
+      // 1. Home: 5-faction hero visibility (desktop & mobile), Pale Court tab, 15 Vanguard gallery,
       //    hero modal, #play itch.io WebGL manifest, 6 synced emotes, and zero puzzle/download regressions
       await page.goto(`${BASE_URL}/index.html`, { waitUntil: 'networkidle' });
       const visibleHeroCards = await page.evaluate(() =>
@@ -96,7 +96,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
         }).length
       );
       assert.equal(visibleHeroCards, 5, `All 5 faction hero cards must remain visible at ${viewport.name}`);
-      assert.equal(await page.locator('.vanguard-grid .vanguard-card').count(), 10, 'Homepage must showcase all 10 Vanguard Leaders');
+      assert.equal(await page.locator('.vanguard-grid .vanguard-card').count(), 15, 'Homepage must showcase all 15 Vanguard Leaders');
       assert.equal(await page.locator('#tactical-puzzle-widget').count(), 0, 'Tactical puzzle preview widget must be removed');
       assert.equal(await page.locator('script[src="puzzle.js"]').count(), 0, 'puzzle.js must not be wired on index.html');
       assert.equal(await page.locator('#download, #download-options').count(), 0, 'Desktop download section must be removed');

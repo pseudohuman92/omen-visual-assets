@@ -152,7 +152,7 @@
 
       <section class="meta-panel" aria-labelledby="hypergeo-heading">
         <h2 id="hypergeo-heading">Hypergeometric Draw-Odds Calculator</h2>
-        <p class="meta-panel-sub">Exact Omen opening hand (5 cards; first turn on Play skips the opening draw) and Turn-N cumulative probability <code>P(X ≥ k)</code>.</p>
+        <p class="meta-panel-sub">Exact Omen opening hand (6 cards; first turn on Play skips the opening draw) and Turn-N cumulative probability <code>P(X ≥ k)</code>.</p>
         <div class="hg-presets" aria-label="Format deck presets">
           <button type="button" class="hg-preset-btn" data-hg-deck="45" data-hg-copies="3" aria-pressed="true">Constructed (45 · 3×)</button>
           <button type="button" class="hg-preset-btn" data-hg-deck="44" data-hg-copies="1" aria-pressed="false">Vanguard (44 · Singleton)</button>
@@ -185,7 +185,7 @@
         </div>
         <div class="hg-result-strip" aria-live="polite">
           <div>
-            <span>Opening Hand (5)</span>
+            <span>Opening Hand (6)</span>
             <strong id="hg-open-out">—</strong>
           </div>
           <div>
@@ -376,8 +376,8 @@
       var kMin = Math.max(1, Math.min(K, parseInt(document.getElementById("hg-hits").value, 10) || 1));
       var turn = Math.max(1, parseInt(document.getElementById("hg-turn").value, 10) || 3);
       var onPlay = document.getElementById("hg-order").value !== "draw";
-      var seen = 5 + (onPlay ? Math.max(0, turn - 1) : turn);
-      var openP = hypergeoAtLeast(N, K, 5, kMin);
+      var seen = 6 + (onPlay ? Math.max(0, turn - 1) : turn);
+      var openP = hypergeoAtLeast(N, K, 6, kMin);
       var turnP = hypergeoAtLeast(N, K, seen, kMin);
       var expX = (Math.min(seen, N) * K) / N;
       document.getElementById("hg-open-out").textContent = fmtPct(openP);
@@ -456,7 +456,7 @@
       <div class="footer-colophon">
         <a href="index.html" class="footer-brand">Omen</a>
         <p class="motto-serif">“Made to be played. Not purchased.”</p>
-        <p class="footer-sub">543 cards free from day one across Set 1, Set 2 Allied Borderlands, Set 3 Enemy Borderlands, and 10 Vanguard Leaders.</p>
+        <p class="footer-sub">548 cards free from day one across Set 1, Set 2 Allied Borderlands, Set 3 Enemy Borderlands, and 15 Vanguard Leaders.</p>
       </div>
       <div class="footer-col">
         <span class="footer-col-title">Archive &amp; World</span>

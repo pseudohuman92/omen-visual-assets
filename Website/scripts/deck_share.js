@@ -805,7 +805,7 @@ function renderDeckbuilder() {
       } else {
         vgdSlot.innerHTML = `<div class="deck-vanguard-header"><span>VANGUARD LEADER (REQUIRED)</span><span>0 / 1 SELECTED</span></div>
           <div class="deck-vanguard-empty">
-            <span>Choose 1 of the 10 Vanguard Leaders from the gallery.</span>
+            <span>Choose 1 of the 15 Vanguard Leaders (or any non-generated Unit) from the gallery.</span>
             <button type="button" class="deck-vanguard-btn" id="deck-pick-vanguard-btn">Filter Vanguards</button>
           </div>`;
         vgdSlot.querySelector('#deck-pick-vanguard-btn')?.addEventListener('click', () => {

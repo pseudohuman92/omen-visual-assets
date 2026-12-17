@@ -1,4 +1,4 @@
-/* OMEN — Interactive Faction Showcase, 543-Card Gallery, Web Deckbuilder (Constructed & Vanguard 44+1), Modal, Web Play & Lore Cross-Links */
+/* OMEN — Interactive Faction Showcase, 548-Card Gallery, Web Deckbuilder (Constructed & Vanguard 44+1), Modal, Web Play & Lore Cross-Links */
 
 const CARD_DATA_URL = 'assets/omen_cards.json';
 const RELEASES_URL = 'releases.json';

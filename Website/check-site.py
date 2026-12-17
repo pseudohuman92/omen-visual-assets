@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate assembled OMEN website links, data-fallback paths, JS asset constants, WebP art, emotes, SEO/OG tags, CSS fallbacks, landmarks, Pale Court Decrees & Oaths canon, Vanguard support, and 543-card omen_cards.json parity."""
+"""Validate assembled OMEN website links, data-fallback paths, JS asset constants, WebP art, emotes, SEO/OG tags, CSS fallbacks, landmarks, Pale Court Decrees & Oaths canon, Vanguard support, and 548-card omen_cards.json parity."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
@@ -146,7 +146,7 @@ def main() -> int:
         for drift_err in build_site.check_site(website_src):
             errors.append(f'build_site.py --check: {drift_err}')
 
-    # 1. Dynamic omen_cards.json parity & 543-card WebP art + emote coverage.
+    # 1. Dynamic omen_cards.json parity & 548-card WebP art + emote coverage.
     valid_card_ids: set[str] = set()
     if not site_db.is_file():
         errors.append(f'Missing {site_db.relative_to(root)}')
