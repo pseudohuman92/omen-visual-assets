@@ -155,10 +155,10 @@
       "tier": 2
     },
     "base/Belfry Rookery.png": {
-      "bytes": 1328607,
+      "bytes": 1417480,
       "category": "card_art",
       "remotePath": "Card Art/base/Belfry Rookery.png",
-      "sha256": "f9d926a236d269d0425ebe792b243780b4edb43591f44e28c7723654046f5b13",
+      "sha256": "94372a3dd2353ca7a43c6241bcd4432f73014775438a65a1c730c694665351b9",
       "tier": 2
     },
     "base/Belfry Stone-Singer.png": {
@@ -218,10 +218,10 @@
       "tier": 2
     },
     "base/Breacher's Rip-Saw.png": {
-      "bytes": 1415419,
+      "bytes": 1257466,
       "category": "card_art",
       "remotePath": "Card Art/base/Breacher's Rip-Saw.png",
-      "sha256": "80659eef0be28573efdeb4b22d7e69ec1dbfe80afd231a921393bea862e6c864",
+      "sha256": "00cc40a9070db1fabb0af68874abe5f1af20d771e2ea5085e4da54fdb7e915e6",
       "tier": 2
     },
     "base/Briar-Stag Warden.png": {
@@ -266,6 +266,13 @@
       "sha256": "88356f4bf7040e626f2c30aaba0156687edeae490c8cfa7e7ad7b22a2fa58f8c",
       "tier": 2
     },
+    "base/Cantor Lucian Gray, Ossuary Keeper.png": {
+      "bytes": 1274625,
+      "category": "card_art",
+      "remotePath": "Card Art/base/Cantor Lucian Gray, Ossuary Keeper.png",
+      "sha256": "25fe842f89c3df614955910c12d89cf35e7b39ad00f1c66621f1e352d42cd110",
+      "tier": 2
+    },
     "base/Carrion Feeder.png": {
       "bytes": 880506,
       "category": "card_art",
@@ -274,17 +281,17 @@
       "tier": 2
     },
     "base/Censer Wisp.png": {
-      "bytes": 1318858,
+      "bytes": 1330998,
       "category": "card_art",
       "remotePath": "Card Art/base/Censer Wisp.png",
-      "sha256": "ce07fc4f017c01f9c48860adf11ec8514eb9f084bab8689836bc80beda459fde",
+      "sha256": "82ac270183df3f172005255eb5cb488d44a5661bf274ce93299a40cf8bf96dbf",
       "tier": 2
     },
     "base/Chain Reaction.png": {
-      "bytes": 1450875,
+      "bytes": 1326480,
       "category": "card_art",
       "remotePath": "Card Art/base/Chain Reaction.png",
-      "sha256": "9685d3fe76a4f8d43f1fffa9a13ddef99975bb684bc010eb99d6472e0c8ad216",
+      "sha256": "4af80ccb0ce7ef36af1e668b9fa6e0a04bb9655775bbd42bd862a5480b43f8b5",
       "tier": 2
     },
     "base/Charnel Reliquary Cantor.png": {
@@ -421,10 +428,10 @@
       "tier": 2
     },
     "base/Concordat of Dusk.png": {
-      "bytes": 1321911,
+      "bytes": 1406959,
       "category": "card_art",
       "remotePath": "Card Art/base/Concordat of Dusk.png",
-      "sha256": "b7373ec49bae331696a19494582f6489677995b6a4358f0a47d1a4a8f0fc5074",
+      "sha256": "927040f7ed1d91fc4788df1828198d9a785ce02f1b01797301492a5e2633551b",
       "tier": 2
     },
     "base/Creditor of Souls.png": {
@@ -603,10 +610,10 @@
       "tier": 2
     },
     "base/Fen-Root Symbiosis.png": {
-      "bytes": 1427504,
+      "bytes": 1428386,
       "category": "card_art",
       "remotePath": "Card Art/base/Fen-Root Symbiosis.png",
-      "sha256": "5d2ac5aa3b89bdc7916338c5da6d5081d7d9ffe1188ced3b2d65cbd1327c313f",
+      "sha256": "5a95bdeb28c2e8258bedde96312f76ffbeb8529785f75cf1ab6bee9a61d4c769",
       "tier": 2
     },
     "base/Field Observer.png": {
@@ -680,10 +687,10 @@
       "tier": 2
     },
     "base/Genetic Reconstruction.png": {
-      "bytes": 1163993,
+      "bytes": 1454792,
       "category": "card_art",
       "remotePath": "Card Art/base/Genetic Reconstruction.png",
-      "sha256": "c67e6ed06eee1f59f45ad6200f454f49d8659138f713455c45b921d347ed17c5",
+      "sha256": "bbe7f82e1f198649919c087d8627eb768f2893b0db320ec332da8684d165c115",
       "tier": 2
     },
     "base/Gilding of the Court.png": {
@@ -805,6 +812,13 @@
       "sha256": "9087dc1673825724a6315a802bb672cfd2c8f500c99071a300dec0d80e85e869",
       "tier": 2
     },
+    "base/Kaelen Vorn, Symbiotic Liaison.png": {
+      "bytes": 1337856,
+      "category": "card_art",
+      "remotePath": "Card Art/base/Kaelen Vorn, Symbiotic Liaison.png",
+      "sha256": "34fde2154109ddc1054ee2ae9db2e9b81532d9b291adcb25b2a15d7b10628bc6",
+      "tier": 2
+    },
     "base/Keeper of the Dead.png": {
       "bytes": 1164364,
       "category": "card_art",
@@ -904,10 +918,10 @@
       "tier": 2
     },
     "base/Mycelial Dissolver.png": {
-      "bytes": 1434189,
+      "bytes": 1455366,
       "category": "card_art",
       "remotePath": "Card Art/base/Mycelial Dissolver.png",
-      "sha256": "fe875041962998d0d5cd4ed71ee67d7640d7951f01882be4e00257fe6ad42829",
+      "sha256": "4f15ccc458b37cb585cccc68596a3cb06f910326d12d55e13e9fddeaff1c0ce9",
       "tier": 2
     },
     "base/Natural Selection.png": {
@@ -981,10 +995,10 @@
       "tier": 2
     },
     "base/Oath of the Hunt.png": {
-      "bytes": 1398888,
+      "bytes": 1410115,
       "category": "card_art",
       "remotePath": "Card Art/base/Oath of the Hunt.png",
-      "sha256": "0bf804fd93ecccaff04256d2ee7c6836c048939a5afad145dfb93a6b5f2baf06",
+      "sha256": "64f0ac3877873aa777635dc0246d6760315c30e72de149b145ab48277a940939",
       "tier": 2
     },
     "base/Oath-Bound Golem.png": {
@@ -1065,10 +1079,10 @@
       "tier": 2
     },
     "base/Pact Keeper.png": {
-      "bytes": 1152551,
+      "bytes": 1298541,
       "category": "card_art",
       "remotePath": "Card Art/base/Pact Keeper.png",
-      "sha256": "0d232cf212bf142dac02b839c493c262107bd69a2ede0ca9a79bdc4be78713db",
+      "sha256": "099fcf7a11ef923d12731dbb873d2e389912ba327a4badc6210cc167bce0c3cb",
       "tier": 2
     },
     "base/Parallax Entity.png": {
@@ -1107,10 +1121,10 @@
       "tier": 2
     },
     "base/Phase Disruptor.png": {
-      "bytes": 1206490,
+      "bytes": 1394110,
       "category": "starter_card_art",
       "remotePath": "Card Art/base/Phase Disruptor.png",
-      "sha256": "6cdd2f332d8d5fb97c4ffa2f60d87eaa3dec5e1f0bdd3ffd694d4789c97d66d2",
+      "sha256": "e0f1a9f27441b338665d4bf0e2164018f5cd1e5b51e9d2954a1d399ad7a77fe2",
       "tier": 1
     },
     "base/Phase-Lock Tether.png": {
@@ -1163,10 +1177,10 @@
       "tier": 2
     },
     "base/Principles of Prediction.png": {
-      "bytes": 1371059,
+      "bytes": 1260619,
       "category": "starter_card_art",
       "remotePath": "Card Art/base/Principles of Prediction.png",
-      "sha256": "5fdd8f2321c677765c067c0d34e458d7287b875a01edf554e7bbe31f8fe929ff",
+      "sha256": "87f2dfad800765d71440770812238350f615ed6d0289fb5a4d38859ffa5d7141",
       "tier": 1
     },
     "base/Prism-Core Sentinel.png": {
@@ -1233,10 +1247,10 @@
       "tier": 2
     },
     "base/Reanimation Chamber.png": {
-      "bytes": 933524,
+      "bytes": 1373302,
       "category": "card_art",
       "remotePath": "Card Art/base/Reanimation Chamber.png",
-      "sha256": "fcd2c411da56c9f84d330a618b23784a7b5a6f9effb722a0db81d9c61661b945",
+      "sha256": "5cb8f6ba90baf9f71266e8309bf5b7b641116f42cc3c320400aa94fcd6e12687",
       "tier": 2
     },
     "base/Reckless Mercenary.png": {
@@ -1302,6 +1316,13 @@
       "sha256": "09163883bbcbaa7d0c9e2fee9eeb7590f8c9810f1f45f13833fe900e33126674",
       "tier": 2
     },
+    "base/Riko Kade, Arc-Relay Striker.png": {
+      "bytes": 1366579,
+      "category": "card_art",
+      "remotePath": "Card Art/base/Riko Kade, Arc-Relay Striker.png",
+      "sha256": "6f0edebea8627eeb9381c35418de5f809fb3b04423ac0017e21c56c7e93b3b1b",
+      "tier": 2
+    },
     "base/Rite of Revelation.png": {
       "bytes": 1242337,
       "category": "card_art",
@@ -1310,10 +1331,10 @@
       "tier": 2
     },
     "base/Rites of the Oathstone.png": {
-      "bytes": 1389089,
+      "bytes": 1344979,
       "category": "card_art",
       "remotePath": "Card Art/base/Rites of the Oathstone.png",
-      "sha256": "1646012b89efc5bfb9902bbff7a51e0af360b15222b96729b9e9fc1906b54f99",
+      "sha256": "6c0c667b8f9b07b5fb8521174cda514a4bf41baf569a1414fc4b338d66b50e6f",
       "tier": 2
     },
     "base/Sable Korr, Ascendant Catalyst.png": {
@@ -1450,10 +1471,10 @@
       "tier": 2
     },
     "base/Slumbering Belfry Colossus.png": {
-      "bytes": 1425957,
+      "bytes": 1390624,
       "category": "card_art",
       "remotePath": "Card Art/base/Slumbering Belfry Colossus.png",
-      "sha256": "6d64ea4c934a94ae7fbada1bf21ef58fb4b19e1e899eae21f601fbf477336c2d",
+      "sha256": "481b3c74f14adc6c415872389221a598228d67bb2d165dfc109501e5ffee18ac",
       "tier": 2
     },
     "base/Soot-Banner Quartermaster.png": {
@@ -1527,10 +1548,10 @@
       "tier": 2
     },
     "base/Standing-Ring Weaver.png": {
-      "bytes": 1486211,
+      "bytes": 1427310,
       "category": "card_art",
       "remotePath": "Card Art/base/Standing-Ring Weaver.png",
-      "sha256": "c1e5e1cd9b7acdb75552e1f39417f25caafa1986076149689af11d24b522fcdd",
+      "sha256": "f5d1fc63754f56013772599715b33f681820baefb87ef230024c6119b1329e55",
       "tier": 2
     },
     "base/Strain Graftkeeper.png": {
@@ -1617,6 +1638,13 @@
       "sha256": "53d695013a478a4be22ea72e1f2bb29c9e371238a288301536b6b0633d506aa8",
       "tier": 2
     },
+    "base/Tessa Rook, Barricade Breaker.png": {
+      "bytes": 1420068,
+      "category": "card_art",
+      "remotePath": "Card Art/base/Tessa Rook, Barricade Breaker.png",
+      "sha256": "84b7261230988e86e03673ef53dc3b686a61c95074ab761a191c9cabf11d09cc",
+      "tier": 2
+    },
     "base/The Black-Wax Scales.png": {
       "bytes": 1190770,
       "category": "card_art",
@@ -1639,10 +1667,10 @@
       "tier": 2
     },
     "base/The Clockwork Palimpsest.png": {
-      "bytes": 1439634,
+      "bytes": 1326998,
       "category": "card_art",
       "remotePath": "Card Art/base/The Clockwork Palimpsest.png",
-      "sha256": "dfa85fcac2d6ef5987ad54167719740cd4d37a9161b8b7809acf63a1dcc455fa",
+      "sha256": "69c7484b1ed82ccdfe89f6eae77a1ffae435fa419e7406c7254764cc67e56432",
       "tier": 2
     },
     "base/The Endless Funeral.png": {
@@ -1834,6 +1862,13 @@
       "sha256": "943673ba18f343060521b62e68c35322f8fd924675cb6cd31f763b57486cb818",
       "tier": 2
     },
+    "base/Vela Dross, Mnemonic Broker.png": {
+      "bytes": 1143231,
+      "category": "card_art",
+      "remotePath": "Card Art/base/Vela Dross, Mnemonic Broker.png",
+      "sha256": "5ae80cf9bc6175acfb097dea152a70ba05b0e567744b6837b594c9e113c7f7a0",
+      "tier": 2
+    },
     "base/Vespera, Eclipse Warden.png": {
       "bytes": 1341125,
       "category": "card_art",
@@ -1905,10 +1940,10 @@
       "tier": 2
     },
     "base/Xenoengineering.png": {
-      "bytes": 1033484,
+      "bytes": 1370268,
       "category": "card_art",
       "remotePath": "Card Art/base/Xenoengineering.png",
-      "sha256": "00e39bee7282d496735a2263c0d3dde7588f40da0e733fefb83435fedee4da15",
+      "sha256": "d33d2ad58261c0de56fc704f89849c2414b54a70989b5106efb4397798464849",
       "tier": 2
     },
     "base/Zombie Amalgam.png": {
@@ -2709,6 +2744,20 @@
       "sha256": "353fe4276c5a3f93627432b73467eb1f42341f291b6b105aa8b993c19a5e56ef",
       "tier": 0
     },
+    "client-assets/card-components/Backgrounds/card_text_obsidian_vellum.png": {
+      "bytes": 369879,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Backgrounds/card_text_obsidian_vellum.png",
+      "sha256": "5aa34c614a0f5f65423397d0c35d792ec8c44dc7c001a0be1d1cbf2479b9b3b3",
+      "tier": 0
+    },
+    "client-assets/card-components/Backgrounds/card_typeline_ribbon.png": {
+      "bytes": 84359,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Backgrounds/card_typeline_ribbon.png",
+      "sha256": "4365bcb12ff2f85f3db8356cfe936d837de6f70030a395203367690fd2748e1a",
+      "tier": 0
+    },
     "client-assets/card-components/Borders/Aegis.png": {
       "bytes": 168138,
       "category": "bundled_card_components",
@@ -2976,10 +3025,10 @@
       "tier": 0
     },
     "client-assets/card-components/Icons/Combat/Shield.png": {
-      "bytes": 51166,
+      "bytes": 84805,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Combat/Shield.png",
-      "sha256": "027088317b24fc17c9665606b41a3b86b2e24d87cca86f2890ca0a1ea5f602c4",
+      "sha256": "1393cae30eeed877cb9c4c02a6a90648aafb1cf586de65103e3f5171ecbabe9e",
       "tier": 0
     },
     "client-assets/card-components/Icons/EssenceCost/0.png": {
@@ -3081,10 +3130,10 @@
       "tier": 0
     },
     "client-assets/card-components/Icons/Factions/Colorless.png": {
-      "bytes": 2430293,
+      "bytes": 345003,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Factions/Colorless.png",
-      "sha256": "a611719d417f9833091e54e710e5eba4ec7ffc31cf4d4e569a4eb6472c0b17da",
+      "sha256": "319fcdb1be1ec82f5547459503c80f41ffbc82438ae87ccfe5ff7589d949c23a",
       "tier": 0
     },
     "client-assets/card-components/Icons/Factions/Green.png": {
@@ -3095,17 +3144,17 @@
       "tier": 0
     },
     "client-assets/card-components/Icons/Factions/Purple.png": {
-      "bytes": 357545,
+      "bytes": 355568,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Factions/Purple.png",
-      "sha256": "355897c5451cb77302c551cd6bfdac144846ce35ea25df4bfe37c686c1a064b8",
+      "sha256": "6d31804148f858fba9270ef67ba4582efe95765e78febb024c2acceaa70085fa",
       "tier": 0
     },
     "client-assets/card-components/Icons/Factions/Red.png": {
-      "bytes": 414957,
+      "bytes": 347806,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Factions/Red.png",
-      "sha256": "6f205f475527ff509d75f43245140210ec14ce7669e5ada3c50dd13e6ac1998d",
+      "sha256": "7ec240b009034f7ee0ec870f0968b8c5abc3106d350b912b1d59ba703d3d4eee",
       "tier": 0
     },
     "client-assets/card-components/Icons/Factions/Yellow.png": {
@@ -3122,11 +3171,46 @@
       "sha256": "773855b47b037a4a0aacdb41a9a3e7166302744d63ea7b1dcea66a8fb345f1ef",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/arc.png": {
+      "bytes": 35507,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/arc.png",
+      "sha256": "6acc72c9d6004b5ac5aa2c5b8ce154c1a2134b855e96e418011c019b842bc45b",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/assimilate.png": {
+      "bytes": 38031,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/assimilate.png",
+      "sha256": "cfb265af9a1e57a06e9b459bcba9ae2de7232ed5ca13c550b376c355f01ca0d5",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/augur.png": {
+      "bytes": 40585,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/augur.png",
+      "sha256": "a6e430f47dcb980e3d24e600147a9bdd2c3e2ef84da2315490760e92c07ead1c",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/blitz.png": {
       "bytes": 21296,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/blitz.png",
       "sha256": "466b302776caf020a6372790f9d60cdc0e8889ab99c96972e00bc96a7c8f54fd",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/bloodrush.png": {
+      "bytes": 36228,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/bloodrush.png",
+      "sha256": "253192d4999ce5c1d95b7a00125eb8205f8234538e1e9604033cc2dd4a6f2bbf",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/bulwark.png": {
+      "bytes": 39277,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/bulwark.png",
+      "sha256": "ba1677bbbc1e284b063337ec9b26e1d96285d3661ebb29b52883120c056f3b79",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/cannot_play.png": {
@@ -3141,6 +3225,13 @@
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/conclave.png",
       "sha256": "197d9526c13aba75e0dd4e3a02771cad0e209912161c358d5237f3d8885a1c01",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/daunt.png": {
+      "bytes": 34525,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/daunt.png",
+      "sha256": "4c9934bd527093b38019a38d667d2277c29a7b00841349d232a52dbc7d6502ad",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/deadly.png": {
@@ -3172,10 +3263,24 @@
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/deploying.png": {
-      "bytes": 29176,
+      "bytes": 29467,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/deploying.png",
-      "sha256": "2074c2693107176b830e66f0893a4135555c5a76af1501a935c5770f523bdbfc",
+      "sha256": "d6f67775d4ab8e2da10f8e5322bd1c6f9b5d767b032738c6fb902b67e49ba609",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/displace.png": {
+      "bytes": 35749,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/displace.png",
+      "sha256": "5208811949334cd2c724651508d7b3fbd378fa08dad289a86e4fb1db30749b5d",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/double_strike.png": {
+      "bytes": 35533,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/double_strike.png",
+      "sha256": "8291547d7bf43fed66d0fe5722571e75f848ad813edf2500ee9377c334b1627a",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/drain.png": {
@@ -3185,11 +3290,32 @@
       "sha256": "971a9fbc89f41bf52ca25b65446d5b27013569e9e83b68e28f44973485ba9cd1",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/edict.png": {
+      "bytes": 25611,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/edict.png",
+      "sha256": "2de72cf179bccd56f4c4dfa6e7955341ea1d4e15d36b4c050684bdaf58db2e69",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/equip.png": {
+      "bytes": 35760,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/equip.png",
+      "sha256": "fc5ce9db19a65fc70e8739147a1b943f91021ec0f65db96d7c8287671f44bcbb",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/evasive.png": {
       "bytes": 20356,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/evasive.png",
       "sha256": "42044d3910d8d934f2f49a795bb56e15ec36998908ee8ce0117f4e4c5dc49721",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/fast.png": {
+      "bytes": 32672,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/fast.png",
+      "sha256": "0c38e5df89c4dc3e9e1a82b7f521b17f3946084611a32f1d1e839a538c124919",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/first_strike.png": {
@@ -3206,11 +3332,67 @@
       "sha256": "91125c2db00c0ce1b0e2aab1ac13eb5cefef04c40426b2314f6f6951e97d1d2f",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/formation.png": {
+      "bytes": 34691,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/formation.png",
+      "sha256": "f4d7e7f82d2806c928c1ce21d8b291a802b5c9320a608d59066c7a29e67edde2",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/germinate.png": {
+      "bytes": 30925,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/germinate.png",
+      "sha256": "e0669e14b80c1f64663b589cac1202458ea766947558772152eea7e06d7cdd45",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/harvest.png": {
       "bytes": 29091,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/harvest.png",
       "sha256": "65fe8f58addfd0186e93b36beae5fcd1859a1cd4365aaeb3ba95b9a0f9a83975",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/haunt.png": {
+      "bytes": 34793,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/haunt.png",
+      "sha256": "b6daa8203d1928b90889dcd5bc3af1bd3a152fce901a8a9af7d1896d4380a284",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/hibernate.png": {
+      "bytes": 31585,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/hibernate.png",
+      "sha256": "c5200a8a6bfdbc7a289f104ca65bf760414f85dba6b55e7abbacfd3c2ef56d23",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/impulse.png": {
+      "bytes": 31741,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/impulse.png",
+      "sha256": "c39a7595bd5827248dce17b4b28b413a377e5d22b001f2f5edaef3443b7d5f9c",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/index.png": {
+      "bytes": 34410,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/index.png",
+      "sha256": "d4e52b460286c0bbe0e3476e8e103167b172cf195e41ea6a5789f461d7135a09",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/indict.png": {
+      "bytes": 35581,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/indict.png",
+      "sha256": "40d25dc05967c96d03ec043288ef30d7cb5905c8f6d1e20934b1a6cdd8b33cf6",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/inquest.png": {
+      "bytes": 34904,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/inquest.png",
+      "sha256": "9648a7a8f7c4e1265c8fff18ddb51fdf4cba90a677d486f578ed97dff3ad21ab",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/insight.png": {
@@ -3227,11 +3409,46 @@
       "sha256": "c534d4bd580ac8ab4048bf85e5c80e17b64b32911a806a5a2d479dbbd7920158",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/kitbash.png": {
+      "bytes": 34569,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/kitbash.png",
+      "sha256": "07a2c7f4a0c18ef21d3a3debf1d22ec740dcb8fa342a6e4e28cc02edb988af56",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/lien.png": {
+      "bytes": 32680,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/lien.png",
+      "sha256": "db217611e6f184099ec45c1b6f009da2d1c855f1c52623faf59a25e94b0daaac",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/lifelink.png": {
       "bytes": 29694,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/lifelink.png",
       "sha256": "417ca6046bd0f731e9739ad21205447ab5f7f105d6ca4dfc6794d431813418c7",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/martyrdom.png": {
+      "bytes": 37728,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/martyrdom.png",
+      "sha256": "327d5c92a24d01af59d48195bad9cc310f859e2584b5e6352710fc25720a7b3a",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/oath.png": {
+      "bytes": 31636,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/oath.png",
+      "sha256": "056f2096486c4d38a2135f0145f3009b9262cc8b6b707673e7c59bf29be782c3",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/overheat.png": {
+      "bytes": 35427,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/overheat.png",
+      "sha256": "d59e21c88eec3ab837c59f3a62b14aeb71433cfd7830a5882681ea8ec9805240",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/reach.png": {
@@ -3248,6 +3465,13 @@
       "sha256": "366862330af20a624b8a8fa8e03c7d808e91cf713303272bb8a99277da18f533",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/resonate.png": {
+      "bytes": 35353,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/resonate.png",
+      "sha256": "26c6a7bd955bd016d406ed65be6fa1f028eae07e55f4a74cf1d47aa4de14dd8d",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/retaliate.png": {
       "bytes": 29046,
       "category": "bundled_card_components",
@@ -3255,11 +3479,25 @@
       "sha256": "76159bc1500fe75e0f70585831c0bdff343823d1377a1c64aaf421e3bcdd3771",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/revenant.png": {
+      "bytes": 35967,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/revenant.png",
+      "sha256": "7e258003d3193f9366529e9829f03a798acd55b8ae87c9a96d3e4519d20a9cf6",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/rouse.png": {
       "bytes": 17856,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/rouse.png",
       "sha256": "3e90317999e447c09dd1a937912b6f0e7814245810369d514964468af10e296a",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/sanctify.png": {
+      "bytes": 37795,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/sanctify.png",
+      "sha256": "eb3ba0c02ce4f540b50069733a8f7fbf49abcde7731e0a7d1281e9def4ce1333",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/seal.png": {
@@ -3276,6 +3514,13 @@
       "sha256": "cf75e7703dc0e7c444792535357df6881707d512ae655294cdee194f561cd140",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/skulk.png": {
+      "bytes": 34105,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/skulk.png",
+      "sha256": "5109787afa97058037d94ab0ac355f22fe9ff98dbeb33c64d99fb463b2f2046c",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/studied.png": {
       "bytes": 28063,
       "category": "bundled_card_components",
@@ -3283,11 +3528,32 @@
       "sha256": "f0f00a92722d74a628d913b07d9ff7f615ae79177204120a4a8d3de238cc6c05",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Keywords/sunder.png": {
+      "bytes": 36626,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/sunder.png",
+      "sha256": "66361bfd618f97c641363db3eed83212a338e75a65ef856703f72a89431ad089",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/synthesis.png": {
+      "bytes": 36100,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/synthesis.png",
+      "sha256": "133d4543c1794f4b80bf49608cdeef8faada518927ad18e33b65e7e0d05cb263",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Keywords/trample.png": {
       "bytes": 23069,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/trample.png",
       "sha256": "0cda5346a32e3c6bf01b8cbbbbe37befa2ff93656045caad2cd699bb2c48c0cb",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/transcribe.png": {
+      "bytes": 32501,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/transcribe.png",
+      "sha256": "e54d17886d6601e6bd1073fa489b7317f702bedacf80893e7aeb932223196693",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/transform.png": {
@@ -3302,6 +3568,20 @@
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/unblockable.png",
       "sha256": "3ae68b4d8a0f4b678678fc5b9a876b2545409f2f807e337ff45da115a16ae704",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/veil.png": {
+      "bytes": 36791,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/veil.png",
+      "sha256": "9b198c63adcfc03d3d79d02a125244767b51c144761f4dab31d52936e6b90cf7",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Keywords/verdict.png": {
+      "bytes": 32565,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Keywords/verdict.png",
+      "sha256": "992906206ea29653a3c99fd7d6ae2f147920becff1ae4aa6acad4100b26100b3",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/vigilance.png": {
@@ -3470,6 +3750,27 @@
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Numbers/Colorless/X.png",
       "sha256": "5877898b4ac0173b35245e332f927152547f1441ee657faf044fdb1fce4ab6fb",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Sets/base.png": {
+      "bytes": 67969,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Sets/base.png",
+      "sha256": "f3ec045a64becf523e6c3d59a30cff9c8ea4bd4ec645012d091102eb9da56b5f",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Sets/set2.png": {
+      "bytes": 66701,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Sets/set2.png",
+      "sha256": "ba6990d53a43b1e8e83d17770cceb730dfbeaabba3b911ea26677f02fbc6da95",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Sets/set3.png": {
+      "bytes": 47009,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Sets/set3.png",
+      "sha256": "8b5fa7d0e9ddd25fa866b85a51e94e61154574b3bb24cdd6b6ee33d97c867ea8",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/0.png": {
@@ -3690,31 +3991,52 @@
       "tier": 0
     },
     "client-assets/card-components/Icons/Types/Action.png": {
-      "bytes": 210097,
+      "bytes": 265242,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Types/Action.png",
-      "sha256": "565a0c5956994a85d02df1b097424143c30006419e28cef85810fbb1c7e75994",
+      "sha256": "c7067d1a6634c5be7055e97e33d3b4465451fd9cfe6c1ac7db15effae9c250fc",
       "tier": 0
     },
     "client-assets/card-components/Icons/Types/Asset.png": {
-      "bytes": 363181,
+      "bytes": 310782,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Types/Asset.png",
-      "sha256": "13b110d5928acbfee0852ab74247d2533d2280405bb4622a715a1d4f2cccfc06",
+      "sha256": "00ab5c26575960c2403461abc7514b86d034a9d802bd8c7d95ab7809b2124bb5",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Types/Fast.png": {
+      "bytes": 242025,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Types/Fast.png",
+      "sha256": "7d38fc1f74245311126a997a67d321e23ed62d05523b2e6273203c64c4590813",
       "tier": 0
     },
     "client-assets/card-components/Icons/Types/Tome.png": {
-      "bytes": 481644,
+      "bytes": 299941,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Types/Tome.png",
-      "sha256": "e37ca2a252087dcddd6546ea915ae61d7199daa54803dc07b2627c5141bf8b05",
+      "sha256": "c7940ca4388b6c91d5859c0be2d18dbb728309b8ee65723ebc3161a6f9635237",
       "tier": 0
     },
     "client-assets/card-components/Icons/Types/Unit.png": {
-      "bytes": 376471,
+      "bytes": 247729,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Types/Unit.png",
-      "sha256": "2851a7f49f6466a6d3cb7b45ced058361b18129c86d8540170dee710fd539987",
+      "sha256": "f5e3602e4c39d77013fa73bb01eae9758e2a81b8c21fa10cf857f789884ba899",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Types/Vanguard.png": {
+      "bytes": 205630,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Types/Vanguard.png",
+      "sha256": "70fcad1c50556cb910b1ad1f2b0b073a36c16e98ccbf7dfd1b074face2c3650d",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Types/fast_badge.png": {
+      "bytes": 32672,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Types/fast_badge.png",
+      "sha256": "0c38e5df89c4dc3e9e1a82b7f521b17f3946084611a32f1d1e839a538c124919",
       "tier": 0
     },
     "client-assets/card-components/Nameplates/Action/Aegis.png": {
@@ -4166,10 +4488,38 @@
       "tier": 0
     },
     "client-assets/card-data/omen_cards.json": {
-      "bytes": 471037,
+      "bytes": 482397,
       "category": "bundled_card_data",
       "remotePath": "client-assets/card-data/omen_cards.json",
-      "sha256": "4115f00e264d3043eaccf6c79c386a0c047bb28531ab0cd2a913a6e1a1e555c6",
+      "sha256": "93d923bf8984ad917676dc75e98e45276baa20b1eb04c3828e92d0e1d1c22c1c",
+      "tier": 0
+    },
+    "client-assets/fonts/Alegreya-Italic.ttf": {
+      "bytes": 425852,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Alegreya-Italic.ttf",
+      "sha256": "fa915eec76227935dc5fb678953c94b71287c360928013cfdb441dfe52f5a391",
+      "tier": 0
+    },
+    "client-assets/fonts/Alegreya-Regular.ttf": {
+      "bytes": 425288,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Alegreya-Regular.ttf",
+      "sha256": "ba5564634b93a8f8ba57b48cd4f1ae7417d2b4656fbac779028679b00de3cf12",
+      "tier": 0
+    },
+    "client-assets/fonts/AlegreyaSans-Bold.ttf": {
+      "bytes": 266856,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/AlegreyaSans-Bold.ttf",
+      "sha256": "a3055a1893759bdbd7504bb22abc583769e7974c49353176eac0b03792c9fb8e",
+      "tier": 0
+    },
+    "client-assets/fonts/AlegreyaSans-Regular.ttf": {
+      "bytes": 263804,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/AlegreyaSans-Regular.ttf",
+      "sha256": "8fab634196007afca839f1e5a6fb300976daff55d8528b590ef032f01b14ea10",
       "tier": 0
     },
     "client-assets/fonts/Barlow-Bold.ttf": {
@@ -4249,6 +4599,48 @@
       "sha256": "69738451f70f58b8393fee41e2541b059f82d31501a4abb37eacf5bd2d43d2ac",
       "tier": 0
     },
+    "client-assets/fonts/Cinzel-Bold.ttf": {
+      "bytes": 125468,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Cinzel-Bold.ttf",
+      "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+      "tier": 0
+    },
+    "client-assets/fonts/CormorantGaramond.ttf": {
+      "bytes": 1195560,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/CormorantGaramond.ttf",
+      "sha256": "b20b7d9626dd956b2c5e558692ad328b1f19e3275e2782db4fa07670d83f35e0",
+      "tier": 0
+    },
+    "client-assets/fonts/DMSerifDisplay-Regular.ttf": {
+      "bytes": 76580,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/DMSerifDisplay-Regular.ttf",
+      "sha256": "8cc3643535edf039aa5d95440a8542735e9197e4f4b8d9303e980fefbf5ab616",
+      "tier": 0
+    },
+    "client-assets/fonts/DejaVuSans-Fallback.ttf": {
+      "bytes": 759720,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/DejaVuSans-Fallback.ttf",
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+      "tier": 0
+    },
+    "client-assets/fonts/Inter-Regular.ttf": {
+      "bytes": 876576,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Inter-Regular.ttf",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "tier": 0
+    },
+    "client-assets/fonts/Marcellus-Regular.ttf": {
+      "bytes": 46004,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Marcellus-Regular.ttf",
+      "sha256": "1cf0cd10b17d35e852729962cc1ffaffed94514895972458345e2df34abb2f81",
+      "tier": 0
+    },
     "client-assets/fonts/OFL-Barlow.txt": {
       "bytes": 4376,
       "category": "bundled_fonts",
@@ -4284,6 +4676,48 @@
       "sha256": "12cdc250fc545fcf100f2a20a0db40a4a6c0069dc5dbf9b58d767273ca853f02",
       "tier": 0
     },
+    "client-assets/fonts/PlusJakartaSans-Regular.ttf": {
+      "bytes": 176288,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/PlusJakartaSans-Regular.ttf",
+      "sha256": "89b3fb38aa0d275d7a731d0d817a4f1622b316b4d7fbdedcf02ee9099ff68bc8",
+      "tier": 0
+    },
+    "client-assets/fonts/SourceSerif4-Italic.ttf": {
+      "bytes": 855432,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/SourceSerif4-Italic.ttf",
+      "sha256": "15fbc7e4679489a501998c3669272637a6646388ef7e4bd77eebb5bf967a1f42",
+      "tier": 0
+    },
+    "client-assets/fonts/SourceSerif4-Regular.ttf": {
+      "bytes": 1209508,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/SourceSerif4-Regular.ttf",
+      "sha256": "97b2d4da6e3cb494b5a1e66ae176914d852ccabef49e0c02c0df25f3e39aca0b",
+      "tier": 0
+    },
+    "client-assets/fonts/Spectral-Bold.ttf": {
+      "bytes": 273220,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Spectral-Bold.ttf",
+      "sha256": "70ddb1ec6ae3b0b8d0c79231f670de786978f19baeba2130757526e407aebf9b",
+      "tier": 0
+    },
+    "client-assets/fonts/Spectral-Italic.ttf": {
+      "bytes": 270468,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Spectral-Italic.ttf",
+      "sha256": "7ec97244259db4008c4b1224c7914e5371c797c0044af9d85c2d761ba0e5f787",
+      "tier": 0
+    },
+    "client-assets/fonts/Spectral-Regular.ttf": {
+      "bytes": 261088,
+      "category": "bundled_fonts",
+      "remotePath": "client-assets/fonts/Spectral-Regular.ttf",
+      "sha256": "c89021dc20720c8d0dcf40b0b2f6e00c13665fa8041717f581396f51b8c78f5d",
+      "tier": 0
+    },
     "client-assets/fonts/UnicodeFallbackSystemFont.tres": {
       "bytes": 281,
       "category": "bundled_fonts",
@@ -4292,66 +4726,66 @@
       "tier": 0
     },
     "client-assets/localization/cards_de.json": {
-      "bytes": 220155,
+      "bytes": 234771,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_de.json",
-      "sha256": "4414fc02d788e07528ccc192f5e120448d6d63a7458b3d7ed38f6452d9806918",
+      "sha256": "d4a078cf7d6278e06eea0c491a3ad363e1e3f0661723adb9524178a2508a5f03",
       "tier": 0
     },
     "client-assets/localization/cards_en.json": {
-      "bytes": 204472,
+      "bytes": 217499,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_en.json",
-      "sha256": "ae0ada31bd6358898a16dbaaa1590a78c1c935fe3b2fbbdeed9639f50ef7186a",
+      "sha256": "5476d5a4eeb9e2068ebdc74dd9e71f6ef828f48e5c19961a7e222c1a01cbd4c7",
       "tier": 0
     },
     "client-assets/localization/cards_en_XA.json": {
-      "bytes": 302532,
+      "bytes": 321031,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_en_XA.json",
-      "sha256": "76ad912deb93d1e4dea0966a4e687a0c7239dc6b227bbbc21a0a754aab9a1dbd",
+      "sha256": "359c940da10d22c23d91836a66deb33d2d171b19266154751362423c90896bb8",
       "tier": 0
     },
     "client-assets/localization/cards_es.json": {
-      "bytes": 216163,
+      "bytes": 230074,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_es.json",
-      "sha256": "7fdd9b303d35a31417b31fd5fbc540731883d1bdc76e25c806dec10eaaca420d",
+      "sha256": "d3725442a959ef46b92e6d518679dea7ac0b03f650837af0e1ce163c06827324",
       "tier": 0
     },
     "client-assets/localization/cards_fr.json": {
-      "bytes": 217874,
+      "bytes": 232462,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_fr.json",
-      "sha256": "f70bd9dfebbd697d8350b7933c5ded4e9ab91245c9e64682870f827074697b1b",
+      "sha256": "13dde5778b1112985ff3cea760db573438c9a5e34c78f5a57cd490a3bc136ccc",
       "tier": 0
     },
     "client-assets/localization/cards_ja.json": {
-      "bytes": 224133,
+      "bytes": 239498,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_ja.json",
-      "sha256": "7736edb86b7ba102f4c666bce5e2f7af18a08b4e0ac68991da674e031c1e4f3e",
+      "sha256": "1e98666d26c047d53e9e1433723f43f302e4cfee14355088c50bf9e0d36e170b",
       "tier": 0
     },
     "client-assets/localization/cards_ko.json": {
-      "bytes": 221973,
+      "bytes": 236208,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_ko.json",
-      "sha256": "6f14a48e382dabc5e52210c49639203f280cf72977ee37350d15c536d75abdfe",
+      "sha256": "ce180e5748e9f4123ed59f9fc1fdb2b885eddf903305f01c9070056acc7fa4ef",
       "tier": 0
     },
     "client-assets/localization/cards_pt_BR.json": {
-      "bytes": 214432,
+      "bytes": 228371,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_pt_BR.json",
-      "sha256": "650554b0db4944058e1d23410f3e9fc616136973e9a4c848e4b4d6e636f3c143",
+      "sha256": "a4a32a8edb18f53c9672f58981bab78015aabd9ad8c84878b287fd9c84f537e2",
       "tier": 0
     },
     "client-assets/localization/cards_tr.json": {
-      "bytes": 210963,
+      "bytes": 254880,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/cards_tr.json",
-      "sha256": "7251ceb35049990336c181fbff22ce1ea80e244b96ef0c1bd0ef5dc7ca06b459",
+      "sha256": "a7e9d3227404e8dfb4eff72aeae1eb4f5918b90d417d00e1ad28aee62b5395e2",
       "tier": 0
     },
     "client-assets/localization/codex_de.json": {
@@ -4418,80 +4852,17 @@
       "tier": 0
     },
     "client-assets/localization/omen_ui.csv": {
-      "bytes": 156907,
+      "bytes": 157030,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/omen_ui.csv",
-      "sha256": "ad821cf5ddb154162728e84572debfed4ffc18f09549386edacc87debe42da00",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.de.translation": {
-      "bytes": 28459,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.de.translation",
-      "sha256": "d405fc4a0be1156884f3f99c38fd1805273c0ce2424e765b672aeb66448ff0e7",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.en.translation": {
-      "bytes": 26132,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.en.translation",
-      "sha256": "5a778a51450cab586f1032aa5b87726aacb6ae041dbe8670ebfd643e1e2ae6bb",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.en_XA.translation": {
-      "bytes": 39722,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.en_XA.translation",
-      "sha256": "07b519c9920c0b384b1ca88dd112a4a52e1dd77803aeac044918009b8fdf3cf4",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.es.translation": {
-      "bytes": 28227,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.es.translation",
-      "sha256": "9ca887294b10a61c30b2e3307a2b877e9fb77c2e095b90827d8e3139ce01a400",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.fr.translation": {
-      "bytes": 28623,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.fr.translation",
-      "sha256": "1c1724576a998a6b924d76e7d0203becdb2198ea7b1884e4e556bed0ea43a268",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.ja.translation": {
-      "bytes": 34079,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.ja.translation",
-      "sha256": "fa6784453aab383e913ea5f204c583074bd5ed68b1f7e9f016fdbbf234533786",
+      "sha256": "5bd65f3b9457d95f179336d1ebda71e1c98ae1bff67edd0e5cb4bf7d4370b799",
       "tier": 0
     },
     "client-assets/localization/omen_ui.json": {
-      "bytes": 243829,
+      "bytes": 244108,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/omen_ui.json",
-      "sha256": "db2e9dc1fbfef5e817ce369c082d6e56b6af5534328da2fc24e884d3002d9468",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.ko.translation": {
-      "bytes": 31587,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.ko.translation",
-      "sha256": "3ce19587c8b8b301a6d2e33ecc256dc044cabdd42f0779ef4a2abb3c7f23a7ec",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.pt_BR.translation": {
-      "bytes": 28418,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.pt_BR.translation",
-      "sha256": "8f9281a50165ce186719a8a5bc43f461daa79d15779864720036455afe733547",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.tr.translation": {
-      "bytes": 29475,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.tr.translation",
-      "sha256": "5de1111de5eaea695dcd2d0fc2670bd73c9d60638df50d70b2bf682fde1f7ae2",
+      "sha256": "16e457666fc0ec8e6ed1a954c38ccde5523ed4f7b0e8e507f31bdf4d6a5acbe9",
       "tier": 0
     },
     "client-assets/localization/server_messages_de.json": {
@@ -4558,17 +4929,17 @@
       "tier": 0
     },
     "client-assets/music/README.md": {
-      "bytes": 2162,
+      "bytes": 2490,
       "category": "bundled_music",
       "remotePath": "client-assets/music/README.md",
-      "sha256": "e0cb01bb855f31b7c33fde3e1a09fa3edb26abd8eea34a16cc079cac41054ee5",
+      "sha256": "9175b2321f4c1b4c229880a818b628ca20ab4a63b656c1195dda61dccab53194",
       "tier": 0
     },
     "client-assets/music/generate.py": {
-      "bytes": 10405,
+      "bytes": 20749,
       "category": "bundled_music",
       "remotePath": "client-assets/music/generate.py",
-      "sha256": "5ed2966eda2d5efa214bdf77d125b1bf65bcbfc34700bf4e6401bb71fb27efc9",
+      "sha256": "158d25085e73d4141ceff4155d3bcf803944cc27a17d1bc67159dd6e8103dcd6",
       "tier": 0
     },
     "client-assets/music/music_tension_riser.ogg": {
@@ -4579,17 +4950,17 @@
       "tier": 0
     },
     "client-assets/music/omen_ash_and_iron.ogg": {
-      "bytes": 673775,
+      "bytes": 559811,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_ash_and_iron.ogg",
-      "sha256": "7ed2db83fadd08be05e1de909080fafaa8c9023318bbaaa44c16ebb793013b30",
+      "sha256": "7a694bd3228f0f1d464fc552ea0e1402165881f07174ea815efd1679c3693377",
       "tier": 0
     },
     "client-assets/music/omen_dead_signal.ogg": {
-      "bytes": 1101479,
+      "bytes": 667928,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_dead_signal.ogg",
-      "sha256": "5cf1c287504939aad1da3c5c0f00ed5cee00ad45f27d0442e6e30849b0baf0da",
+      "sha256": "2fa23d1e5c72fb8c35450e70c6d3a1d911288a756c54ddf38f22a3fe87c4ba94",
       "tier": 0
     },
     "client-assets/music/omen_defeat_dirge.ogg": {
@@ -4600,45 +4971,45 @@
       "tier": 0
     },
     "client-assets/music/omen_final_reckoning.ogg": {
-      "bytes": 487364,
+      "bytes": 523026,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_final_reckoning.ogg",
-      "sha256": "ccdbe0f3214b4b59c8bdd80349f0ad41be5e78d31cc44fc95b53b608777fff63",
+      "sha256": "291085c012bc4f0c71420209acafaf6f7f9c9509c9042e1d63d62273050baf76",
       "tier": 0
     },
     "client-assets/music/omen_ledger_archive.ogg": {
-      "bytes": 782810,
+      "bytes": 612369,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_ledger_archive.ogg",
-      "sha256": "0e40a36099ffd82c83be98e2173d3bb6af3edb86804babc5eda3d81f7b429595",
+      "sha256": "481e58b8f95615d1d8629300c12889c9f0fe88dcaa02abfb4ba2d0aa26ae55cd",
       "tier": 0
     },
     "client-assets/music/omen_mycelium_veil.ogg": {
-      "bytes": 681874,
+      "bytes": 618649,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_mycelium_veil.ogg",
-      "sha256": "6c513129570f3b7bc1819f573f37e09b4439606b86644968f7fddb06a091488b",
+      "sha256": "667f777c447d4c2376372a48dc725d1216088fac7442b9d19744d67c7237a09e",
       "tier": 0
     },
     "client-assets/music/omen_parallax_horizon.ogg": {
-      "bytes": 716796,
+      "bytes": 599323,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_parallax_horizon.ogg",
-      "sha256": "c55e05224ca6d39c126d9b29207e251457d7a4417fe8e22a7b0fd8caa7c04dd1",
+      "sha256": "a64aaa89ab63b00450de62d157540730a4b0c03a1d9a6b351174813f17aec462",
       "tier": 0
     },
     "client-assets/music/omen_sanctum_codex.ogg": {
-      "bytes": 742524,
+      "bytes": 612199,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_sanctum_codex.ogg",
-      "sha256": "4bb67e00abcb837afb5081caa56e88ca49de2059929948bfd5058d2d217aea70",
+      "sha256": "bf3c0cf2076869e07baf3573b694721a06741cc5cb312dd486dd07f41d57ea20",
       "tier": 0
     },
     "client-assets/music/omen_the_conclave.ogg": {
-      "bytes": 662943,
+      "bytes": 604259,
       "category": "bundled_music",
       "remotePath": "client-assets/music/omen_the_conclave.ogg",
-      "sha256": "eada82cf230bfe0b8bf6439f789cd36cab00c5a985b6cfb266ee8d8ff1a496a7",
+      "sha256": "a426565b7d0a46f43ab82a4decdc19ff3496f920b342d4d835868c9127a68d92",
       "tier": 0
     },
     "client-assets/music/omen_victory_fanfare.ogg": {
@@ -4775,10 +5146,10 @@
       "tier": 0
     },
     "client-assets/shaders/card_playable_glow.gdshader": {
-      "bytes": 1587,
+      "bytes": 1588,
       "category": "bundled_shaders",
       "remotePath": "client-assets/shaders/card_playable_glow.gdshader",
-      "sha256": "5c0c678f8718d3488d90bd56e7cb9921bc3f5224d3638f15d66a50a3f1f414fe",
+      "sha256": "0a94357f5a477dfa88d33325114a7392cdd978534cb679af19e02cfe49832bf5",
       "tier": 0
     },
     "client-assets/shaders/foil_brushed_metal.gdshader": {
@@ -4838,10 +5209,10 @@
       "tier": 0
     },
     "client-assets/store/cosmetics_catalog.json": {
-      "bytes": 52829,
+      "bytes": 76910,
       "category": "bundled_store",
       "remotePath": "client-assets/store/cosmetics_catalog.json",
-      "sha256": "4cd0c750a6fbcfd11da746cb85c91707eb8813334c7cbb644c736fec1026bd09",
+      "sha256": "7a042aa5043b83bbbd15a17f10092e6b173c78f77ad19d261450563a3fef8391",
       "tier": 0
     },
     "client-assets/store/liveops_config.json": {
@@ -4852,17 +5223,17 @@
       "tier": 0
     },
     "client-assets/themes/collector_themes.json": {
-      "bytes": 3625,
+      "bytes": 29,
       "category": "bundled_themes",
       "remotePath": "client-assets/themes/collector_themes.json",
-      "sha256": "4880f44ee1765727ecb7d3e60972dd69274cd2050f303f9de4057c7e88db67a5",
+      "sha256": "b828653c83a5b09a8d9bfd98f074f064b3ee349a45b30a3d4ec8f39af9ebdaee",
       "tier": 0
     },
     "client-assets/themes/themes_catalog.json": {
-      "bytes": 16151,
+      "bytes": 11510,
       "category": "bundled_themes",
       "remotePath": "client-assets/themes/themes_catalog.json",
-      "sha256": "1b6987053ef63a6da837fc319588b56a94d2ec8184130a91362c009c6a945094",
+      "sha256": "24453bb2431569d6543569c53033e9db9b0f47d6d23ddef21290d010e11408ba",
       "tier": 0
     },
     "client-assets/tutorial/screenshots/01-board-overview.jpg": {
@@ -5383,11 +5754,88 @@
       "sha256": "de09fd7bd6a7df10f6802fb6da17ac1dcc644fc5f8bde8a74e99debf388bad0d",
       "tier": 0
     },
+    "client-assets/ui/kit/icons/png_64/ui_icon_arrow_down_64.png": {
+      "bytes": 1921,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_arrow_down_64.png",
+      "sha256": "c29dbc6db3520227eb5e614937575894990b323464338ad2700082c1d1ccee95",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_arrow_left_64.png": {
+      "bytes": 1960,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_arrow_left_64.png",
+      "sha256": "57cb6b0e8a7fa188fd2917f131e3e07ee2f77ea166f5fe282fb90c6062b044ff",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_arrow_right_64.png": {
+      "bytes": 1945,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_arrow_right_64.png",
+      "sha256": "c4e3c4a39472b0bed911b93a40a525888c2d1c57589c5ac5744f622fff63b101",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_arrow_up_64.png": {
+      "bytes": 1898,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_arrow_up_64.png",
+      "sha256": "5709b1c4c8b5e223d5c5eede4977d723bbb90000022f775b85a7524e1af540a3",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_avatar_64.png": {
+      "bytes": 4768,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_avatar_64.png",
+      "sha256": "828ef016c590388bc4676c67d4fd554b44473685d7342613c6ba39185cb3cdfa",
+      "tier": 0
+    },
     "client-assets/ui/kit/icons/png_64/ui_icon_back_64.png": {
       "bytes": 6996,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_back_64.png",
       "sha256": "61c51fc1670237ad0de1006c6b514cded75ec889b7196a5df4e542ad46ecf682",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_badge_64.png": {
+      "bytes": 3814,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_badge_64.png",
+      "sha256": "d5a73469a669aa970f62220b91528c4ff8edba559f6c057e7d97743fe0014cf3",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_booster_64.png": {
+      "bytes": 1709,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_booster_64.png",
+      "sha256": "ddd996358ea14408160be00d847ce73f24506601db76c5c0f1346094e94d812f",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_card_back_64.png": {
+      "bytes": 2252,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_card_back_64.png",
+      "sha256": "3565e82c6c85394199fdc28d68f85258cf994cee4ab7ce27c85c488bd1d0292d",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_check_64.png": {
+      "bytes": 2291,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_check_64.png",
+      "sha256": "9d28440e535269c38adad9b7b4d714be4532001b0a9ca1f775cb50e38ca5010a",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_chevron_down_64.png": {
+      "bytes": 1579,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_chevron_down_64.png",
+      "sha256": "dc3fe2ec9f979fe9bdeec93f890e015c55d43f60af826c8a2ec1a816e8f7c847",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_clock_64.png": {
+      "bytes": 4163,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_clock_64.png",
+      "sha256": "d25c62f0b71e130b212854763172b260312c779c6d3399b3ed0145e99ff47883",
       "tier": 0
     },
     "client-assets/ui/kit/icons/png_64/ui_icon_close_64.png": {
@@ -5397,11 +5845,32 @@
       "sha256": "dbcfb58d48bed1eef812b5491e6a045ce876798526a48e68adeaf2af3e088ed3",
       "tier": 0
     },
+    "client-assets/ui/kit/icons/png_64/ui_icon_combat_64.png": {
+      "bytes": 4131,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_combat_64.png",
+      "sha256": "0d37444a0e0e4bec2c6d8f511123e670ba81a25fd37f1783a40d868e75af123a",
+      "tier": 0
+    },
     "client-assets/ui/kit/icons/png_64/ui_icon_confirm_64.png": {
       "bytes": 9733,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_confirm_64.png",
       "sha256": "95986ca035279503e3bb33fb46eed504e18b9d2acded8ab66b9563226da96879",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_cross_64.png": {
+      "bytes": 1872,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_cross_64.png",
+      "sha256": "73b5b5b3a2e783114401f9f95c7c3c15428dbb4c90682f9361a0f901a3b65f0c",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_crown_64.png": {
+      "bytes": 3141,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_crown_64.png",
+      "sha256": "0f4a368bee045f93c8acd082764aa316a41dee5fbce22a7760d20e23200f7619",
       "tier": 0
     },
     "client-assets/ui/kit/icons/png_64/ui_icon_debt_64.png": {
@@ -5423,6 +5892,20 @@
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_discard_64.png",
       "sha256": "d2a7b0fccc359ec569017a76f0fe00e8fabd29d4becc32d2641f06fd0c8ba371",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_dot_online_64.png": {
+      "bytes": 3690,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_dot_online_64.png",
+      "sha256": "7b4bff5089b712264666dd9b807ff1a60ec3179858a62696d35612beada0e98a",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_emote_64.png": {
+      "bytes": 3795,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_emote_64.png",
+      "sha256": "b27f4e59fd77fa8c79ec98c3b82d8d9f6a35f0ac6eb37dc7264cacd1778cedb9",
       "tier": 0
     },
     "client-assets/ui/kit/icons/png_64/ui_icon_energy_64.png": {
@@ -5453,6 +5936,27 @@
       "sha256": "bd30f49f66260063dc8c88a9a12d655fefbbf50f195d881f07f7f06c311aa9c0",
       "tier": 0
     },
+    "client-assets/ui/kit/icons/png_64/ui_icon_lethal_64.png": {
+      "bytes": 3541,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_lethal_64.png",
+      "sha256": "fb401c9f9ff7a54249e9f704c45c2b623a262f0f9454b3858e7fe844322bbc97",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_relic_64.png": {
+      "bytes": 1791,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_relic_64.png",
+      "sha256": "8fd78486fb0a89862b16c50008afeebbdd5b7c546a3140823cd48606bb136b8c",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_retry_64.png": {
+      "bytes": 3334,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_retry_64.png",
+      "sha256": "4a718dcb176aea2b330d3c72edcdd80c548a2979f3278cb9d9c1f42d21f156ad",
+      "tier": 0
+    },
     "client-assets/ui/kit/icons/png_64/ui_icon_search_64.png": {
       "bytes": 7318,
       "category": "bundled_ui",
@@ -5465,6 +5969,13 @@
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_settings_64.png",
       "sha256": "390dce4c7fa5405e2a4fccca8928bd028d1a00040fd72396c5051fbe097d67ab",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_shard_64.png": {
+      "bytes": 3150,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_shard_64.png",
+      "sha256": "e150be064cf9c0e71b064b90ee8b32291947fefd576182997dfc44e7a91be103",
       "tier": 0
     },
     "client-assets/ui/kit/icons/png_64/ui_icon_shield_64.png": {
@@ -5488,6 +5999,13 @@
       "sha256": "c1b4422e72c80f329685aba9e35df523e35eaf3156f7f3cca0b8d89d4f0f0e88",
       "tier": 0
     },
+    "client-assets/ui/kit/icons/png_64/ui_icon_star_64.png": {
+      "bytes": 3158,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_star_64.png",
+      "sha256": "83c185851d1fac7d2fb6b6f9843b858f6039b9525d67cc1cb218bb82215b4397",
+      "tier": 0
+    },
     "client-assets/ui/kit/icons/png_64/ui_icon_study_64.png": {
       "bytes": 9009,
       "category": "bundled_ui",
@@ -5507,6 +6025,13 @@
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_void_64.png",
       "sha256": "fe9d96831b10fca6bf2d5c0ea7c26b8a9faaa4f7a81a23aea3e9d4bfa0c8fd2d",
+      "tier": 0
+    },
+    "client-assets/ui/kit/icons/png_64/ui_icon_wildcard_64.png": {
+      "bytes": 2889,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/kit/icons/png_64/ui_icon_wildcard_64.png",
+      "sha256": "5720e76ada33938bbca21829c9ce7f09608807256b7594b0464449d0b6434ea1",
       "tier": 0
     },
     "client-assets/ui/kit/scrollbars/ui_progress_fill.png": {
@@ -6300,6 +6825,13 @@
       "sha256": "157c76a368b4f6049b9126fc2ca1211ff37446289179f5317ff43e10a95ddbca",
       "tier": 0
     },
+    "client-assets/ui/redesign/emblem_play.png": {
+      "bytes": 132048,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/redesign/emblem_play.png",
+      "sha256": "030385ea0816395b4e4411781a171eb05049d1b8acfbcc44fb3eee474bb2f857",
+      "tier": 0
+    },
     "client-assets/ui/redesign/emblem_puzzles.png": {
       "bytes": 138818,
       "category": "bundled_ui",
@@ -6644,101 +7176,101 @@
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_cta_hover.png": {
-      "bytes": 8039,
+      "bytes": 1452,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_cta_hover.png",
-      "sha256": "e08d6797fdd36c3235e836c50112f6938bb3ca937d5141a708ee9dcd032143a7",
+      "sha256": "20e09aa08e9211b296f63161d32971319d976ec65ed7479ab690e20f1f0c3b02",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_cta_normal.png": {
-      "bytes": 8028,
+      "bytes": 1533,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_cta_normal.png",
-      "sha256": "d1eefe9c90f004d1144f42e5f0a015ca7aeb76b2bd5121bd50130995e0e41a8e",
+      "sha256": "f61b876c3172604b0ea095b181c60832a219c6d8f16bfdb620afc54cf1d311fe",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_cta_pressed.png": {
-      "bytes": 4806,
+      "bytes": 1492,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_cta_pressed.png",
-      "sha256": "1734e1bbfa2b416047659cd0c7c03bdbdf862675a441c502c79f66906a59df44",
+      "sha256": "b62470a012de7ac7c719305fca595426d38a75fee73b39b8eb6ae1db60fd21fd",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_secondary_hover.png": {
-      "bytes": 2885,
+      "bytes": 1516,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_secondary_hover.png",
-      "sha256": "654dfaf68926764849fdd2699cbc1590b60eb95fcb9c31f4d62f5c9967a23d9b",
+      "sha256": "8fa5a5ba9994ea730666b6948d48f68d6c97fd35d5e45e3953460bee4bf67b43",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_secondary_normal.png": {
-      "bytes": 2826,
+      "bytes": 1422,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_secondary_normal.png",
-      "sha256": "ed8a311e44edba8ed002d1bef2b9677432be3c32a0e8099cfb59067c187b6397",
+      "sha256": "f7d241747ae21b089a701f1aa2e18dfe9cc075d0f297f165e702f1ea7966a988",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_teal_normal.png": {
-      "bytes": 7982,
+      "bytes": 1508,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_teal_normal.png",
-      "sha256": "39e17441d02c90ed98e8d454032a77aaddc4a70ce865030a6471682be5c7264b",
+      "sha256": "849f6f4519ff7834c8c20fde579012526b298d52928f34fbc59312f42517609e",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/btn_violet_normal.png": {
-      "bytes": 7968,
+      "bytes": 1566,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/btn_violet_normal.png",
-      "sha256": "33c855f9a4e5b38798043450a987de334dec6b46cdca94bb54ab82c9effd4b0e",
+      "sha256": "748d8626917d255b98ded83fd159acaee571e94effd1118e5e93d6d75439079a",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/panel_frame.png": {
-      "bytes": 9830,
+      "bytes": 3907,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/panel_frame.png",
-      "sha256": "c8007354d5a7c2d85f3740ee7a6318e0a9733f5244bd880c279ba6a0141be56d",
+      "sha256": "f80cb22f1e9a1d71669b4726d3e1b6f6e6f5be38671f52674fcf95ed7dd9bcd1",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/panel_hero.png": {
-      "bytes": 11689,
+      "bytes": 3932,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/panel_hero.png",
-      "sha256": "8a6e6bed918f7a239b1e76c2193d40b465b103b500c4ed5b88e70aa80028d9de",
+      "sha256": "6647a6884629154b2745408fa848d02a50f24b6a119bab571a7d38a45ff61aa3",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/panel_tile.png": {
-      "bytes": 9516,
+      "bytes": 2762,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/panel_tile.png",
-      "sha256": "8cd8f4b1884996c70ca867ca33dad333e7473f578069e5ab8c93018664f49eb9",
+      "sha256": "6aecba39eade0bbd7e2b2782cf4841ea764a710bf5ba8bccf687dd9d98c565d6",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/pill_badge.png": {
-      "bytes": 3427,
+      "bytes": 2170,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/pill_badge.png",
-      "sha256": "8475409bc65cacb87e9663e1f84c607ed0cb2b3cf1bbceef62d95eebe190ef49",
+      "sha256": "13941d6d387363cfbcffd39341b1926d782ab5d1abc5f2ba7dfc7eb48b9022e1",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/tab_active.png": {
-      "bytes": 4981,
+      "bytes": 1258,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/tab_active.png",
-      "sha256": "dccd6bcabccc9fc03b84abce62e3d342e8cdfc432378ac1dca2465771bbde4f1",
+      "sha256": "c545252326921ff97f90042c34ea01e977f8da4388d6b3256abc0d6159b74ae9",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/tab_inactive.png": {
-      "bytes": 2408,
+      "bytes": 1159,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/tab_inactive.png",
-      "sha256": "5cf3c1a79520b77cde46e487b73aada436fdc9d2c9341a82c4d3674d50e16fd9",
+      "sha256": "c14667b54b4e1101e4b8e7a4bc6b6c77b82934783f1b71328d22862bc7b62f14",
       "tier": 0
     },
     "client-assets/ui/redesign/themes/vivid/topbar_bg.png": {
-      "bytes": 411,
+      "bytes": 329,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/themes/vivid/topbar_bg.png",
-      "sha256": "1251975874ff407a9191cce339ec7727c54debfb50341b06d0ff559e071b989a",
+      "sha256": "e6f7b3faf6caffae0250bdcd4677d8121e7913d7e225aaf650bf9e72460297ca",
       "tier": 0
     },
     "client-assets/ui/runs/run_eliminated_crest.png": {
@@ -6973,10 +7505,10 @@
       "tier": 2
     },
     "set2/Barricade Mutant.png": {
-      "bytes": 1404009,
+      "bytes": 1409386,
       "category": "card_art",
       "remotePath": "Card Art/set2/Barricade Mutant.png",
-      "sha256": "8681e41bf98dc0caf651765bf9d4c4e2ad3d65547f5c7bb3a5305758534b0f7f",
+      "sha256": "26e61bd7e16a65c5e0581bc1e749747f0192d01bffc8966fce671436792b954d",
       "tier": 2
     },
     "set2/Belfry Vanguard.png": {
@@ -7064,10 +7596,10 @@
       "tier": 2
     },
     "set2/Canal-Clinic Steward.png": {
-      "bytes": 1276424,
+      "bytes": 1297084,
       "category": "card_art",
       "remotePath": "Card Art/set2/Canal-Clinic Steward.png",
-      "sha256": "110da166d1a2678383d7eaec2c4c3ff1324c588e324905b7f89b5043e435e60a",
+      "sha256": "ba8afb907549f6cd5dd068ea75ee13bfef0b7d4a47d661e9b2b4b2be6f9618d3",
       "tier": 2
     },
     "set2/Canopy Ambush.png": {
@@ -7253,10 +7785,10 @@
       "tier": 2
     },
     "set2/Directed Evolution.png": {
-      "bytes": 1187976,
+      "bytes": 1496891,
       "category": "card_art",
       "remotePath": "Card Art/set2/Directed Evolution.png",
-      "sha256": "cc562788623f2ff95f51a5fd0b2c784856c24d28893f58e0ff61224638b0ec94",
+      "sha256": "552f30c0d39a41fbeb3ed68e9141fe60def2851cb4b5b97a13484d089fe2aee0",
       "tier": 2
     },
     "set2/Discrepancy Engine.png": {
@@ -7295,10 +7827,10 @@
       "tier": 2
     },
     "set2/Eclipse-Glass Watcher.png": {
-      "bytes": 1293869,
+      "bytes": 1435362,
       "category": "card_art",
       "remotePath": "Card Art/set2/Eclipse-Glass Watcher.png",
-      "sha256": "93e9c3d1e651c2485a8d801c919f6f27d92ed08128a864986488c6e41c6d823c",
+      "sha256": "fddaabb916cd4a234890d2e0ddb285a25d38068a95c08388c09dfa5587fc85a5",
       "tier": 2
     },
     "set2/Eclipse-Vigil Censer.png": {
@@ -7309,24 +7841,24 @@
       "tier": 2
     },
     "set2/Edict of the Weir.png": {
-      "bytes": 1400148,
+      "bytes": 1537654,
       "category": "card_art",
       "remotePath": "Card Art/set2/Edict of the Weir.png",
-      "sha256": "022c7f8b0691c6eaa62d18045c58f46f5896c3b006c22f0cc7113b760293b724",
+      "sha256": "1784f1c69d2a6bd857a12188712af6c45d3d0477b3b33642b39ca82f586ee9ec",
       "tier": 2
     },
     "set2/Evolutionary Insight.png": {
-      "bytes": 1228126,
+      "bytes": 1480142,
       "category": "card_art",
       "remotePath": "Card Art/set2/Evolutionary Insight.png",
-      "sha256": "a280e97e4278371c69200960102ec6258b6bf984a54bf6eba979083f1c193fe0",
+      "sha256": "f46035d59c180591cc601dbcb196325a021aca62f9508387f097f8010fb0ecbb",
       "tier": 2
     },
     "set2/Feral Assault.png": {
-      "bytes": 1253735,
+      "bytes": 1478181,
       "category": "card_art",
       "remotePath": "Card Art/set2/Feral Assault.png",
-      "sha256": "fb37508e7613792d54bd3c42cb4c82cf312d567c35ab098bce245f45459ab359",
+      "sha256": "23aed56bc4507b5ad0ee1c7faedecd04023a55ee24273d4cdcceeb85818f61fe",
       "tier": 2
     },
     "set2/Flak-Line Spotter.png": {
@@ -7358,10 +7890,10 @@
       "tier": 2
     },
     "set2/Frenzied Mutation.png": {
-      "bytes": 1180997,
+      "bytes": 1545993,
       "category": "card_art",
       "remotePath": "Card Art/set2/Frenzied Mutation.png",
-      "sha256": "2ffd6456429eddea5f846cb76287975911a405c3a70f265226ab206c4a950031",
+      "sha256": "5a34bf9ba1f756e3633afa9d970b2cef13f16721d461930ae968dc4f5ecf633b",
       "tier": 2
     },
     "set2/Furnace Juggernaut.png": {
@@ -7372,10 +7904,10 @@
       "tier": 2
     },
     "set2/Genome Archive.png": {
-      "bytes": 1382701,
+      "bytes": 1488079,
       "category": "card_art",
       "remotePath": "Card Art/set2/Genome Archive.png",
-      "sha256": "6541a987e034959927a868c7a10b90982861ddb50b61316542b84873e316399e",
+      "sha256": "0b0234a5783ecd82976f2806b5844cea7bff7f844fd8e5396f529f9a20bfcb7a",
       "tier": 2
     },
     "set2/Glass-Ward Sentry.png": {
@@ -7393,17 +7925,17 @@
       "tier": 2
     },
     "set2/Gravefront Summoner.png": {
-      "bytes": 1422188,
+      "bytes": 1343097,
       "category": "card_art",
       "remotePath": "Card Art/set2/Gravefront Summoner.png",
-      "sha256": "693c1ae42cce2f9e9f56dc30562fb589670a1cd3b57c04a9f14231d9d87bb3a6",
+      "sha256": "a06c369629886e568c5a03759f1a5a6915b8fa0f6b152c83d287c6961aa7c4d2",
       "tier": 2
     },
     "set2/Harmonic Augury.png": {
-      "bytes": 1295416,
+      "bytes": 1458599,
       "category": "card_art",
       "remotePath": "Card Art/set2/Harmonic Augury.png",
-      "sha256": "5c8a46275300139ff6944a4dbbb6e6169aec9588870c4908ef5830c8f5d1d3f2",
+      "sha256": "971e2b0deb3cbd072d1751e50ce433b4440057019615c653f3d11329f3cc62f3",
       "tier": 2
     },
     "set2/Harmonic Ward-Weave.png": {
@@ -7463,10 +7995,10 @@
       "tier": 2
     },
     "set2/Neurogenetic Cultivator.png": {
-      "bytes": 1327589,
+      "bytes": 1364765,
       "category": "card_art",
       "remotePath": "Card Art/set2/Neurogenetic Cultivator.png",
-      "sha256": "5038182c66f96dada956a5aef750a121d9364510c8537e4fe623332fb88afbe7",
+      "sha256": "5678d6a3769577b40dde445d35994ad75c6e16cfc454049168a22fec75e58f61",
       "tier": 2
     },
     "set2/Notary's Censer.png": {
@@ -7484,10 +8016,10 @@
       "tier": 2
     },
     "set2/Oath-Bound Martyr.png": {
-      "bytes": 1374858,
+      "bytes": 1400301,
       "category": "card_art",
       "remotePath": "Card Art/set2/Oath-Bound Martyr.png",
-      "sha256": "b05776b2dd8fe3d91cfe3320271a5ed8b649d062a702a7702693ba46b6159d55",
+      "sha256": "0f00ea8d2cf3e269c5414a02bf0775f9bce0fd0c7c4766de95b2e1fa9804f508",
       "tier": 2
     },
     "set2/Oathstone Astrolabe.png": {
@@ -7603,10 +8135,10 @@
       "tier": 2
     },
     "set2/Sacrament of the Dusk.png": {
-      "bytes": 1379257,
+      "bytes": 1504593,
       "category": "card_art",
       "remotePath": "Card Art/set2/Sacrament of the Dusk.png",
-      "sha256": "7229278ea453e78115bed0c941d230db96938889cccbc534cbdb65b3b296f5ff",
+      "sha256": "96f127e2ae7e04abc367afb8775778db5a80ceac5971f162aa02e2d651a32a7d",
       "tier": 2
     },
     "set2/Sanctuary Censure.png": {
@@ -7736,10 +8268,10 @@
       "tier": 2
     },
     "set2/Synaptic Symbiote.png": {
-      "bytes": 1205432,
+      "bytes": 1443884,
       "category": "card_art",
       "remotePath": "Card Art/set2/Synaptic Symbiote.png",
-      "sha256": "44ed6eaf2c2a60312299c2446e8e1ca5b2103a3a8d0bb0585c29952f75f97504",
+      "sha256": "18b7cc4d1b278ca09f4d17807a05c6dbabb9b633f233571a63de9caa0bed2468",
       "tier": 2
     },
     "set2/Telemetry Symbiologist.png": {
@@ -7792,10 +8324,10 @@
       "tier": 2
     },
     "set2/Twilight Astrolabe-Guard.png": {
-      "bytes": 1322643,
+      "bytes": 1360067,
       "category": "card_art",
       "remotePath": "Card Art/set2/Twilight Astrolabe-Guard.png",
-      "sha256": "418293c594dde7d8e668198583541d557db8cf56b1b58aabdf017ef6bf42682d",
+      "sha256": "c234e4511749fe0f91dddd37064937e884fc83a97e5f8f2f18e27f07054c1624",
       "tier": 2
     },
     "set2/Twilight Fae Censor.png": {
@@ -7820,10 +8352,10 @@
       "tier": 2
     },
     "set2/Vigil of the Fallen.png": {
-      "bytes": 1434539,
+      "bytes": 1371897,
       "category": "card_art",
       "remotePath": "Card Art/set2/Vigil of the Fallen.png",
-      "sha256": "0984764985389e71f890a7a4879b695a06d306714ba2c4245dca7b205c2c2ed5",
+      "sha256": "7a1ceebcc6eac1722cdd3a1782c83f959a85c1e6191549d315d7fee7033c9a6f",
       "tier": 2
     },
     "set2/Vow of the Eclipse.png": {
@@ -7862,10 +8394,10 @@
       "tier": 2
     },
     "set3/Aether-Siphon Core.png": {
-      "bytes": 1416178,
+      "bytes": 1476132,
       "category": "card_art",
       "remotePath": "Card Art/set3/Aether-Siphon Core.png",
-      "sha256": "5a70c1e85849a2df44fa52d803b0f0e6d8f1298cc275adab8233eb3ced23a3cd",
+      "sha256": "53af12b79c16ad364a9917dd835984916d4eb68ae3bad22c454248ca0c3e5bf8",
       "tier": 2
     },
     "set3/Alloy Shieldbearer.png": {
@@ -7918,10 +8450,10 @@
       "tier": 2
     },
     "set3/Ballistic Analysis.png": {
-      "bytes": 1224162,
+      "bytes": 1388524,
       "category": "card_art",
       "remotePath": "Card Art/set3/Ballistic Analysis.png",
-      "sha256": "6b042d8c4a8581228f6727efa9b75e95fbea689767bc857bbc253ac7b7ad182b",
+      "sha256": "ef0415012045d48fe3758d85743a0170b6b69de5ab972e31957abb0139a610c7",
       "tier": 2
     },
     "set3/Ballistic Theory.png": {
@@ -7946,10 +8478,10 @@
       "tier": 2
     },
     "set3/Black-Candle Censer.png": {
-      "bytes": 1299037,
+      "bytes": 1258561,
       "category": "card_art",
       "remotePath": "Card Art/set3/Black-Candle Censer.png",
-      "sha256": "be852705336d5fd5f43a83cc28d5145022b0537155ab3b91668d4c5ef9da20e5",
+      "sha256": "f48acbf1f914b1008c9b0e1a6f2ae5b1a96519248eeb19add17f6d2e7ab1becb",
       "tier": 2
     },
     "set3/Briar-Hide Lycan.png": {
@@ -8002,10 +8534,10 @@
       "tier": 2
     },
     "set3/Chain-Breaker Raider.png": {
-      "bytes": 1309639,
+      "bytes": 1415628,
       "category": "card_art",
       "remotePath": "Card Art/set3/Chain-Breaker Raider.png",
-      "sha256": "456c32b4d5305fffed04e439077afe37ce57bae006017c09e68abc58e48179d2",
+      "sha256": "77c460f30aa59ca3d359bc17a3c02f4688cafacee8028211203d138c5d11b7aa",
       "tier": 2
     },
     "set3/Chantry Initiate.png": {
@@ -8156,10 +8688,10 @@
       "tier": 2
     },
     "set3/Fen-Clinic Herbalist.png": {
-      "bytes": 1360345,
+      "bytes": 1365921,
       "category": "card_art",
       "remotePath": "Card Art/set3/Fen-Clinic Herbalist.png",
-      "sha256": "70975e74ac6aa88a5aba3a51ab930e50161b6b9e15ed8425e8643fb7bb1e71cc",
+      "sha256": "673da52270d98f1687a5646ecc015df67f5c82797b89dbf62d76c122aa985393",
       "tier": 2
     },
     "set3/Forbidden Autopsy.png": {
@@ -8184,10 +8716,10 @@
       "tier": 2
     },
     "set3/Garrick, Pack-Lord.png": {
-      "bytes": 1390884,
+      "bytes": 1387877,
       "category": "card_art",
       "remotePath": "Card Art/set3/Garrick, Pack-Lord.png",
-      "sha256": "3f2c4d564f937dc7c71663a830b5e76a5faa236997cfc1028b6fb89606fafac0",
+      "sha256": "1e15ff875c4aeb70f7b9a9ff1a317f07d069b83a627556e0ef4538b8d2cfe6ad",
       "tier": 2
     },
     "set3/Gears of the Rift.png": {
@@ -8310,10 +8842,10 @@
       "tier": 2
     },
     "set3/Living Sanctuary.png": {
-      "bytes": 1459221,
+      "bytes": 1503835,
       "category": "card_art",
       "remotePath": "Card Art/set3/Living Sanctuary.png",
-      "sha256": "cd89d7acc9d86dc6e434535219ce02a88a01572a924201d4d6a47bacd7886ff6",
+      "sha256": "bc6774b181ded5474ce1815d97f2d0cd7acc5faac10d0da34bb0e2fdce42b28c",
       "tier": 2
     },
     "set3/Loam Tunneler.png": {
@@ -8394,10 +8926,10 @@
       "tier": 2
     },
     "set3/Necrobiotic Reactor.png": {
-      "bytes": 1449542,
+      "bytes": 1465227,
       "category": "card_art",
       "remotePath": "Card Art/set3/Necrobiotic Reactor.png",
-      "sha256": "0cecd6d18690a99d602d9f5bbebceef563ef63296c998323e56a212e0f71785a",
+      "sha256": "92ee6b911fd3730b5cc6435834de14f06daf04818e2ba56499c3cafc4787858b",
       "tier": 2
     },
     "set3/Null-Ward Golem.png": {
@@ -8443,17 +8975,17 @@
       "tier": 2
     },
     "set3/Overclocked Raider.png": {
-      "bytes": 1371419,
+      "bytes": 1440823,
       "category": "card_art",
       "remotePath": "Card Art/set3/Overclocked Raider.png",
-      "sha256": "24b7ad7a9171c2030c9eecb5ef3a756001442bbb8d4208a71b26a9f5f8830e25",
+      "sha256": "6b059ef5d4997dd53498810de708eefab3567873111829596ad09d8fb0d30a63",
       "tier": 2
     },
     "set3/Pact of Torch and Fang.png": {
-      "bytes": 1394043,
+      "bytes": 1381952,
       "category": "card_art",
       "remotePath": "Card Art/set3/Pact of Torch and Fang.png",
-      "sha256": "80200d4e34973407941309a6ee2cd3abae55ca13731ea29c9b522f405a1dd141",
+      "sha256": "3df8e7c56450c124dc81255ad81e1ceb206b1b840849bf5d2a8549bde7278c14",
       "tier": 2
     },
     "set3/Palimpsest Lens.png": {
@@ -8464,10 +8996,10 @@
       "tier": 2
     },
     "set3/Parallax Rangefinder.png": {
-      "bytes": 1224930,
+      "bytes": 1365527,
       "category": "card_art",
       "remotePath": "Card Art/set3/Parallax Rangefinder.png",
-      "sha256": "42ce22ab3e6c4dfb94f77ccec68d3a2d944fef2aa7b53feec6487d13b4b5a53e",
+      "sha256": "cacf71390d05b10144e727738b792423895e65991afe6a6ae4bddffdfc93cd4a",
       "tier": 2
     },
     "set3/Phase-Shift Vortex.png": {
@@ -8478,17 +9010,17 @@
       "tier": 2
     },
     "set3/Postmortem Analysis.png": {
-      "bytes": 1280121,
+      "bytes": 1410130,
       "category": "card_art",
       "remotePath": "Card Art/set3/Postmortem Analysis.png",
-      "sha256": "743e59566fc56e03e4954ee64599486546a6a027cefbe66c4029d831a16c28ca",
+      "sha256": "387acbf004002d76f07cb0fea37e55508ecd84a0d4bbb73ce5d7bceebb17e62a",
       "tier": 2
     },
     "set3/Precision Detonation.png": {
-      "bytes": 1245745,
+      "bytes": 1552908,
       "category": "card_art",
       "remotePath": "Card Art/set3/Precision Detonation.png",
-      "sha256": "e24a8f34062e62401aa4e212aaa2e4538f6f2d27cdd15ceab646d0955b56227c",
+      "sha256": "f993c8d5f0bdca5b8434bdedf2a3b034a27571bd57528f117068e68a0d76bf3a",
       "tier": 2
     },
     "set3/Primeval Sovereign.png": {
@@ -8506,10 +9038,10 @@
       "tier": 2
     },
     "set3/Recycled Biomass.png": {
-      "bytes": 1229508,
+      "bytes": 1476752,
       "category": "card_art",
       "remotePath": "Card Art/set3/Recycled Biomass.png",
-      "sha256": "34c9a23dc57c6e003418fcf7cc74a2723f893595b803ed19f0ab178dfc1cba2e",
+      "sha256": "7d3cad910fbf8a87cc2f6144c00564e23a379670b72a0a6f9ca8c4b9f7d6f57f",
       "tier": 2
     },
     "set3/Relic Scout.png": {
@@ -8576,10 +9108,10 @@
       "tier": 2
     },
     "set3/Shroud of Lingering Debt.png": {
-      "bytes": 1279553,
+      "bytes": 1289778,
       "category": "card_art",
       "remotePath": "Card Art/set3/Shroud of Lingering Debt.png",
-      "sha256": "b0ee0ac957c0ccaf93309983c45d715c9d6ec9afe88e5d97ddac5d9c13239159",
+      "sha256": "f1273fef86accbbd6d81da6ac4717fc6585a9aabbdc42c23dbbf37eab329b93f",
       "tier": 2
     },
     "set3/Slag Stoker.png": {
@@ -8660,17 +9192,17 @@
       "tier": 2
     },
     "set3/Tactical Data Runner.png": {
-      "bytes": 1305389,
+      "bytes": 1312436,
       "category": "card_art",
       "remotePath": "Card Art/set3/Tactical Data Runner.png",
-      "sha256": "6cbb3a059208b4960ce1ad7a774bd93004e2e3ef2bfdbe53be7e8c3e9b48a5cd",
+      "sha256": "737b465e91b0dea5f6bedd1e2a266628ea5d00ac48eb0a3b9a4b9da15e6a6bce",
       "tier": 2
     },
     "set3/Thanatology Laboratory.png": {
-      "bytes": 1309885,
+      "bytes": 1422952,
       "category": "card_art",
       "remotePath": "Card Art/set3/Thanatology Laboratory.png",
-      "sha256": "12893db37ffeb02141569eafe8ac496e9f80a99e238c5448b16fd05898c86453",
+      "sha256": "d6db264147a75f06192b9e3f6695844b376bb1b5961f6aa50f278b6b290cb6c7",
       "tier": 2
     },
     "set3/The Blast-Furnace Heart.png": {
@@ -8688,10 +9220,10 @@
       "tier": 2
     },
     "set3/The Mirror Codex.png": {
-      "bytes": 1251799,
+      "bytes": 1373498,
       "category": "card_art",
       "remotePath": "Card Art/set3/The Mirror Codex.png",
-      "sha256": "405351ca49f8e8329ffcc647237cfb423a5064fdd34b78e3ddd63c7cbc7ecc0b",
+      "sha256": "927c049f5fe44cf4f9d8f9f5051331ae7b8a6695b9119f5f5e90f076912594b9",
       "tier": 2
     },
     "set3/The Wailing Ledger.png": {
@@ -8758,10 +9290,10 @@
       "tier": 2
     },
     "set3/Warhead Drone.png": {
-      "bytes": 1235669,
+      "bytes": 1314852,
       "category": "card_art",
       "remotePath": "Card Art/set3/Warhead Drone.png",
-      "sha256": "8478d543b8c96de20903394ba28cfc8483ee301214534b681e031b370a960ec0",
+      "sha256": "2449a6aae0242a43447c9bb15a23476138d01f9a1f46e5156f6b75d233b5eedc",
       "tier": 2
     },
     "set3/Weir-Bark Stalker.png": {
@@ -8846,16 +9378,16 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 51278488,
-      "count": 662
+      "bytes": 57631911,
+      "count": 733
     },
     "1": {
-      "bytes": 30703345,
+      "bytes": 30780525,
       "count": 24
     },
     "2": {
-      "bytes": 687159358,
-      "count": 523
+      "bytes": 698213399,
+      "count": 528
     },
     "3": {
       "bytes": 36013795,
