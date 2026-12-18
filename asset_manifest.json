@@ -280,13 +280,6 @@
       "sha256": "b6a3022d27589747c4de8c8a5725ac47a6f9715c7156efaf8fee9ff543ed4fd4",
       "tier": 2
     },
-    "base/Censer Wisp.png": {
-      "bytes": 1330998,
-      "category": "card_art",
-      "remotePath": "Card Art/base/Censer Wisp.png",
-      "sha256": "82ac270183df3f172005255eb5cb488d44a5661bf274ce93299a40cf8bf96dbf",
-      "tier": 2
-    },
     "base/Chain Reaction.png": {
       "bytes": 1326480,
       "category": "card_art",
@@ -1531,6 +1524,13 @@
       "category": "card_art",
       "remotePath": "Card Art/base/Spire-Watch Gargoyle.png",
       "sha256": "c85253d9d46f32a66736d2ee06cdcc4c3243547cc5bb40e6e6b4124c283b5217",
+      "tier": 2
+    },
+    "base/Spirit.png": {
+      "bytes": 1326901,
+      "category": "card_art",
+      "remotePath": "Card Art/base/Spirit.png",
+      "sha256": "4cec385208162ae0eb3bd8bd677d6c47d63ddd2738a1583d8779f1ef5c0ebba6",
       "tier": 2
     },
     "base/Spoils of War.png": {
@@ -7483,6 +7483,13 @@
       "sha256": "4ad2aa659bf6f2f1ea38ab91e513979f2f102e972ccf56190b7d0825febc365e",
       "tier": 2
     },
+    "set2/Arch-Auctioneer Vane.png": {
+      "bytes": 1395042,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Arch-Auctioneer Vane.png",
+      "sha256": "ebcfd7f98b46cdbb1f7d76a71dce738f3f3ef2977ef83224af49693d5d98e5e9",
+      "tier": 2
+    },
     "set2/Ash-Front Siege Engine.png": {
       "bytes": 1261387,
       "category": "card_art",
@@ -7539,6 +7546,13 @@
       "sha256": "9a2a4ea9eb23b6bdc2095a9e27d44884820ae2246df7cb4c3bc2df6d97909c58",
       "tier": 2
     },
+    "set2/Blood-Debt Liquidator.png": {
+      "bytes": 1451309,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Blood-Debt Liquidator.png",
+      "sha256": "e9cd1aed0703845ad71cb5a0d9301818bd93f78b222fc052b8794664e690d791",
+      "tier": 2
+    },
     "set2/Bloodfire Demolitionist.png": {
       "bytes": 1367039,
       "category": "card_art",
@@ -7588,6 +7602,13 @@
       "sha256": "f1d8ccbb35a60c1511386951a58c28eb1fcef897bca5254aa33d58f3a727f47c",
       "tier": 2
     },
+    "set2/Broker of Unpaid Souls.png": {
+      "bytes": 1306185,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Broker of Unpaid Souls.png",
+      "sha256": "670491ed3c565e44d564b07d61c32a22c29e66ac50bfba4317440494c7b40319",
+      "tier": 2
+    },
     "set2/Broodmother's Carapace.png": {
       "bytes": 1369387,
       "category": "card_art",
@@ -7607,6 +7628,13 @@
       "category": "card_art",
       "remotePath": "Card Art/set2/Canopy Ambush.png",
       "sha256": "dd891ce4ebe1cf869e15c0a03eb3122b274076e0ff011ba7d0a793b95683c16d",
+      "tier": 2
+    },
+    "set2/Canopy Brood-Stalker.png": {
+      "bytes": 1455898,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Canopy Brood-Stalker.png",
+      "sha256": "718eb6172b9ce26d7b26475034024e8cfaacddb4f5ea2beb35be94a355f5f35d",
       "tier": 2
     },
     "set2/Cantor Lucian Gray.png": {
@@ -7735,6 +7763,13 @@
       "sha256": "f56efb6a2fd82e9a8302ed13519e079f66b949ae00cf3f9e1825a7bd15c4e8cb",
       "tier": 2
     },
+    "set2/Covenant Bailiff's Writ.png": {
+      "bytes": 1399681,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Covenant Bailiff's Writ.png",
+      "sha256": "b31e2915f3b7d5786dee13a075a6281cbc24af1c444b7bf5f9e0adc6228bf539",
+      "tier": 2
+    },
     "set2/Crimson Warmonger.png": {
       "bytes": 1257596,
       "category": "card_art",
@@ -7754,6 +7789,20 @@
       "category": "card_art",
       "remotePath": "Card Art/set2/Culvert Shock-Runner.png",
       "sha256": "9729017c2af59d71e48a9854b9041384bd63cad190744d9e7f278af2d6689b5b",
+      "tier": 2
+    },
+    "set2/Culvert Thorn-Brawler.png": {
+      "bytes": 1476281,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Culvert Thorn-Brawler.png",
+      "sha256": "c35bb201872b8bdae7d680422d85d2fda4211fd1f7362f785968096f8cc1ad7c",
+      "tier": 2
+    },
+    "set2/Cutthroat Bid.png": {
+      "bytes": 1440934,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Cutthroat Bid.png",
+      "sha256": "f23742f91391d612598be4577836aeda628f4d630faebdd10e0ddb238cdcfebd",
       "tier": 2
     },
     "set2/Darius Marr, Ledger-Factor.png": {
@@ -7854,6 +7903,13 @@
       "sha256": "f46035d59c180591cc601dbcb196325a021aca62f9508387f097f8010fb0ecbb",
       "tier": 2
     },
+    "set2/Fen-Thicket Ambush-Viper.png": {
+      "bytes": 1417047,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Fen-Thicket Ambush-Viper.png",
+      "sha256": "b453d4b883d86b9b840fec7f270bfcf815647a211034ed7afbc20d10cc54c468",
+      "tier": 2
+    },
     "set2/Feral Assault.png": {
       "bytes": 1478181,
       "category": "card_art",
@@ -7901,6 +7957,13 @@
       "category": "card_art",
       "remotePath": "Card Art/set2/Furnace Juggernaut.png",
       "sha256": "c7510d73f16a621188328235e8d4699753968454f68497adebabda006cc9ba64",
+      "tier": 2
+    },
+    "set2/Gavel of the Ninth.png": {
+      "bytes": 1396450,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Gavel of the Ninth.png",
+      "sha256": "014c10f9b0da0873c7f967301ad91b7264846cf0e7e65d2324620dcd4dbe9397",
       "tier": 2
     },
     "set2/Genome Archive.png": {
@@ -7966,11 +8029,25 @@
       "sha256": "be8ad7908b4bc4b59a946efb06e7db70d277649727362047264eb8a66ddb6f52",
       "tier": 2
     },
+    "set2/Ledger-House Appraiser.png": {
+      "bytes": 1349691,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Ledger-House Appraiser.png",
+      "sha256": "c82de7d28a56809d18b382423d42522d8d999ca09c21044d50e60a6244b7d95b",
+      "tier": 2
+    },
     "set2/Ley-Ward Cartographer.png": {
       "bytes": 1276900,
       "category": "card_art",
       "remotePath": "Card Art/set2/Ley-Ward Cartographer.png",
       "sha256": "793553d8a22b64ff34b183b9b8e999ab049879094468adafb2874fc72c4ca116",
+      "tier": 2
+    },
+    "set2/Magistrate of Closed Ledgers.png": {
+      "bytes": 1370033,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Magistrate of Closed Ledgers.png",
+      "sha256": "1d8d809679c19373ca98c09031ae9f18d25d0ad3e6273ef5ae003bf705609764",
       "tier": 2
     },
     "set2/Meridian Indexer.png": {
@@ -8099,6 +8176,13 @@
       "sha256": "1b6a562fb9b73def79e0056ed97452cb15556a5ac04b726e93574295b9432150",
       "tier": 2
     },
+    "set2/Riot-Briar Ravager.png": {
+      "bytes": 1469240,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Riot-Briar Ravager.png",
+      "sha256": "bc835372f4abce1741cd86cb35734b5cca6928153edd26b52bbb5091eff5d7ae",
+      "tier": 2
+    },
     "set2/Riotborn Predator.png": {
       "bytes": 1274190,
       "category": "card_art",
@@ -8169,6 +8253,13 @@
       "sha256": "800817814652929c4ebeb29d8f5f30964c0d7ae076a25e047af6257d11229c10",
       "tier": 2
     },
+    "set2/Sealed-Bid Foreclosure.png": {
+      "bytes": 1387600,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Sealed-Bid Foreclosure.png",
+      "sha256": "33fb8d5e2c741531442cc383a28cd5a3af9a70155d13d1849fcf2f65c7877f90",
+      "tier": 2
+    },
     "set2/Second-Watch Decree.png": {
       "bytes": 1319568,
       "category": "card_art",
@@ -8197,11 +8288,25 @@
       "sha256": "69cdd06f207c978ccd753febdfdb52e01982ed0adf868edfa653f80aa752cbfe",
       "tier": 2
     },
+    "set2/Slag-Mine Detonator.png": {
+      "bytes": 1496833,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Slag-Mine Detonator.png",
+      "sha256": "bfec506fa5704afd0e5f72afba78278c4ccce75bfdfa0477a5b3e71f65ef3527",
+      "tier": 2
+    },
     "set2/Slag-Runner Dervish.png": {
       "bytes": 1333581,
       "category": "card_art",
       "remotePath": "Card Art/set2/Slag-Runner Dervish.png",
       "sha256": "a9cf5fdee7629b6a82ae20138d20130bf8ff1ee0aa401098fd33f14fb7a12fee",
+      "tier": 2
+    },
+    "set2/Soot-Alley Saboteur.png": {
+      "bytes": 1347144,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Soot-Alley Saboteur.png",
+      "sha256": "b58c19c1c3e0b3355654b0e34e7ed977d8cd61ccd5fd4366fbb758513b7f30c5",
       "tier": 2
     },
     "set2/Sovereign Automaton.png": {
@@ -8321,6 +8426,13 @@
       "category": "card_art",
       "remotePath": "Card Art/set2/Thornhide Lurker.png",
       "sha256": "cac683358742c143612a459105ba746964826e1b517086a89a926ba1eb1e211b",
+      "tier": 2
+    },
+    "set2/Tithe of the Pale Gavel.png": {
+      "bytes": 1455906,
+      "category": "card_art",
+      "remotePath": "Card Art/set2/Tithe of the Pale Gavel.png",
+      "sha256": "be99a73541175ff8d4156ec1793f979999d8242b7275124dfdb25d20aecd385d",
       "tier": 2
     },
     "set2/Twilight Astrolabe-Guard.png": {
@@ -9317,18 +9429,18 @@
       "sha256": "bc392405f74dc777b979c6c573451a8f0a1c0e1d3f23a3e47eeee1f52f11fa59",
       "tier": 1
     },
-    "token/Censer Wisp.png": {
-      "bytes": 1313179,
-      "category": "token_art",
-      "remotePath": "Card Art/token/Censer Wisp.png",
-      "sha256": "0981ba606fe07efcc96f7d287dff7e717369a94abd1ef3f2fdb1d6200b824795",
-      "tier": 1
-    },
     "token/Insect.png": {
       "bytes": 1414346,
       "category": "token_art",
       "remotePath": "Card Art/token/Insect.png",
       "sha256": "8107dfac1edd3720a2c40128e73236d1d32e4fec38e7c582fb438bc8c60e2bc0",
+      "tier": 1
+    },
+    "token/Spirit.png": {
+      "bytes": 1313179,
+      "category": "token_art",
+      "remotePath": "Card Art/token/Spirit.png",
+      "sha256": "0981ba606fe07efcc96f7d287dff7e717369a94abd1ef3f2fdb1d6200b824795",
       "tier": 1
     },
     "token/Zombie.png": {
@@ -9386,8 +9498,8 @@
       "count": 24
     },
     "2": {
-      "bytes": 698213399,
-      "count": 528
+      "bytes": 720824576,
+      "count": 544
     },
     "3": {
       "bytes": 36013795,
