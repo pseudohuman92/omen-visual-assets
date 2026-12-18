@@ -77,7 +77,7 @@ def main() -> int:
     parser.add_argument(
         '--raw-github',
         action='store_true',
-        help='Allow fallback download from raw.githubusercontent.com/pseudohuman92/omen-card-game/main/Card Art/',
+        help='Allow fallback download from raw.githubusercontent.com/pseudohuman92/omen-visual-assets/main/Card Art/',
     )
     args = parser.parse_args()
 

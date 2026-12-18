@@ -1,0 +1,86 @@
+name: Deploy Omen website
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'Website/**'
+      - 'Card Art/**'
+      - 'client-assets/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out SHA-256 repository
+        shell: bash
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -c protocol.version=2 fetch --no-tags --depth=1 origin refs/heads/main
+          git checkout --detach FETCH_HEAD
+          git rev-parse --show-object-format
+          git log -1 --oneline
+      - uses: actions/configure-pages@v5
+      - name: Assemble website
+        run: |
+          mkdir -p _site
+          cp -R Website/. _site/
+          mkdir -p \
+            _site/assets/card-images \
+            _site/assets/client/ui/omen_components/logo \
+            _site/assets/client/card-backs \
+            _site/assets/client/card-components/Icons/Keywords \
+            _site/assets/client/backgrounds \
+            _site/assets/client/ui/emotes \
+            _site/assets/client/tutorial/screenshots
+          cp client-assets/omen_cards.json _site/assets/omen_cards.json
+          cp client-assets/ui/omen_components/logo/omen_nav_logo.png _site/assets/client/ui/omen_components/logo/
+          cp client-assets/card-backs/omen_default_card_back.png _site/assets/client/card-backs/
+          cp client-assets/backgrounds/omen_board_background.png _site/assets/client/backgrounds/
+          cp -R client-assets/ui/emotes/. _site/assets/client/ui/emotes/
+          cp -R client-assets/tutorial/screenshots/. _site/assets/client/tutorial/screenshots/
+          for icon_dir in Factions Combat EssenceCost; do
+            mkdir -p "_site/assets/client/card-components/Icons/$icon_dir"
+            cp -R "client-assets/card-components/Icons/$icon_dir/." "_site/assets/client/card-components/Icons/$icon_dir/"
+          done
+          cp client-assets/card-components/Icons/Keywords/ward.png _site/assets/client/card-components/Icons/Keywords/
+          python3 Website/sync-art.py --dest _site --source "Card Art" --database client-assets/omen_cards.json
+          find _site -type f \( -name '*.import' -o -name '*.zip' \) -delete
+          rm -f _site/sync-art.py
+          touch _site/.nojekyll
+          python3 -m pip install --user --break-system-packages Pillow || python3 -m pip install --user Pillow
+          python3 Website/optimise-art.py _site --prune-raw
+      - name: Validate website source
+        run: |
+          for file in Website/*.js Website/*.cjs; do node --check "$file"; done
+          python3 Website/check-site.py _site
+      - name: Browser smoke tests
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8765 --directory _site > /tmp/omen-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          node Website/smoke-test.cjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

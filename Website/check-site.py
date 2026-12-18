@@ -281,7 +281,7 @@ def main() -> int:
     else:
         sm_text = sitemap_path.read_text(encoding='utf-8')
         for path in pages:
-            expected_loc = 'omen-card-game/</loc>' if path.name == 'index.html' else f'/{path.name}</loc>'
+            expected_loc = 'omen-visual-assets/</loc>' if path.name == 'index.html' else f'/{path.name}</loc>'
             if expected_loc not in sm_text:
                 errors.append(f'sitemap.xml missing route for {path.name}')
     if not releases_path.is_file():

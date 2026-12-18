@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pseudohuman92.github.io/omen-card-game/sitemap.xml
+Sitemap: https://pseudohuman92.github.io/omen-visual-assets/sitemap.xml

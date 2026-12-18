@@ -26,7 +26,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-SITE_BASE_URL = "https://pseudohuman92.github.io/omen-card-game"
+SITE_BASE_URL = "https://pseudohuman92.github.io/omen-visual-assets"
 DEFAULT_OG_IMAGE = f"{SITE_BASE_URL}/assets/client/tutorial/screenshots/01-board-overview.jpg"
 DEFAULT_OG_IMAGE_ALT = "Omen Dark Low Fantasy competitive digital card game battlefield"
 
