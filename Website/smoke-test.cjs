@@ -176,7 +176,7 @@ const SHOT_ROUTES = ['index.html', 'cards.html', 'factions.html', 'meta.html', '
       }
 
       await page.locator('#set-filter').selectOption('set2');
-      assert.match(await page.locator('#results-count').textContent(), /132 RECORDS FOUND/i);
+      assert.match(await page.locator('#results-count').textContent(), /148 RECORDS FOUND/i);
       await page.locator('[data-card-id="set2.AshenReclaimer"]').click();
       await page.locator('#card-modal.is-open').waitFor();
       assert.match(await page.locator('.modal-kicker').textContent(), /SET 2/i);
