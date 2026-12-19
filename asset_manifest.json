@@ -4281,7 +4281,7 @@
       "bytes": 495714,
       "category": "bundled_card_data",
       "remotePath": "client-assets/card-data/omen_cards.json",
-      "sha256": "e2b5ca9c7de8e34d8793297253bfeda7502ae57373e5d71c82173d9e07536e85",
+      "sha256": "8cc42671f2323173229e507c7b6ffd4191a023e45409bd24a62a4479c54e2f45",
       "tier": 0
     },
     "client-assets/fonts/Alegreya-Italic.ttf": {
@@ -4642,80 +4642,17 @@
       "tier": 0
     },
     "client-assets/localization/omen_ui.csv": {
-      "bytes": 159470,
+      "bytes": 160148,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/omen_ui.csv",
-      "sha256": "577daef36609c5d6d2c00a327bcdd22b48f442090c8c19014f1fe7befe0e83b3",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.de.translation": {
-      "bytes": 28875,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.de.translation",
-      "sha256": "5cfc5c1b84a4cc5e2b8e75c0d3facc808e707159578b8d338953eaf25f267035",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.en.translation": {
-      "bytes": 26520,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.en.translation",
-      "sha256": "b0504b803d13fb4d0d8eb56d7ce86888e1a56b99782161c73882c33fc2721594",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.en_XA.translation": {
-      "bytes": 40334,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.en_XA.translation",
-      "sha256": "f2a2b8313b25f73b20cce045545c55181c81bd306333530fa0ff7f653d104350",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.es.translation": {
-      "bytes": 28631,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.es.translation",
-      "sha256": "48f7fd34bf10f0a6846c2c2e17b3a93779c1c0fc583e8b5cfe11832f8e5360c5",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.fr.translation": {
-      "bytes": 29059,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.fr.translation",
-      "sha256": "655a8d3fe4f2ced3f9e500f2de6c68c5078a402af710d12aec0fdc011b719fc5",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.ja.translation": {
-      "bytes": 34583,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.ja.translation",
-      "sha256": "6eb13905e53d87e901112877f56b10ad4834e26941f480d51f3e923966ca8e5d",
+      "sha256": "c456e1790427c2cd54228fc4560c8f24c91570919dec12c034908b3321a9472d",
       "tier": 0
     },
     "client-assets/localization/omen_ui.json": {
-      "bytes": 248092,
+      "bytes": 248924,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/omen_ui.json",
-      "sha256": "3457d3da0415d033c52f2bf4681bb094b24fe1be98eedb37af0d6c36108674b0",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.ko.translation": {
-      "bytes": 32019,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.ko.translation",
-      "sha256": "fb5f62f68921a8454225604defc1eee90c34b332ebc86449124a59cd89915f2c",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.pt_BR.translation": {
-      "bytes": 28834,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.pt_BR.translation",
-      "sha256": "9392e6af6114c9466b7730249252fed58c2ad1eed48758da38ed7eb08241fe03",
-      "tier": 0
-    },
-    "client-assets/localization/omen_ui.tr.translation": {
-      "bytes": 29911,
-      "category": "bundled_localization",
-      "remotePath": "client-assets/localization/omen_ui.tr.translation",
-      "sha256": "9a678a8038ee1fdff44c87012cd20b8814b669841745e9137d667fca07cf593d",
+      "sha256": "d665d2c758aa54358cd967a2b8970b0551f1b4a36f1e1d7691e28443c9e13937",
       "tier": 0
     },
     "client-assets/localization/server_messages_de.json": {
@@ -6273,52 +6210,52 @@
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_astral_observatory.png": {
-      "bytes": 1441381,
+      "bytes": 692080,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_astral_observatory.png",
-      "sha256": "b33df3795f0b57046995d63ed3793b29061b184ef005c5fc09c2aded048b912c",
+      "sha256": "7f942bb7fee7f0bd8a243a0b5b12a14f2594bb9dcb0c73532c00468f92861a21",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_bioluminescent_fen.png": {
-      "bytes": 1190863,
+      "bytes": 704696,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_bioluminescent_fen.png",
-      "sha256": "ff5b2cd5045c6ae47b1b5f9328526f5a670907009c9b3453b187404b21e55b0a",
+      "sha256": "ad294a21306f497934a774f28b86c13076b720204d80b4ebf1b23554271a0a91",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_cartographer_sea_chart.png": {
-      "bytes": 1522609,
+      "bytes": 721613,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_cartographer_sea_chart.png",
-      "sha256": "cbf65fd1d3301d0751156bcd2a871b05bc8f5e8ba6a87b7bc4e745670fd2bf53",
+      "sha256": "a271ec472f2dc00c7a7abc7206219e591043e73cee7f43fb7ffefb4e8c89b006",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_cathedral_marble.png": {
-      "bytes": 1829610,
+      "bytes": 950092,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_cathedral_marble.png",
-      "sha256": "114c4f17fe6fb8009f33b7fafc3d864e96901ea0c31a08641aa865a7d9652fa7",
+      "sha256": "e887912533d44e7dfbc6cb931384c694da523f35369716b47b05e1b5aefb72a1",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_ember_foundry.png": {
-      "bytes": 1278384,
+      "bytes": 597537,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_ember_foundry.png",
-      "sha256": "f6e2cf28277766598372eda684bb5429d86047914db1588c0434a6bc21c4e3f4",
+      "sha256": "e96fb43e00227f63e28e0bd2acd3d3e57ace9dbd12ee77873873750603036995",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_sandstone_sundial.png": {
-      "bytes": 1717575,
+      "bytes": 898581,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_sandstone_sundial.png",
-      "sha256": "04b807c4080bcec7e25b07a21aeebb33a31a5be8b6489c5b5a88aa0507a969b1",
+      "sha256": "129d0f91d6098c9e836391136acb9b10f24314d9e1e5640c2fecfffedeb814d1",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/playmat_velvet_court_ledger.png": {
-      "bytes": 1277539,
+      "bytes": 732088,
       "category": "theme_backdrop",
       "remotePath": "client-assets/ui/kit/surfaces/backdrops/playmat_velvet_court_ledger.png",
-      "sha256": "df4169af460a1a47f10ce15fa0e987294b364af49c39f7a17acad5a629c0aae2",
+      "sha256": "0d47ce5fbec8164ea3626d285070b2d9113bb6ac2a51cb2d12104d04c797792e",
       "tier": 0
     },
     "client-assets/ui/kit/surfaces/backdrops/theme_noir_menu_bg.webp": {
@@ -9343,8 +9280,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 69488955,
-      "count": 744
+      "bytes": 64250425,
+      "count": 735
     },
     "1": {
       "bytes": 30794247,
