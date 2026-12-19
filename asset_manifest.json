@@ -2604,13 +2604,6 @@
       "sha256": "28dd2ba267f14b2d7b3ceb6e79678e57694537185d67a2ea9567f609635b0af1",
       "tier": 0
     },
-    "client-assets/backgrounds/omen_board_background.png": {
-      "bytes": 2841573,
-      "category": "bundled_backgrounds",
-      "remotePath": "client-assets/backgrounds/omen_board_background.png",
-      "sha256": "4e096a277de4796a7671187e7da4377e722203de112366bfdc8380fe6d6d77a5",
-      "tier": 0
-    },
     "client-assets/card-backs/Discard Pile.png": {
       "bytes": 3705550,
       "category": "default_card_back",
@@ -2630,13 +2623,6 @@
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Backgrounds/card_text_antique.png",
       "sha256": "4e6e4b8bc3a545b1bda40ff8fea33cd61a7ed97b9a2b344b24a1f89855b3a267",
-      "tier": 0
-    },
-    "client-assets/card-components/Backgrounds/card_text_ivory.png": {
-      "bytes": 2046670,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Backgrounds/card_text_ivory.png",
-      "sha256": "353fe4276c5a3f93627432b73467eb1f42341f291b6b105aa8b993c19a5e56ef",
       "tier": 0
     },
     "client-assets/card-components/Backgrounds/card_text_obsidian_vellum.png": {
@@ -3010,13 +2996,6 @@
       "sha256": "4d14d9c2c90a1300bd0d81ed0e9538f284f4319ba1d9be4efc9a86be2ec70df0",
       "tier": 0
     },
-    "client-assets/card-components/Icons/Keywords/conclave.png": {
-      "bytes": 18576,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Icons/Keywords/conclave.png",
-      "sha256": "197d9526c13aba75e0dd4e3a02771cad0e209912161c358d5237f3d8885a1c01",
-      "tier": 0
-    },
     "client-assets/card-components/Icons/Keywords/daunt.png": {
       "bytes": 34525,
       "category": "bundled_card_components",
@@ -3178,20 +3157,6 @@
       "sha256": "40d25dc05967c96d03ec043288ef30d7cb5905c8f6d1e20934b1a6cdd8b33cf6",
       "tier": 0
     },
-    "client-assets/card-components/Icons/Keywords/inquest.png": {
-      "bytes": 34904,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Icons/Keywords/inquest.png",
-      "sha256": "9648a7a8f7c4e1265c8fff18ddb51fdf4cba90a677d486f578ed97dff3ad21ab",
-      "tier": 0
-    },
-    "client-assets/card-components/Icons/Keywords/insight.png": {
-      "bytes": 29557,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Icons/Keywords/insight.png",
-      "sha256": "b2009b743f5f81238e4a272a72798da263fd9ac0a0b6fd3a82a17cc1a5b94a2f",
-      "tier": 0
-    },
     "client-assets/card-components/Icons/Keywords/killer.png": {
       "bytes": 17787,
       "category": "bundled_card_components",
@@ -3211,13 +3176,6 @@
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/lien.png",
       "sha256": "db217611e6f184099ec45c1b6f009da2d1c855f1c52623faf59a25e94b0daaac",
-      "tier": 0
-    },
-    "client-assets/card-components/Icons/Keywords/lifelink.png": {
-      "bytes": 29694,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Icons/Keywords/lifelink.png",
-      "sha256": "417ca6046bd0f731e9739ad21205447ab5f7f105d6ca4dfc6794d431813418c7",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/martyrdom.png": {
@@ -3262,25 +3220,11 @@
       "sha256": "26c6a7bd955bd016d406ed65be6fa1f028eae07e55f4a74cf1d47aa4de14dd8d",
       "tier": 0
     },
-    "client-assets/card-components/Icons/Keywords/retaliate.png": {
-      "bytes": 29046,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Icons/Keywords/retaliate.png",
-      "sha256": "76159bc1500fe75e0f70585831c0bdff343823d1377a1c64aaf421e3bcdd3771",
-      "tier": 0
-    },
     "client-assets/card-components/Icons/Keywords/revenant.png": {
       "bytes": 35967,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Keywords/revenant.png",
       "sha256": "7e258003d3193f9366529e9829f03a798acd55b8ae87c9a96d3e4519d20a9cf6",
-      "tier": 0
-    },
-    "client-assets/card-components/Icons/Keywords/rouse.png": {
-      "bytes": 17856,
-      "category": "bundled_card_components",
-      "remotePath": "client-assets/card-components/Icons/Keywords/rouse.png",
-      "sha256": "3e90317999e447c09dd1a937912b6f0e7814245810369d514964468af10e296a",
       "tier": 0
     },
     "client-assets/card-components/Icons/Keywords/sanctify.png": {
@@ -5985,41 +5929,6 @@
       "sha256": "dd05ccb1753d2b234f519bf542b130f26e5f502a5ac7a38239037b7baccdcc6c",
       "tier": 0
     },
-    "client-assets/ui/kit/styles/ui_faction_bar_aegis.tres": {
-      "bytes": 469,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/kit/styles/ui_faction_bar_aegis.tres",
-      "sha256": "70ef4ca13b33f28e8753532b06cb7320ab933e62a7ab3a098b348e59e8cedbaf",
-      "tier": 0
-    },
-    "client-assets/ui/kit/styles/ui_faction_bar_ash.tres": {
-      "bytes": 467,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/kit/styles/ui_faction_bar_ash.tres",
-      "sha256": "65e6e02f12797f88cd930c1005b0ca4907904b47c0e61339108395a645239901",
-      "tier": 0
-    },
-    "client-assets/ui/kit/styles/ui_faction_bar_covenant.tres": {
-      "bytes": 472,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/kit/styles/ui_faction_bar_covenant.tres",
-      "sha256": "5156eee95d1e93f7c860239f8dbe0d37912e1263ee0e257fde9b51d5db5fc416",
-      "tier": 0
-    },
-    "client-assets/ui/kit/styles/ui_faction_bar_parallax.tres": {
-      "bytes": 472,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/kit/styles/ui_faction_bar_parallax.tres",
-      "sha256": "3c5e3e29db216c45a20ad7cfd2643b1875d8dcd986421d439813f9dfecf1e7a5",
-      "tier": 0
-    },
-    "client-assets/ui/kit/styles/ui_faction_bar_strain.tres": {
-      "bytes": 470,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/kit/styles/ui_faction_bar_strain.tres",
-      "sha256": "a3fe60f3e76694534eb9095163b74e100fc754a37cc327df62656e62b9286c6f",
-      "tier": 0
-    },
     "client-assets/ui/kit/styles/ui_field_default.tres": {
       "bytes": 476,
       "category": "bundled_ui",
@@ -6454,13 +6363,6 @@
       "sha256": "e2a967c40120a3df16e3f16e2c78e614690a8ec2820986a1b40a5cb142bbab75",
       "tier": 0
     },
-    "client-assets/ui/library/textures/parallax_1_transparent.png": {
-      "bytes": 9899,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/library/textures/parallax_1_transparent.png",
-      "sha256": "ca1274770a9286f2d8548b6b3445d8abf11a3346a3fe3459c6bab11b4969655f",
-      "tier": 0
-    },
     "client-assets/ui/omen_components/README.md": {
       "bytes": 2706,
       "category": "bundled_ui",
@@ -6620,13 +6522,6 @@
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/redesign/icon_omen_shard.png",
       "sha256": "dcc52dce0c31b09d1bb550063bb81fd5866708186ab8a35a37aed4863eafeab2",
-      "tier": 0
-    },
-    "client-assets/ui/redesign/icon_wildcard_token.png": {
-      "bytes": 10812,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/redesign/icon_wildcard_token.png",
-      "sha256": "830ab60f3d44087c914e612d80dbc543d56d87b55490aa0800637e0ae236ea79",
       "tier": 0
     },
     "client-assets/ui/redesign/icon_win_medallion.png": {
@@ -7042,123 +6937,11 @@
       "sha256": "ee8e83a4f2972ddac7fa3d64eac52164239c9cc52166a9ec03bcf2a611cc51ac",
       "tier": 0
     },
-    "client-assets/ui/styles/button_danger_default.tres": {
-      "bytes": 472,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_danger_default.tres",
-      "sha256": "bd37329eb6b4e140fc0f47baa5fa62250a30cee973aa649c95feb6a30c5afa7e",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_danger_disabled.tres": {
-      "bytes": 474,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_danger_disabled.tres",
-      "sha256": "c34ebb11efd84044eafcbf33208320d534d4c4f5aa063e785584359fa693fb93",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_danger_hover.tres": {
-      "bytes": 471,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_danger_hover.tres",
-      "sha256": "0ac6430fa8f36de94e3e0d70d12743ef35c3cda4252a43fc159e22e89958d642",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_danger_pressed.tres": {
-      "bytes": 473,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_danger_pressed.tres",
-      "sha256": "833879ed5ba243ab1eebc43274392c74de8665d2404a2478a8e25fe0bf238356",
-      "tier": 0
-    },
     "client-assets/ui/styles/button_focus.tres": {
       "bytes": 465,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/styles/button_focus.tres",
       "sha256": "9dcc929205e5b31b22aea4ffa803516903f7c78de77253d78d87b770f8fef149",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_ghost_default.tres": {
-      "bytes": 471,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_ghost_default.tres",
-      "sha256": "069b72634059180f5246218bbc55474db75e1b81c33cc34e2b5b80a8034c82d6",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_ghost_disabled.tres": {
-      "bytes": 473,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_ghost_disabled.tres",
-      "sha256": "45493b9af0bbf73256c55953a65bff738602105a72fe9743786a3aea8b9002d6",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_ghost_hover.tres": {
-      "bytes": 470,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_ghost_hover.tres",
-      "sha256": "fddf9c7bff2441f7c01a2176e0e14b578640e8b1e1576ef280b0a35b524b3993",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_ghost_pressed.tres": {
-      "bytes": 472,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_ghost_pressed.tres",
-      "sha256": "2dedebb9a3925935a6ecb6d35356a4ecba49c4328ab5edd541752d0ab73d616d",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_primary_default.tres": {
-      "bytes": 473,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_primary_default.tres",
-      "sha256": "05c30f8fcc4a3a7783c53a5cef4335ce54828f51e90990aad5377fd80b6d63d3",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_primary_disabled.tres": {
-      "bytes": 475,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_primary_disabled.tres",
-      "sha256": "551ed55a7a42e4adaf957c21ed7991691b9849fc156ca2b9c2dc085bfcc27ece",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_primary_hover.tres": {
-      "bytes": 472,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_primary_hover.tres",
-      "sha256": "c92bdcba5795ec9f702e7ec649965a7a001b6692e40a68b2ad52fd55006d81de",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_primary_pressed.tres": {
-      "bytes": 474,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_primary_pressed.tres",
-      "sha256": "0bd5da6a907f2dba9e36fdeafc4870970524abf5d4429c4ab6e52dde6d951ec0",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_secondary_default.tres": {
-      "bytes": 475,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_secondary_default.tres",
-      "sha256": "5d23e576b894eeab077c10c61d677df0ad2fdc42014d8aa8ce9786d1c4eda252",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_secondary_disabled.tres": {
-      "bytes": 477,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_secondary_disabled.tres",
-      "sha256": "8e5bf9693ce59e1753b9c6fd32d41c50d97a47a15b906c1ae535fa4cf66297ea",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_secondary_hover.tres": {
-      "bytes": 474,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_secondary_hover.tres",
-      "sha256": "03dd25a3ef49cfc3a5e688884b62c408e780ae0ada88b11bc8e9c014d3ddd8af",
-      "tier": 0
-    },
-    "client-assets/ui/styles/button_secondary_pressed.tres": {
-      "bytes": 476,
-      "category": "bundled_ui",
-      "remotePath": "client-assets/ui/styles/button_secondary_pressed.tres",
-      "sha256": "794d120eefdc56032c7fc07c0c9d49695642e0d64a83f02bd8ec40802bac0931",
       "tier": 0
     },
     "client-assets/ui/styles/field_default.tres": {
@@ -9280,8 +9063,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 64250425,
-      "count": 735
+      "bytes": 59171916,
+      "count": 704
     },
     "1": {
       "bytes": 30794247,
