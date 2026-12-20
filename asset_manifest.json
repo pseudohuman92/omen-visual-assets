@@ -3508,157 +3508,157 @@
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/0.png": {
-      "bytes": 34891,
+      "bytes": 13384,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/0.png",
-      "sha256": "7f8e2875ecfc632711bb52aecf4cdbe7f044cc18b9a0a40737cfd313c66a4d27",
+      "sha256": "29c143062b6338719c165cc0a30d2259aca5dfc373b248e0746f9b5c80dcbad7",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/1.png": {
-      "bytes": 28764,
+      "bytes": 9933,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/1.png",
-      "sha256": "130467bc9412ad79ce1b233f937426fa7dbaca15eb8dc0f17268d5b8684cae48",
+      "sha256": "b4a8f22fd8da75d42bbbea5ecc17313d86f9849893657a79778284f12dc689a5",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/10.png": {
-      "bytes": 33877,
+      "bytes": 12875,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/10.png",
-      "sha256": "5389e11b2628a63c759654ce9228877b1b319e3d478ea9d064bfaebc665a39c7",
+      "sha256": "1e266b6450f0518982b88fccbd21fe70d99db644edcd0c2c79ecb92a5864fa82",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/11.png": {
-      "bytes": 28623,
+      "bytes": 10407,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/11.png",
-      "sha256": "14896b1bd1713bece1859341a2d738480336ecc54ac6019a81564d0c3fedea74",
+      "sha256": "b8667fbee0f36ebc02aed5e73a2e7d0b798d51c209e169b76250db020ed9d9e8",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/12.png": {
-      "bytes": 33416,
+      "bytes": 12125,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/12.png",
-      "sha256": "64da4220d6599ab10a19d295ae7d864d9102c601b1d86c095ba964e6a462fcb9",
+      "sha256": "efe1f60ede2dc22033ea6322080ea4cab9650b47c30d2b1fc37a3c62a5cfd88f",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/13.png": {
-      "bytes": 34178,
+      "bytes": 12663,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/13.png",
-      "sha256": "2703fe63fd0636e69b3e032809e7e20c27d6842d863fddf89debe6d1a00ba8c1",
+      "sha256": "32e72805d2319e76b3456e2a465e09a3bb9422a43c554fafb876474fbbe35d4c",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/14.png": {
-      "bytes": 31070,
+      "bytes": 11242,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/14.png",
-      "sha256": "6ba85052aaa32a4d6b4c1e3806781eecba31855df516bf9158c1ba77784e73d8",
+      "sha256": "1fc1d1f19ae2b4a9d2922b423623cdb0d356c8ed4e032eec679a2ea55bb91b44",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/15.png": {
-      "bytes": 33013,
+      "bytes": 11989,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/15.png",
-      "sha256": "ed227a071471beb6198379bd30e13825ed8a2057ff7018a748b8c1570db9a562",
+      "sha256": "c163681c15faea13200b4cc43e6a36988205232d877144ec4210768433e27c63",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/16.png": {
-      "bytes": 34354,
+      "bytes": 13118,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/16.png",
-      "sha256": "9005e4619947f8dfddd69ab7a4626a96d99628ee04af7be9ca19e90029690525",
+      "sha256": "42ff41683b8407d9f57dfc72f52615812e50acea1047ca8ca08d9b09f8561545",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/17.png": {
-      "bytes": 31704,
+      "bytes": 11418,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/17.png",
-      "sha256": "645a75e9ba867a0d8d45bb04fecfc3f723040474cf380458cc3a553487fc120a",
+      "sha256": "5ce09d51111c768f167c6c2ef28be0fbc258c3d75d6cc7053989803854bb737d",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/18.png": {
-      "bytes": 35089,
+      "bytes": 13442,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/18.png",
-      "sha256": "02a989c5be18dfc27ca392b4f90edefb4f156106518600681f27e72f57104dbb",
+      "sha256": "a023fae4bead3e03e3167148cadfb805862389f9ace52b6c12dba331c62b3234",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/19.png": {
-      "bytes": 34424,
+      "bytes": 13147,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/19.png",
-      "sha256": "be74b6e9d3f5c69a17ba8c055428daa7128213a4fa8e0c4a4389ebc7bd4c4adc",
+      "sha256": "c949dbe95f82ff25e2fc511ad1a564a3cef456ab28b496e6178e365832688930",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/2.png": {
-      "bytes": 34201,
+      "bytes": 12355,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/2.png",
-      "sha256": "72661487066d496988a7fa372e183f2b0c1ec4e4a82e4a55c700ba973a67c68b",
+      "sha256": "38218387c0978fbbb71c69652c849ed94a996f25fd9032f54c65ef845e34fd6c",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/20.png": {
-      "bytes": 37866,
+      "bytes": 14292,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/20.png",
-      "sha256": "b39ec7b7bf2fc1ac19cb8a5e551233316ea26b39328e33bc2e6b43169beda3a8",
+      "sha256": "b1691462459d9fc74552ff59114d9e63124c55ae8e132a36c86a0964feebedba",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/3.png": {
-      "bytes": 35083,
+      "bytes": 13289,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/3.png",
-      "sha256": "47ee54e481f40b6a6b75940eb9d8039f32208199931943156edfac013d619ccf",
+      "sha256": "a922172f632d7701c8036fadc1cfe87f923bada691d8e9751a241ce2c67dc632",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/4.png": {
-      "bytes": 30747,
+      "bytes": 11052,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/4.png",
-      "sha256": "630c144a99f14b50f3a60f5fef751cdd7680b2df453d48ecb9cc2b2ba741c4ee",
+      "sha256": "f6133dcc0f12482bf156b01ed64760bf1af18a14020925266f04d5606c40aa6b",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/5.png": {
-      "bytes": 33495,
+      "bytes": 12242,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/5.png",
-      "sha256": "dc01ef709a285d03559494de0610aa5e4d965c62758a395ebffd181d545fdf78",
+      "sha256": "da7999434ee2631509ee1a393d26aeba10163f3d26c3ca93f92b893e09c471bf",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/6.png": {
-      "bytes": 35532,
+      "bytes": 13986,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/6.png",
-      "sha256": "4d4ba730a0fe15fb548afb6fc4071d236f23d527c20837bb246bf4d86afd7dbd",
+      "sha256": "842043e38a873c8aa6e8336d95d255ade6c9ba5ede370f42fa781db432c19333",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/7.png": {
-      "bytes": 31721,
+      "bytes": 11108,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/7.png",
-      "sha256": "40671de9618c36842982978b9854af5a80f808b401386e211b3835f5acff00d3",
+      "sha256": "9596742153e8c947afdc619fe0c47276bff784a940f3881c5a1e7e5998c639c2",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/8.png": {
-      "bytes": 36474,
+      "bytes": 14311,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/8.png",
-      "sha256": "6e8590f954396b2b46adb36839cba5d2cb0d60402b8cb0cc060daa9c47b9c7d7",
+      "sha256": "b20deee37e8fc78ca4bd64441eeb71ce604de8d4812e366de77e03ee2b511844",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/9.png": {
-      "bytes": 35546,
+      "bytes": 13912,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/9.png",
-      "sha256": "740e700f6559e9f9be3eed6a265522844e62656c2e86ce95df6c4f640fac0fad",
+      "sha256": "19081f9a968719ea89a7127d22c76a063ed83fbc70281aa63180ec5d46d81c12",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Colorless/X.png": {
-      "bytes": 35033,
+      "bytes": 12896,
       "category": "bundled_card_components",
       "remotePath": "client-assets/card-components/Icons/Text/Colorless/X.png",
-      "sha256": "d03ab3b6524b13cca97233ee632abba99335f6e704b200b0d5f85fa728d2b7b6",
+      "sha256": "01ec5a0f59af44d5753d188d5eb35bb65319469aefb8c9ff44ee7f95b2241ad4",
       "tier": 0
     },
     "client-assets/card-components/Icons/Text/Combat/Attack.png": {
@@ -4592,11 +4592,74 @@
       "sha256": "c456e1790427c2cd54228fc4560c8f24c91570919dec12c034908b3321a9472d",
       "tier": 0
     },
+    "client-assets/localization/omen_ui.de.translation": {
+      "bytes": 28935,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.de.translation",
+      "sha256": "136a77d392d24278debec08fc96e3be4f2b57f69e5863d408be0b0325b61aaf3",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.en.translation": {
+      "bytes": 26564,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.en.translation",
+      "sha256": "db4cc2113b4f0ed77e14aac9efaf11c6dca37f99b67b26cbeb6c1a149cfa84ec",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.en_XA.translation": {
+      "bytes": 40446,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.en_XA.translation",
+      "sha256": "c6bc10c00ba6d1c2534f886466d22d996b9cb7c0be359bf20471542914985484",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.es.translation": {
+      "bytes": 28699,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.es.translation",
+      "sha256": "b1e8c8d9072d15df39e06899a8c9f9e330cb9a4e3d29427c76cd84e71bd24bf4",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.fr.translation": {
+      "bytes": 29131,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.fr.translation",
+      "sha256": "37a08b7d717b4c459146b0849e60a5e9c3cdb376a302fa954d294a6f11687417",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.ja.translation": {
+      "bytes": 34683,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.ja.translation",
+      "sha256": "00da1612951202ed8944b928f4a007aac786faf4e1a23f7809e96023ae6b26c5",
+      "tier": 0
+    },
     "client-assets/localization/omen_ui.json": {
       "bytes": 248924,
       "category": "bundled_localization",
       "remotePath": "client-assets/localization/omen_ui.json",
       "sha256": "d665d2c758aa54358cd967a2b8970b0551f1b4a36f1e1d7691e28443c9e13937",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.ko.translation": {
+      "bytes": 32119,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.ko.translation",
+      "sha256": "9e2ccc93fe4937fd941df4717ba6fb685ba38904d15ae814a8924e9bcd67f21f",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.pt_BR.translation": {
+      "bytes": 28902,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.pt_BR.translation",
+      "sha256": "3bdf06aaef55ad12349bd81ac0f49a659a2093d5a9c12ab03ea86eb181cb7915",
+      "tier": 0
+    },
+    "client-assets/localization/omen_ui.tr.translation": {
+      "bytes": 29983,
+      "category": "bundled_localization",
+      "remotePath": "client-assets/localization/omen_ui.tr.translation",
+      "sha256": "11a8b17ee709335be04d430a62850d3674d079c1bcb92fe0cb60051d44e7f359",
       "tier": 0
     },
     "client-assets/localization/server_messages_de.json": {
@@ -4894,10 +4957,10 @@
       "tier": 0
     },
     "client-assets/shaders/card_playable_glow.gdshader": {
-      "bytes": 1610,
+      "bytes": 1996,
       "category": "bundled_shaders",
       "remotePath": "client-assets/shaders/card_playable_glow.gdshader",
-      "sha256": "a153aff330826c4835fec7bf9d44066bab6d8911eacbcec80c4a79f88aea27c5",
+      "sha256": "5758a25b1ba6a4749f3a34fe0408ab3364a0d1303cc535374caa8f3f5ae02651",
       "tier": 0
     },
     "client-assets/shaders/foil_brushed_metal.gdshader": {
@@ -9063,8 +9126,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 59171916,
-      "count": 704
+      "bytes": 58987849,
+      "count": 713
     },
     "1": {
       "bytes": 30794247,
