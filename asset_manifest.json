@@ -4795,6 +4795,76 @@
       "sha256": "4ae88112bfcdffb560e016744035800c288f00329f1048605e77304df87e5945",
       "tier": 3
     },
+    "variants/Archon of the Loom__alt_art_nouveau.png": {
+      "bytes": 1706341,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Archon of the Loom__alt_art_nouveau.png",
+      "sha256": "66b4b80d616c9154970c2c4a338aca2478f0df54cec0531718e851e1df1675c4",
+      "tier": 3
+    },
+    "variants/Ashfront Siegebreaker__alt_impasto.png": {
+      "bytes": 1756564,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Ashfront Siegebreaker__alt_impasto.png",
+      "sha256": "05115345c937149cbb1a299ea7c6c716c4ef9f12be34d78723d58fd1447709f7",
+      "tier": 3
+    },
+    "variants/Bloodrunner__alt_noir.png": {
+      "bytes": 1855653,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Bloodrunner__alt_noir.png",
+      "sha256": "9cf1148c7fd794bc020eaa3f4e52838b38916c45f066bcf137d69fbdcbd917c1",
+      "tier": 3
+    },
+    "variants/Briar-Stag Warden__alt_papercut.png": {
+      "bytes": 1325266,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Briar-Stag Warden__alt_papercut.png",
+      "sha256": "4487596ebc427cdcf19dc54a8f7d7a18c599ca9faadf9d07c292eb3523e223d6",
+      "tier": 3
+    },
+    "variants/Cantor Lucian Gray, Ossuary Keeper__alt_byzantine.png": {
+      "bytes": 1644126,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Cantor Lucian Gray, Ossuary Keeper__alt_byzantine.png",
+      "sha256": "b79a9b9b8ec066fd04e31d9969b8375a1e8906dc12f3f235b9f4d94f069b2bed",
+      "tier": 3
+    },
+    "variants/Chrysalis Mite__alt_botanical.png": {
+      "bytes": 1455495,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Chrysalis Mite__alt_botanical.png",
+      "sha256": "5e90190ca497531d85e7381c3a83fbfd6fc9a35995030d35b55c52ed7e38fcfd",
+      "tier": 3
+    },
+    "variants/Clockwork Automaton__alt_blueprint.png": {
+      "bytes": 1448696,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Clockwork Automaton__alt_blueprint.png",
+      "sha256": "7ad35f9aa5e455c835e6c320739eba8998d4dcc09be6af5825f0e069f17e0e4a",
+      "tier": 3
+    },
+    "variants/Crimson Warmonger__alt_risograph.png": {
+      "bytes": 1727749,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Crimson Warmonger__alt_risograph.png",
+      "sha256": "78fd81837b6992e375db9193ec152fc28d63d09394074b2c597a50d8d8af7987",
+      "tier": 3
+    },
+    "variants/Darius Marr, Ledger-Factor__alt_woodcut.png": {
+      "bytes": 2078260,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Darius Marr, Ledger-Factor__alt_woodcut.png",
+      "sha256": "44972cbe4d1370681ea5f94365348c1b1852eada91f9dec9e0634aa5ed8c882e",
+      "tier": 3
+    },
+    "variants/Debt Collector Wraith__alt_woodcut.png": {
+      "bytes": 2142008,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Debt Collector Wraith__alt_woodcut.png",
+      "sha256": "7411dd816e4ebc20d35dd1d85c81bcf7785c970d188028e1364e85b791745405",
+      "tier": 3
+    },
     "variants/Exalted Pactkeeper__alt_01.png": {
       "bytes": 1260355,
       "category": "variant_art",
@@ -4809,11 +4879,60 @@
       "sha256": "f89b7f3800cd5c8c8181a51d156d1718f7df31556443f994f5594dafc993b5ab",
       "tier": 3
     },
+    "variants/Explosive Shot__alt_watercolor.png": {
+      "bytes": 1652247,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Explosive Shot__alt_watercolor.png",
+      "sha256": "45cd2b235fa0ebb7d2faa69f1a657a8eed837eb9c77522c62c2a9c2f14b295ee",
+      "tier": 3
+    },
+    "variants/Fen-Root Symbiosis__alt_botanical.png": {
+      "bytes": 1451236,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Fen-Root Symbiosis__alt_botanical.png",
+      "sha256": "b3f46b9bd5f0bc0f47f0b90e8f3fe301b5071131f0cd4206fa9452fd8f38abe4",
+      "tier": 3
+    },
+    "variants/Furnace Juggernaut__alt_impasto.png": {
+      "bytes": 1732152,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Furnace Juggernaut__alt_impasto.png",
+      "sha256": "5ef17c2dc2186d8c9b87910622a31f4bd7d7eb798ba33a140cc0d1991ff1304d",
+      "tier": 3
+    },
+    "variants/Judgement of the Eclipse__alt_stained_glass.png": {
+      "bytes": 1817800,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Judgement of the Eclipse__alt_stained_glass.png",
+      "sha256": "8edae67c2153f01e86b996e7e99e71711ae6f9fd370623d8b1fe17c8a7f13e8c",
+      "tier": 3
+    },
     "variants/Lady Morrigan, Matriarch of the Eclipse__anim_01.png": {
       "bytes": 5524453,
       "category": "variant_art",
       "remotePath": "Card Art/variants/Lady Morrigan, Matriarch of the Eclipse__anim_01.png",
       "sha256": "40d915f2f6520eae12efd6d6c5651559972ac0383fb521b7df77de77d6d0d215",
+      "tier": 3
+    },
+    "variants/Magistrate of Closed Ledgers__alt_illuminated.png": {
+      "bytes": 1777325,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Magistrate of Closed Ledgers__alt_illuminated.png",
+      "sha256": "3ff19b307af81a0711eed440982d04b10a3184bf9c29643bf6221085325269b5",
+      "tier": 3
+    },
+    "variants/Oathkeeper Phalanx__alt_bas_relief.png": {
+      "bytes": 1641970,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Oathkeeper Phalanx__alt_bas_relief.png",
+      "sha256": "5265d300e41a4bdf5b5a3da89b7bf26f1d082952e4ac74c214400aa0bed7687d",
+      "tier": 3
+    },
+    "variants/Oathstone Gargoyle__alt_bas_relief.png": {
+      "bytes": 1605302,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Oathstone Gargoyle__alt_bas_relief.png",
+      "sha256": "2dcac949afb220767c0e7dc7c21a4851ed3991cf2340bd901e8474f462dd82ed",
       "tier": 3
     },
     "variants/Oracle of Singularity__alt_01.png": {
@@ -4837,11 +4956,102 @@
       "sha256": "0be52ef0daff68b5773e9b274820a58998ba077040c1d8f3de7e93f5e9ff4232",
       "tier": 3
     },
+    "variants/Parallax Entity__alt_double_exposure.png": {
+      "bytes": 1439083,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Parallax Entity__alt_double_exposure.png",
+      "sha256": "faab7c64fc92e77b160b0c8e5b71c7b4d0391dd49b3393979941c9c8660b6e07",
+      "tier": 3
+    },
+    "variants/Phase-Shift Vortex__alt_watercolor.png": {
+      "bytes": 1728929,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Phase-Shift Vortex__alt_watercolor.png",
+      "sha256": "b05009f0afd7ab46f593231c25a08abf1963b7e6ea7b27dac4af28879619da52",
+      "tier": 3
+    },
+    "variants/Rites of the Oathstone__alt_illuminated.png": {
+      "bytes": 1817481,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Rites of the Oathstone__alt_illuminated.png",
+      "sha256": "ab5baf4c5ede2e8731d093550a1e3e9f7cae7becaeee987bc236aed1bb564954",
+      "tier": 3
+    },
+    "variants/Sister Amara Thorne__alt_byzantine.png": {
+      "bytes": 1619468,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Sister Amara Thorne__alt_byzantine.png",
+      "sha256": "e40fe46c3b10948561b6f5ad01ad834f453fc4c42b049798f44144f1e4cd4a89",
+      "tier": 3
+    },
+    "variants/Slag-Runner Dervish__alt_sumi_e.png": {
+      "bytes": 1461893,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Slag-Runner Dervish__alt_sumi_e.png",
+      "sha256": "e3bfeef4c96d3672578e77cb65a1d4c10873096dcbc948df4460bd6313a8fb1d",
+      "tier": 3
+    },
+    "variants/Sovereign of the Gilded Aegis__alt_stained_glass.png": {
+      "bytes": 1828846,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Sovereign of the Gilded Aegis__alt_stained_glass.png",
+      "sha256": "42a1c3670867aca5c5279e754fb5611b709217bdf5115c0d57f3be9d501dfe26",
+      "tier": 3
+    },
     "variants/Sovereign of the Old Blood__alt_01.png": {
       "bytes": 1446462,
       "category": "variant_art",
       "remotePath": "Card Art/variants/Sovereign of the Old Blood__alt_01.png",
       "sha256": "2968377940f9bef2c25048394549b684f5e3e3015e26ddf39ff5d2eb7a7b6e5f",
+      "tier": 3
+    },
+    "variants/Sovereign of the Palimpsest__alt_double_exposure.png": {
+      "bytes": 1474946,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Sovereign of the Palimpsest__alt_double_exposure.png",
+      "sha256": "001e4af31130a90705d7adc770d8e05b70e2167c1d3960c65d60021623a76c03",
+      "tier": 3
+    },
+    "variants/Sworn Executioner__alt_noir.png": {
+      "bytes": 1895741,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Sworn Executioner__alt_noir.png",
+      "sha256": "281692c303ff8e17fd2862969cd7d2b7938c3e6a13636aa1d78f9a2994cd2072",
+      "tier": 3
+    },
+    "variants/Sylva Rowan__alt_art_nouveau.png": {
+      "bytes": 1772655,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Sylva Rowan__alt_art_nouveau.png",
+      "sha256": "fe2ef2d3e20b6049809b1eeb582b5d7b5b3686c74da3591a5bffc8dba10f7aeb",
+      "tier": 3
+    },
+    "variants/Threshold Assassin__alt_sumi_e.png": {
+      "bytes": 1338588,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Threshold Assassin__alt_sumi_e.png",
+      "sha256": "6f2c4deaf51c6c6e9fdb667736f0cec8ddd2d64e7905abc42aa4c3f71955e941",
+      "tier": 3
+    },
+    "variants/Total Insurrection__alt_risograph.png": {
+      "bytes": 1777449,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Total Insurrection__alt_risograph.png",
+      "sha256": "84ead93763c15a810436aa51ecf6574f3e07745a8b4d3f22f4e469d866aebb2e",
+      "tier": 3
+    },
+    "variants/Vanguard Automaton__alt_blueprint.png": {
+      "bytes": 1470363,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Vanguard Automaton__alt_blueprint.png",
+      "sha256": "31efbec6b76f2bb2e6df3553d7faa664b768bb95997bd17b6c3ad6124c864ce1",
+      "tier": 3
+    },
+    "variants/Weir-Nest Nursery__alt_papercut.png": {
+      "bytes": 1464356,
+      "category": "variant_art",
+      "remotePath": "Card Art/variants/Weir-Nest Nursery__alt_papercut.png",
+      "sha256": "2e4bce49bc5cf223884724df1c2271f1488cc5c1bf3e99fd7500dfd258a5690b",
       "tier": 3
     }
   },
@@ -4861,8 +5071,8 @@
       "count": 544
     },
     "3": {
-      "bytes": 63827170,
-      "count": 59
+      "bytes": 113735158,
+      "count": 89
     }
   }
 }
