@@ -2709,6 +2709,41 @@
       "sha256": "0132028ee59a71a9248d5693d41b8ba1593be895b1c98ba6e10da14f3a1886c9",
       "tier": 0
     },
+    "client-assets/ui/playmats/playmat_art_nouveau.png": {
+      "bytes": 713983,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/playmats/playmat_art_nouveau.png",
+      "sha256": "0b430687eac4c3b64ae9243e6993fea93edee066e1a3759374d61f8834005d1d",
+      "tier": 0
+    },
+    "client-assets/ui/playmats/playmat_bas_relief.png": {
+      "bytes": 943322,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/playmats/playmat_bas_relief.png",
+      "sha256": "610aa7a95bf976acd1295621748ee92a28aedba28c2430b2b68032a8717ee83f",
+      "tier": 0
+    },
+    "client-assets/ui/playmats/playmat_impasto.png": {
+      "bytes": 979090,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/playmats/playmat_impasto.png",
+      "sha256": "66f014c9f1c6cb56c8906c5174a967c52acccf1783bdd039b364ef0c2e2e1c2f",
+      "tier": 0
+    },
+    "client-assets/ui/playmats/playmat_noir_graphic.png": {
+      "bytes": 646825,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/playmats/playmat_noir_graphic.png",
+      "sha256": "72a4e37a34176407a3b220002eba8a0cebe76437a2ccc766fcb77bf74b844513",
+      "tier": 0
+    },
+    "client-assets/ui/playmats/playmat_sumi_e.png": {
+      "bytes": 684955,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/playmats/playmat_sumi_e.png",
+      "sha256": "5ce0da746e0909a8a7b6ea9c2b53eaef71c761d51d94f213dc8784aa92ecb842",
+      "tier": 0
+    },
     "client-assets/ui/ranks/rank_analyst.png": {
       "bytes": 106269,
       "category": "rank_emblem",
@@ -2757,6 +2792,706 @@
       "remotePath": "client-assets/ui/ranks/rank_warden.png",
       "sha256": "e423089cf96b611268c6dadb7ed755763cb15b94ad550b2bca9915000f90776a",
       "tier": 3
+    },
+    "client-assets/ui/themes/art_nouveau/btn_cta_hover.png": {
+      "bytes": 18899,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_cta_hover.png",
+      "sha256": "70ac2a2527749895f5f4dc0f5860bfa49bc160cfc8f031de8951c8b8fea74998",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/btn_cta_normal.png": {
+      "bytes": 18738,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_cta_normal.png",
+      "sha256": "f5a35cc71b71071b08635b15dbb3070d911625dccefba45dd736b66d6a8468c6",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/btn_cta_pressed.png": {
+      "bytes": 18837,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_cta_pressed.png",
+      "sha256": "bb3272147670aafdf3072f602a575905a6129ac3c99c207cd72e0d5a305f1ecc",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/btn_secondary_hover.png": {
+      "bytes": 18760,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_secondary_hover.png",
+      "sha256": "9b045a9c74b9b1fe76c2d83a7ef66ca56960cf3bd5a494b30881ba262c752ce8",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/btn_secondary_normal.png": {
+      "bytes": 18769,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_secondary_normal.png",
+      "sha256": "e884338555171f734ddd5471afca5d3945c5a6c9c01f7b3bab74caac2ecf60ee",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/btn_teal_normal.png": {
+      "bytes": 18702,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_teal_normal.png",
+      "sha256": "e87d6678ebceb8a1fd0bcc70919b07ffde156bceef8d2497f9cfe7e2369411f9",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/btn_violet_normal.png": {
+      "bytes": 18575,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/btn_violet_normal.png",
+      "sha256": "222848ef24eeb3510fdae5063144ed00bd65582656ca5c56ad59306a4ec1fb90",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/field_focus.png": {
+      "bytes": 16476,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/field_focus.png",
+      "sha256": "25196645d80081bad0f276a2039d43bf6de0c64eb4bc97ab09d2c8d01ce5156b",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/field_normal.png": {
+      "bytes": 16445,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/field_normal.png",
+      "sha256": "9ec7fa7aa4963a847dd5c5472f421a0fa1dc1275c67b879e60f3f5e6cd1e686a",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/logo.png": {
+      "bytes": 1080412,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/logo.png",
+      "sha256": "da424fc6991535b0dcdba16b76d82f4377f30cd9b9fa6a69ebebab9f3290a511",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/menu_bg.webp": {
+      "bytes": 314276,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/menu_bg.webp",
+      "sha256": "3d0f8518b03deb3ae8ea816adbf9df73671a6cbba1a459169cd9da30e7ea7e9e",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/panel_frame.png": {
+      "bytes": 72696,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/panel_frame.png",
+      "sha256": "a96493cd69cc8f553205a26aa61d2d000f880a0e149c2c90a0ce014be5f4fefd",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/panel_hero.png": {
+      "bytes": 72598,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/panel_hero.png",
+      "sha256": "3dec0196e687349dc727ffadb8716a91b68a6c78c368be775419a0dfcd511c7a",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/panel_tile.png": {
+      "bytes": 72355,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/panel_tile.png",
+      "sha256": "4036db9776c354d2302dec080e6e80e4ab2b50a960a0f89be39fc950cdd927c7",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/pill_badge.png": {
+      "bytes": 8777,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/pill_badge.png",
+      "sha256": "df7ba59484791f136a522cde989db5600aeaeba26d5940ab8701b6664e96d3a6",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/playmat.png": {
+      "bytes": 713983,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/playmat.png",
+      "sha256": "0b430687eac4c3b64ae9243e6993fea93edee066e1a3759374d61f8834005d1d",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/progress_fill.png": {
+      "bytes": 3751,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/progress_fill.png",
+      "sha256": "afdfab109b4847a190b253bdc22dfdae62228186ff9658059824263ebc9e6a14",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/tab_active.png": {
+      "bytes": 11064,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/tab_active.png",
+      "sha256": "4bb5571be01f9b8d4d5ff880d1cf8aeb8129ce00087a8277a3ae63c423ede9eb",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/tab_inactive.png": {
+      "bytes": 11112,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/tab_inactive.png",
+      "sha256": "bdbe81b696a0641673f82ed50d2b11da61f00ab436bc91b5601cbbb0c934171e",
+      "tier": 0
+    },
+    "client-assets/ui/themes/art_nouveau/topbar_bg.png": {
+      "bytes": 19835,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/art_nouveau/topbar_bg.png",
+      "sha256": "9bd19c52ffbda37a1d74b485fbced0878ec14cb8ed94fdbd6cfff44e7d514acd",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_cta_hover.png": {
+      "bytes": 25323,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_cta_hover.png",
+      "sha256": "980de00034a7d45e5c6c61c67029d266a0a4ed7a78d4fa5794cb064244fa62e9",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_cta_normal.png": {
+      "bytes": 25184,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_cta_normal.png",
+      "sha256": "3d14a5bdb8daa1427d1075ac831bae1d9de0d6e7f48f20d88ddd7826a03fbab8",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_cta_pressed.png": {
+      "bytes": 25385,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_cta_pressed.png",
+      "sha256": "501f6a21d0086f42cb1009c43f5d1d50791165adc64cc66138ce64a1ab573b55",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_secondary_hover.png": {
+      "bytes": 25509,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_secondary_hover.png",
+      "sha256": "c52df8a79c8aa84b7cafb54156c0a0d2c09aa9cb46ea73ba14c2ceca46bffa74",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_secondary_normal.png": {
+      "bytes": 22168,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_secondary_normal.png",
+      "sha256": "9bed8f06a15a67f8e73aa30d4913efe7e973d075a3701a44196925d9db83f395",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_teal_normal.png": {
+      "bytes": 25529,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_teal_normal.png",
+      "sha256": "1816e52298332b893b8e2a81e70cc82cde5b56f2e64ca153ac06a0370233648c",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/btn_violet_normal.png": {
+      "bytes": 25684,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/btn_violet_normal.png",
+      "sha256": "7f00d2f0cc363d923deaf8a4512300099e2765edce1fbf14c2f2b1fddfd3fd45",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/field_focus.png": {
+      "bytes": 19752,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/field_focus.png",
+      "sha256": "6dc284913e100db76d1e7c7b31684f37665005cc06d4e273dca83a835b45238d",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/field_normal.png": {
+      "bytes": 16169,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/field_normal.png",
+      "sha256": "497e2974c38adef818ff759fa3efabc170e7174d483fcdacda8876ecad3597d8",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/logo.png": {
+      "bytes": 991232,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/logo.png",
+      "sha256": "73c2c58d24e9ae4c5d2ccccca600a5db49f44fe10cb2b032fb06d4dbeef93cfd",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/menu_bg.webp": {
+      "bytes": 468560,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/menu_bg.webp",
+      "sha256": "d99900f6c292e65ad7ac56b2a31766d7abecdea64d06e870fcfa2ee0b1b96ea1",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/panel_frame.png": {
+      "bytes": 66853,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/panel_frame.png",
+      "sha256": "75c3b94bca203201d98dd07999a4707acd7be5967a220bbda5ec7186c36b380a",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/panel_hero.png": {
+      "bytes": 83642,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/panel_hero.png",
+      "sha256": "c7cbee3382b73a1393ec9cf074e20bcff46263e741778379af53daa043b8d632",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/panel_tile.png": {
+      "bytes": 67219,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/panel_tile.png",
+      "sha256": "9e6a3ac51cbd99873574e17a29e6aa5faf0719b8b6d1e401367181c4065dc7df",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/pill_badge.png": {
+      "bytes": 10506,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/pill_badge.png",
+      "sha256": "0c2bdc9478ce8a75523cd421be4ab897ebe098b65b75c3e236e09ba173e665e0",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/playmat.png": {
+      "bytes": 943322,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/playmat.png",
+      "sha256": "610aa7a95bf976acd1295621748ee92a28aedba28c2430b2b68032a8717ee83f",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/progress_fill.png": {
+      "bytes": 4950,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/progress_fill.png",
+      "sha256": "a7b2966c0715d4a7cb0ca1cda7c5ca00a3dc28c0b3cf125d2cc653bb33fa83a4",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/tab_active.png": {
+      "bytes": 14141,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/tab_active.png",
+      "sha256": "d9b9d593cd41de9e8ecb1a89cd1956b2f451a637484a536138e8277592fbfe84",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/tab_inactive.png": {
+      "bytes": 11087,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/tab_inactive.png",
+      "sha256": "97eec312458667c49f8b4c1cb75b64d0109f9c270fb119e3a3e81c412ec849b9",
+      "tier": 0
+    },
+    "client-assets/ui/themes/bas_relief/topbar_bg.png": {
+      "bytes": 23139,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/bas_relief/topbar_bg.png",
+      "sha256": "ef41f340e58cfa47b38e114f891b33a986b128f9522d29984d89a80b43a9e1a8",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_cta_hover.png": {
+      "bytes": 22618,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_cta_hover.png",
+      "sha256": "104460e8c1331b9acc2d1502d4db0bf3553347410f42b0c1988cbd08d13414d7",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_cta_normal.png": {
+      "bytes": 22561,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_cta_normal.png",
+      "sha256": "22ae19c37265a6451806d564926ba4d0b6abeedeeb274c58b1aeba921e32b5a8",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_cta_pressed.png": {
+      "bytes": 22492,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_cta_pressed.png",
+      "sha256": "653d96a21b344ef6b37982f6674401d00d0d9e6f4259fff74eb41c4bc5a2287e",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_secondary_hover.png": {
+      "bytes": 22772,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_secondary_hover.png",
+      "sha256": "fbb8e2287a44b25432a426686c4d71a660da72527543cb73ffe80193731475b9",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_secondary_normal.png": {
+      "bytes": 22718,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_secondary_normal.png",
+      "sha256": "0dd84ceac23e600ebef50ea86bcfa21179c3622adca095bc0bc8a0fc4ca87b0c",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_teal_normal.png": {
+      "bytes": 22864,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_teal_normal.png",
+      "sha256": "33f296b0d36d195487af159b47e560e00a31e0a64d30e29aadf92a3aa4c05b6f",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/btn_violet_normal.png": {
+      "bytes": 22685,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/btn_violet_normal.png",
+      "sha256": "2c31e27054e802b20bbc57f48b2f09999c52e10fb2b06726672789aba0ee3b47",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/field_focus.png": {
+      "bytes": 19678,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/field_focus.png",
+      "sha256": "2125fe457bc3cb85421b1fa7a5baf47cc6407dbf1f509058f8cbf6d2a28300a3",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/field_normal.png": {
+      "bytes": 19889,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/field_normal.png",
+      "sha256": "563ed1590a879baee08f33c7790857b8c6576a3c92fc4713f593abc639927a34",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/logo.png": {
+      "bytes": 992578,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/logo.png",
+      "sha256": "ab8bdf1297ee8179a5e91a6e0dceba93ed3c25fd7bab3b6544a5cdf568ac748b",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/menu_bg.webp": {
+      "bytes": 517902,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/menu_bg.webp",
+      "sha256": "32f6655c8a5421c7206af84c606fa609588a2c46a30c13bb015bbee563ea4013",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/panel_frame.png": {
+      "bytes": 87621,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/panel_frame.png",
+      "sha256": "9901e0016a0ad277d369e366dac712d63796201a446f23b3be19564553eb5a5b",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/panel_hero.png": {
+      "bytes": 87017,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/panel_hero.png",
+      "sha256": "354f84d835b6d2baf0520a63963c8c4b828f5c636a720a9d1ee242626e590291",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/panel_tile.png": {
+      "bytes": 87674,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/panel_tile.png",
+      "sha256": "02d146333976b65fcd61d06a5c040fb8bb799851750c91cafbff6e0b8414399e",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/pill_badge.png": {
+      "bytes": 10618,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/pill_badge.png",
+      "sha256": "8ea2603604e3c3261062c0e1cfdd86e447b47f9ac31b8dcf599547b0e60e3b5d",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/playmat.png": {
+      "bytes": 979090,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/playmat.png",
+      "sha256": "66f014c9f1c6cb56c8906c5174a967c52acccf1783bdd039b364ef0c2e2e1c2f",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/progress_fill.png": {
+      "bytes": 4560,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/progress_fill.png",
+      "sha256": "ad9e92178157c83b373f00a9e82edb6c0723ab2d17355023b39693d544b4017e",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/tab_active.png": {
+      "bytes": 12720,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/tab_active.png",
+      "sha256": "c9bea2deccb1a9485a405269a7af42025b7cbb8527c47a4f04f36c585b6f5ec7",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/tab_inactive.png": {
+      "bytes": 13298,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/tab_inactive.png",
+      "sha256": "3f12c3e5ab15a97ec76f9c43b3457bcc679f9d3f83f7c53bc4f9a36d0c86de47",
+      "tier": 0
+    },
+    "client-assets/ui/themes/impasto/topbar_bg.png": {
+      "bytes": 24713,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/impasto/topbar_bg.png",
+      "sha256": "3557a3f2bded43f974d7eb6932bf7b150484dfc60a5f16eae7bd63c1d2c20670",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_cta_hover.png": {
+      "bytes": 20026,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_cta_hover.png",
+      "sha256": "fa3752fea286f8169acaa8fdb40a69dd74d4f4a98c9bea1de1e2338403d409ae",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_cta_normal.png": {
+      "bytes": 19913,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_cta_normal.png",
+      "sha256": "64796728c3d3f004858a916a25f4131b8ae7d3ca9c1c179e50f8798d2c6e8ccb",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_cta_pressed.png": {
+      "bytes": 19626,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_cta_pressed.png",
+      "sha256": "5c29d831805ef89409f289b3b64f9c1af9d999d1da280bde958a625e1a480a89",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_secondary_hover.png": {
+      "bytes": 17193,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_secondary_hover.png",
+      "sha256": "47e9d6e91793b2949c48a717ee34df8f713864712b97aaaaab10646229221d83",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_secondary_normal.png": {
+      "bytes": 17014,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_secondary_normal.png",
+      "sha256": "82be71e4cf2f13419b3fc6bd6d4350aa2798a5070ae452f906fe07031285c8b6",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_teal_normal.png": {
+      "bytes": 20616,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_teal_normal.png",
+      "sha256": "cd5321d263eae5316800f8c4787a0a99cd1c773771789c2e1c040d1f1df53c9d",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/btn_violet_normal.png": {
+      "bytes": 20853,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/btn_violet_normal.png",
+      "sha256": "98b0286bd1f847014e413c6f4540a4ceeaeccd76f2dfb19ca3323aa88f032721",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/field_focus.png": {
+      "bytes": 14400,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/field_focus.png",
+      "sha256": "7f3c71398e5703dc898c9c04adfb838d34a321ad0d7c0e3f87c1af585368eaaf",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/field_normal.png": {
+      "bytes": 15099,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/field_normal.png",
+      "sha256": "70e89f3b39cefed9be15996487b0d949c93e5716f1344713def346f61cd26b49",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/logo.png": {
+      "bytes": 886335,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/logo.png",
+      "sha256": "894ba6c6f438fc10b8f017c0891751d1b58caef6547bc0819f56a3bb6bea1842",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/menu_bg.webp": {
+      "bytes": 604188,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/menu_bg.webp",
+      "sha256": "f8edc450c9977961d03214724f13235e437b3338d915ddf1b77923ff2bc76154",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/panel_frame.png": {
+      "bytes": 65883,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/panel_frame.png",
+      "sha256": "9018f770011bf3b14d29e18735f81daa84fbbe84bc86804d0bf975c82b1633f9",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/panel_hero.png": {
+      "bytes": 65640,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/panel_hero.png",
+      "sha256": "30b8717601b53bfe18ee3122fc526d8066e457f932b715823a3fcdbb2cb6e7da",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/panel_tile.png": {
+      "bytes": 66019,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/panel_tile.png",
+      "sha256": "12ea169ee7bac8b2d10fa37d6d9508cbd042cf46102b61da19dc7345314f40e6",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/pill_badge.png": {
+      "bytes": 7623,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/pill_badge.png",
+      "sha256": "c7bc0cbd3b466d4784ca2fc9d2cac684cb0e295bddb3dec5af3b8472780fa049",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/playmat.png": {
+      "bytes": 646825,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/playmat.png",
+      "sha256": "72a4e37a34176407a3b220002eba8a0cebe76437a2ccc766fcb77bf74b844513",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/progress_fill.png": {
+      "bytes": 4096,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/progress_fill.png",
+      "sha256": "4464d13d2dc5c763917d76b48f775155ecde4c2859b6b44b97ae7b5481d0ee19",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/tab_active.png": {
+      "bytes": 10273,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/tab_active.png",
+      "sha256": "3611e0a1c6d6e190a6599083947d04e68df3e6229e3bb1e53f66256e39ec0bed",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/tab_inactive.png": {
+      "bytes": 10237,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/tab_inactive.png",
+      "sha256": "a65aeefa7fb8d81b52e45f801568342052ef98d2b1bdd263c057dff4ef795dc6",
+      "tier": 0
+    },
+    "client-assets/ui/themes/noir_graphic/topbar_bg.png": {
+      "bytes": 18762,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/noir_graphic/topbar_bg.png",
+      "sha256": "033681621828c390fd3e7922d6dfbf021c174c2532b3778a0a1234b641387802",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_cta_hover.png": {
+      "bytes": 22598,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_cta_hover.png",
+      "sha256": "2c96552597fe8e7e5792ad15ccbe5e5dfb6f3866e08ca0038abadcbaf0deef9c",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_cta_normal.png": {
+      "bytes": 22084,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_cta_normal.png",
+      "sha256": "da4144e61f0863b3e82ee2c7e9dc4a21a0704ad3ed6fd3209bf3b1a719d15947",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_cta_pressed.png": {
+      "bytes": 22354,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_cta_pressed.png",
+      "sha256": "3e214a8d3d2128f9123a4cd345a98652f0f823eb87235261cb7297f1ef1d26b3",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_secondary_hover.png": {
+      "bytes": 20088,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_secondary_hover.png",
+      "sha256": "a297bf118a8588927fa7ccbca89ea99980da15bc11232b3512c704a4efc2686f",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_secondary_normal.png": {
+      "bytes": 15646,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_secondary_normal.png",
+      "sha256": "870a90b9f31dcbec83476482097b288cd3beacadbdbd65810976c850843fff0d",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_teal_normal.png": {
+      "bytes": 19433,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_teal_normal.png",
+      "sha256": "409dea6238750662db77e3477f9a8a624a86e37006fec926be7fee61a8a6e798",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/btn_violet_normal.png": {
+      "bytes": 22275,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/btn_violet_normal.png",
+      "sha256": "0bdcd33c277a37a2808150875df12ab194fecdcd9af2d767bc3380bf22f5fe11",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/field_focus.png": {
+      "bytes": 17159,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/field_focus.png",
+      "sha256": "ff48a4e0b5b1176006ee113c2ddadad3173e79ec69fe09beae30693e96e50f91",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/field_normal.png": {
+      "bytes": 17221,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/field_normal.png",
+      "sha256": "d07d75798e27b04aa9b74bf97c5547e4f95abf2a7e25851491cd7485540b120e",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/logo.png": {
+      "bytes": 575586,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/logo.png",
+      "sha256": "a6cf95bbba0276936989aa33fda99421acdbb94ce000a67863fdf054eb9d3d73",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/menu_bg.webp": {
+      "bytes": 302314,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/menu_bg.webp",
+      "sha256": "8a5c61a18591f4e77d24917eda02f2b21f510e2ae86cbe1254d80ad424d2568f",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/panel_frame.png": {
+      "bytes": 71843,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/panel_frame.png",
+      "sha256": "0244717f5746f6f430b50bc54db04bf3500a5922bf6a2894eb9e9f61c9a4022a",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/panel_hero.png": {
+      "bytes": 71429,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/panel_hero.png",
+      "sha256": "fc20f296ecd9b332fb58c6e21aee605ee8ba27a1061e435bc8ba69919cab2c40",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/panel_tile.png": {
+      "bytes": 71987,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/panel_tile.png",
+      "sha256": "bcea9af5c75d7c20796a8e0c0dec89d222bf808e2c9715ddaf2881881596b599",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/pill_badge.png": {
+      "bytes": 7656,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/pill_badge.png",
+      "sha256": "57b32c2e299b16de99e6367a2ff9057c6dc340b119ed44fe259c9e3168a297d1",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/playmat.png": {
+      "bytes": 684955,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/playmat.png",
+      "sha256": "5ce0da746e0909a8a7b6ea9c2b53eaef71c761d51d94f213dc8784aa92ecb842",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/progress_fill.png": {
+      "bytes": 4492,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/progress_fill.png",
+      "sha256": "7eaecf8e5ef14afcc1d47e67f470432368a86af0c2517947fa57ccec7fa3240d",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/tab_active.png": {
+      "bytes": 12505,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/tab_active.png",
+      "sha256": "57fba7ce7f3098535caa2f621c47eb08f7891e417b00e4239ab960088315557a",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/tab_inactive.png": {
+      "bytes": 11829,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/tab_inactive.png",
+      "sha256": "43dce699641157c21784abd761537856f1544f7417827604780e2cb9dd1e2b29",
+      "tier": 0
+    },
+    "client-assets/ui/themes/sumi_e/topbar_bg.png": {
+      "bytes": 20738,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/themes/sumi_e/topbar_bg.png",
+      "sha256": "f223bdcbaf16acd7339b4f9d83f9b82ca57a4736b5ba9b548d9c5abbfc2112fd",
+      "tier": 0
     },
     "set2/Abyssal Underwriter.png": {
       "bytes": 1291966,
@@ -5059,8 +5794,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 14049524,
-      "count": 65
+      "bytes": 31038994,
+      "count": 170
     },
     "1": {
       "bytes": 32502951,
