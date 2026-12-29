@@ -2583,6 +2583,34 @@
       "sha256": "b27f7b8998078616bc0d81d951430a3c4c185a1c5d49b9f26e884231e5da015a",
       "tier": 3
     },
+    "client-assets/ui/booster_pack_wrapper.png": {
+      "bytes": 1476924,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/booster_pack_wrapper.png",
+      "sha256": "014f68035f9ed27e345dd8319b608ac3639b6583de3234400d5749a345e4db0a",
+      "tier": 0
+    },
+    "client-assets/ui/boosters/booster_pack_base.png": {
+      "bytes": 1476924,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/boosters/booster_pack_base.png",
+      "sha256": "014f68035f9ed27e345dd8319b608ac3639b6583de3234400d5749a345e4db0a",
+      "tier": 0
+    },
+    "client-assets/ui/boosters/booster_pack_set2.png": {
+      "bytes": 1429229,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/boosters/booster_pack_set2.png",
+      "sha256": "897ec4f7d3fd8ed891d01cdd5adeafc5debdbef77e19e0917aa6a4b2c18cfefe",
+      "tier": 0
+    },
+    "client-assets/ui/boosters/booster_pack_set3.png": {
+      "bytes": 1452146,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/boosters/booster_pack_set3.png",
+      "sha256": "ecffc65c3c4d8a5c04550ce9854f3d0509d55ffed6d01847e472d494921e51f0",
+      "tier": 0
+    },
     "client-assets/ui/emotes/emote_adapt.png": {
       "bytes": 111324,
       "category": "emote",
@@ -5794,8 +5822,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 29606046,
-      "count": 170
+      "bytes": 35441269,
+      "count": 174
     },
     "1": {
       "bytes": 32502951,
