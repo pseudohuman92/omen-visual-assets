@@ -2703,10 +2703,10 @@
       "tier": 0
     },
     "client-assets/ui/omen_components/logo/omen_nav_logo.png": {
-      "bytes": 807781,
+      "bytes": 999862,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/omen_components/logo/omen_nav_logo.png",
-      "sha256": "461d199513bba9e0791981c9da63c760c555526acad05fcfe88b3b8ba3657e78",
+      "sha256": "0132028ee59a71a9248d5693d41b8ba1593be895b1c98ba6e10da14f3a1886c9",
       "tier": 0
     },
     "client-assets/ui/ranks/rank_analyst.png": {
@@ -5059,7 +5059,7 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 13857443,
+      "bytes": 14049524,
       "count": 65
     },
     "1": {
