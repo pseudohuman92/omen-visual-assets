@@ -2268,6 +2268,27 @@
       "sha256": "268df567d4e009e463e44943908e68d55a031ebd0f308f725e1df882d8477e69",
       "tier": 0
     },
+    "client-assets/card-components/Icons/Sets/base.png": {
+      "bytes": 76177,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Sets/base.png",
+      "sha256": "5baf50cff826867385561039c38651b7def7e388dc904d20365439750730ab47",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Sets/set2.png": {
+      "bytes": 58546,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Sets/set2.png",
+      "sha256": "67989449c8aab003767911d24096690068346259528eb5cdd14887239c0c1528",
+      "tier": 0
+    },
+    "client-assets/card-components/Icons/Sets/set3.png": {
+      "bytes": 85085,
+      "category": "bundled_card_components",
+      "remotePath": "client-assets/card-components/Icons/Sets/set3.png",
+      "sha256": "c5252242a511b82e052fe1a02961663d0e96ca44fb6ce12342d086113ecc7927",
+      "tier": 0
+    },
     "client-assets/card-components/Icons/Text/Colorless/0.png": {
       "bytes": 13384,
       "category": "bundled_card_components",
@@ -5822,8 +5843,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 35441269,
-      "count": 174
+      "bytes": 35661077,
+      "count": 177
     },
     "1": {
       "bytes": 32502951,
