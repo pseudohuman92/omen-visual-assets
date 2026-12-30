@@ -2612,10 +2612,10 @@
       "tier": 0
     },
     "client-assets/ui/boosters/booster_pack_base.png": {
-      "bytes": 1476924,
+      "bytes": 1502504,
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/boosters/booster_pack_base.png",
-      "sha256": "014f68035f9ed27e345dd8319b608ac3639b6583de3234400d5749a345e4db0a",
+      "sha256": "dc5edfb58a7831e176426b0d8a88ac9c9682ea3459a1fe33079a1afdd689d34d",
       "tier": 0
     },
     "client-assets/ui/boosters/booster_pack_set2.png": {
@@ -3540,6 +3540,13 @@
       "category": "bundled_ui",
       "remotePath": "client-assets/ui/themes/sumi_e/topbar_bg.png",
       "sha256": "0f0f35f77a5310d158bda4713dc96d386fd61b23838079fa072f73f9e9268eda",
+      "tier": 0
+    },
+    "client-assets/ui/tutorial/mentor_archivist.png": {
+      "bytes": 117147,
+      "category": "bundled_ui",
+      "remotePath": "client-assets/ui/tutorial/mentor_archivist.png",
+      "sha256": "5f7580aed14977a5a598d560bbcb85150be50f9040e3b1f3ded2abe156aecd62",
       "tier": 0
     },
     "set2/Abyssal Underwriter.png": {
@@ -5843,8 +5850,8 @@
   "schemaVersion": 1,
   "tierSummary": {
     "0": {
-      "bytes": 35661077,
-      "count": 177
+      "bytes": 35803804,
+      "count": 178
     },
     "1": {
       "bytes": 32502951,
